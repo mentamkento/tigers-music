@@ -588,7 +588,11 @@ summary:hover{
     }
 
     .name-search-title{
-        font-size:12px;
+        font-size:16px;
+    }
+
+    .guide-title{
+        font-size:16px;
     }
 
     #playerSearch{
@@ -1243,23 +1247,36 @@ function searchPlayers(searchText){
 
             .sort((a, b) => {
 
-                const kanaCompared =
+                /*
+                まず、選手名の読み方で五十音順に並べる
+                */
+                const kanaDifference =
                     normalizeSearchText(a.playerKana)
                         .localeCompare(
                             normalizeSearchText(b.playerKana),
                             "ja"
                         );
 
-                if(kanaCompared !== 0){
-                    return kanaCompared;
+                if(kanaDifference !== 0){
+                    return kanaDifference;
                 }
 
-                if(a.number === "00") return -1;
-                if(b.number === "00") return 1;
+                /*
+                同じ選手に複数の背番号がある場合は、
+                背番号順に並べる
+                */
+                if(a.number === "00" && b.number !== "00"){
+                    return -1;
+                }
+
+                if(b.number === "00" && a.number !== "00"){
+                    return 1;
+                }
 
                 return Number(a.number) - Number(b.number);
 
             });
+
 
     list.innerHTML = "";
 
