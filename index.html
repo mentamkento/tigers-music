@@ -54,9 +54,11 @@ body{
     min-height:100vh;
     display:flex;
     flex-direction:column;
+    box-sizing:border-box;
 
 }
-    
+
+
 .header{
     position:sticky;
     top:0;
@@ -164,6 +166,50 @@ h2{
     margin-top:5px;
     color:#fff;
 }
+
+.name-search-guide{
+    background:#333;
+    color:#fff;
+
+    border-bottom:5px  solid #ffe201;
+
+    padding:10px 20px;
+    margin:15px 0 0 0;
+}
+
+.name-search-title{
+    color:#ffe201;
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+#playerSearch{
+    width:100%;
+    box-sizing:border-box;
+
+    padding:10px 12px;
+
+    border:2px solid #aaa;
+    border-radius:5px;
+
+    background:#fff;
+    color:#333;
+
+    font-size:17px;
+}
+
+#playerSearch:focus{
+    border-color:#ffe201;
+    outline:none;
+}
+
+.name-search-text{
+    margin-top:8px;
+    color:#ddd;
+    font-size:14px;
+}
+
 
 
 .player{
@@ -431,6 +477,9 @@ summary:hover{
     display:none;
 }
 
+#playerList{
+    margin-bottom:2em;
+}
 
 
 @media (max-width:768px){
@@ -534,6 +583,21 @@ summary:hover{
     color:#ddd;
     }
 
+    .name-search-guide{
+        padding:12px;
+    }
+
+    .name-search-title{
+        font-size:16px;
+    }
+
+    #playerSearch{
+        font-size:16px;
+    }
+
+    .name-search-text{
+        font-size:12px;
+    }
 
 }
 
@@ -683,6 +747,8 @@ footer{
     border-top:5px solid #ffe201;
     padding-bottom:20px;
 
+    flex-grow:1;
+
 }
 
 footer details{
@@ -765,7 +831,7 @@ footer summary::before{
 <div class="search-guide">
 
     <div class="guide-title">
-        🔍選手名から登場曲を検索
+        🔍在籍年度から選手をさがす
     </div>
 
     <div class="year-selector">
@@ -773,11 +839,27 @@ footer summary::before{
         <span>の在籍選手を表示</span>
     </div>
 
-    <div class="guide-text">
-        選手名から過去の登場曲も表示！
+</div>
+
+<div class="name-search-guide">
+
+    <div class="name-search-title">
+        🔍名前から選手をさがす
+    </div>
+
+    <input
+        type="search"
+        id="playerSearch"
+        placeholder="例：佐藤、さとう、テルアキ"
+        autocomplete="off"
+    >
+
+    <div class="name-search-text">
+        漢字・ひらがな・カタカナで検索できます
     </div>
 
 </div>
+
 
 
 <div id="playerList"></div>
@@ -785,168 +867,6 @@ footer summary::before{
 <div id="playerDetail" class="hidden"></div>
 
 <footer>
-
-
-<details>
-<summary>
-めんたむケント　現地観戦ログ
-</summary>
-<p>
-■ 2026年度の現地観戦（３勝／３試合）
-</p>
-    <details class="game">
-        <summary>
-            <span class="date">
-                <span class="pc-date">2026/04/17</span>
-                <span class="sp-date">26/04/17</span>
-            </span>
-            <span class="stadium">甲子園</span>
-            <span class="judge win">○</span>
-            <span class="team tigers">神</span>
-            <span class="score">2</span>
-            <span class="dash">-</span>
-            <span class="score">1</span>
-            <span class="team dragons">中</span>
-        </summary>
-        <div class="report">
-            <b>村上投手</b>が初回に先制されたときは「今年の村上はアカンのかな」などと話していたが、
-            中日の<b>細川選手</b>と<b>花田選手</b>が左中間で衝突して落球するというミスに漬け込んで同点に追いつき、
-            その次の回には<b>森下選手</b>が<b>根尾投手</b>から勝ち越しホームランを放ち勝利。
-            <b>村上投手</b>の後を受けた<b>モレッタ投手</b>が勝ち投手になった。<br>
-            中日の中継ぎが苦しいことは知っていたので、ミスを機に同点になった時点で勝ちを確信していた。
-            なので現地では意外にも安心感が漂っていたが、後から数字だけを見てみると危なっかしい展開であった。
-        </div>
-    </details>
-    <details class="game">
-        <summary>
-            <span class="date">
-                <span class="pc-date">2026/04/19</span>
-                <span class="sp-date">26/04/19</span>
-            </span>
-            <span class="stadium">甲子園</span>
-            <span class="judge win">○</span>
-            <span class="team tigers">神</span>
-            <span class="score">7</span>
-            <span class="dash">-</span>
-            <span class="score">5</span>
-            <span class="team dragons">中</span>
-        </summary>
-        <div class="report">
-            中日の先発が<b>髙橋宏人投手</b>であったため渋い展開を想像していたが、初回の表裏が終わった時点で３－２という大味な試合に。
-            しかし２回・３回と連続で中日が得点したのに対し、阪神は無得点。
-            さらに阪神先発の<b>伊原投手</b>は何らかのアクシデントのため２回途中で降板。序盤から不穏な空気が立ち込める。
-            そんなムードが５回裏、四死球で作ったチャンスに<b>大山選手</b>が放った同点タイムリーで一変した。なんか勝てるかも…！<br>
-            まさにその通りで、次の回で<b>齋藤投手</b>からタイムリーが出て勝ち越し、その次の回には<b>根尾投手</b>から追加点を取り、結果的に大逆転勝ち。<br>
-            中日の中継ぎが苦しすぎる上に<b>髙橋宏人投手</b>が不安定だったのを、今の阪神の上位打線が見逃すはずがなかった。
-            中日との相性がそのまま表れたような総力戦に現地はお祭り騒ぎだった。
-        </div>
-    </details>
-    <details class="game">
-        <summary>
-            <span class="date">
-                <span class="pc-date">2026/10/07</span>
-                <span class="sp-date">26/10/07</span>
-            </span>
-            <span class="stadium">甲子園</span>
-            <span class="judge win">○</span>
-            <span class="team tigers">神</span>
-            <span class="score">2x</span>
-            <span class="dash">-</span>
-            <span class="score">1</span>
-            <span class="team carp">広</span>
-        </summary>
-        <div class="report">
-            <b>西勇輝投手</b>の引退試合。変幻自在に相手を抑える姿に拍手が止まらない。<br>
-            しかし、<b>西勇輝投手</b>が降板したあとはピリッとせず、<b>石黒投手</b>がピンチを背負って先制点を与えてしまう。
-            そのあとのピンチは緊急登板の<b>セベリーノ投手</b>が抑えたものの、ムードが悪い。
-            というのも、打線全体が疲れ気味なのか、現地は点が取れる雰囲気ではなかった。<b>佐藤輝明選手</b>の４０号もお預けになった。<br>
-            なんとか終盤で追いついたが、消化試合ゆえに主力が続々とベンチに下がり、二軍戦のようなメンツで延長戦を迎えた。<br>
-            阪神の弱点が選手層の薄さというのは明らかだったので「引退セレモニーは１２回裏が終わってからだな」と
-            遠方から来たファンが落胆していたその時、カープの<b>ターノック投手</b>が荒れに荒れた。
-            <b>小野寺選手</b>が歩き、代走の<b>植田選手</b>が走り、<b>熊谷選手</b>が送り、
-            最後は<b>梅野選手</b>のゴロの間に<b>植田選手</b>が快足でホームへ駆け込み、記録はサヨナラヒット。<br>
-            グダグダな内容ではあったが、最後に<b>西勇輝投手</b>の女房役が決めてくれてよかった。
-            ヒーローインタビューも上手だった。引退セレモニー、感動した。
-        </div>
-    </details>
-<p>
-■ 過年度で印象的だった現地観戦
-</p>
-    <details class="game">
-            <summary>
-                <span class="date">
-                    <span class="pc-date">2017/09/14</span>
-                    <span class="sp-date">17/09/14</span>
-                </span>
-                <span class="stadium">札幌</span>
-                <span class="judge win">●</span>
-                <span class="team fighters">日</span>
-                <span class="score">4</span>
-                <span class="dash">-</span>
-                <span class="score">6</span>
-                <span class="team marines">ロ</span>
-            </summary>
-            <div class="report">
-                北海道旅行中に観戦した試合。この日はなんといっても<b>角中選手</b>のランニングホームラン。<br>
-                <b>角中選手</b>の放った左中間の打球に俊足センター<b>西川選手</b>が追いついて打球がグラブに入ったのだが、
-                捕球体勢が崩れ、派手に転倒した際にグラブからボールがこぼれ落ち、完全捕球と見なされずランニングホームランになった。
-                ドタドタとホームまで全力で走る<b>角中選手</b>。足が速いからこそ打球に追いついてしまった<b>西川選手</b>。その対比がおもしろい瞬間だった。
-            </div>
-        </details>
-
-    <details class="game">
-            <summary>
-                <span class="date">
-                    <span class="pc-date">2018/09/27</span>
-                    <span class="sp-date">18/09/27</span>
-                </span>
-                <span class="stadium">甲子園</span>
-                <span class="judge win">●</span>
-                <span class="team tigers">神</span>
-                <span class="score">3</span>
-                <span class="dash">-</span>
-                <span class="score">4</span>
-                <span class="team baystars">横</span>
-            </summary>
-            <div class="report">
-                忘れもしない。<b>大山選手</b>のランニングホームラン。<br>
-                センター前へのライナーに<b>乙坂選手</b>が前方へダイビングし、捕球したように見えた。
-                しかし実はワンバウンドしたと判定されていて、球場全体が状況を飲み込めていない間に、
-                まじめな<b>大山選手</b>はホームまで走り続け、<b>乙坂選手</b>は捕球した自信があったのか、座り込んだまま内野へ返球せず（←これがダメだった）。
-                ランニングホームランだと分かった瞬間、<b>ウィーランド投手</b>がダイヤモンドの中心で頭を抱えたシーンはいつまでも覚えている。
-            </div>
-        </details>
-        <details class="game">
-            <summary>
-                <span class="date">
-                    <span class="pc-date">2018/09/30</span>
-                    <span class="sp-date">18/09/30</span>
-                </span>
-                <span class="stadium">札幌</span>
-                <span class="judge win">○</span>
-                <span class="team fighters">日</span>
-                <span class="score">4</span>
-                <span class="dash">-</span>
-                <span class="score">1</span>
-                <span class="team lions">西</span>
-            </summary>
-            <div class="report">
-                北海道旅行の帰りの飛行機が欠航し、急きょ観戦した試合。<br>
-                それが偶然にも<b>石井裕也投手</b>の引退試合で、さらに西武の優勝が決定した日でもある。
-                よって、試合後には西武の胴上げがあり、<b>辻監督</b>のスピーチがあり、そして<b>石井裕也投手</b>の引退セレモニーがあり、盛りだくさんの１日になった。<br>
-                <b>石井裕也投手</b>は生まれつきの難聴を抱えながらもプロ野球の世界に入り活躍した選手。
-                マウンドでは補聴器の電源を切って投げる姿から"サイレントＫ"という異名を持つ。
-                引退セレモニーでは、これまでにサポートしてくれた方への感謝の言葉がたくさん述べられた。<br>
-                感動や尊敬の一言では片づけられない、何か心が動かされた１日。飛行機が欠航したからこそ現地で見れた最高の試合。
-            </div>
-        </details>
-
-
-
-
-
-
-</details>
 
 <details>
 <summary>
@@ -971,7 +891,7 @@ footer summary::before{
 
 let allData = [];
 
-fetch("archive_20261027.csv")
+fetch("archive_20261208.csv")
 .then(response => {
 
     if(!response.ok){
@@ -1000,7 +920,7 @@ fetch("archive_20261027.csv")
             読み取れない行や列数が足りない行は
             サイト全体を止めずに除外する
             */
-            if(!values || values.length < 9){
+            if(!values || values.length < 11){
                 console.warn(
                     "読み込みを省略したCSV行:",
                     row
@@ -1019,7 +939,8 @@ fetch("archive_20261027.csv")
                 order: values[6]?.trim() || "1",
                 number: values[7]?.trim() || "999",
                 displayNumber: values[8]?.trim() || "#999",
-                position: values[9]?.trim() || ""
+                position: values[9]?.trim() || "",
+                playerKana: values[10]?.trim() || ""
             };
 
         })
@@ -1030,6 +951,7 @@ fetch("archive_20261027.csv")
         );
 
     setupYears();
+    setupPlayerSearch();
 
 })
 .catch(error => {
@@ -1068,7 +990,12 @@ function setupYears(){
 
     });
 
-    select.addEventListener("change",()=>{
+    select.addEventListener("change", () => {
+
+        const searchInput =
+            document.getElementById("playerSearch");
+
+        searchInput.value = "";
 
         showPlayers(select.value);
 
@@ -1076,88 +1003,297 @@ function setupYears(){
 
     showPlayers(years[0]);
 
-}
+    }
 
-function showPlayers(year){
+function setupPlayerSearch(){
 
-    document.getElementById("playerDetail")
-        .classList.add("hidden");
+    const searchInput =
+        document.getElementById("playerSearch");
 
-    const players =
-    Object.values(
+    searchInput.addEventListener("input", () => {
 
-        allData
-        .filter(r => r.year === year)
-
-        .reduce((acc,row) => {
-
-            if(!acc[row.player]){
-
-                acc[row.player] = {
-                    player: row.player,
-                    number: row.number,
-                    displayNumber: row.displayNumber,
-                    position: row.position
-                };
-
-            }
-
-            return acc;
-
-        },{})
-
-    )
-
-    .sort((a,b)=>{
-
-        if(a.number === "00") return -1;
-        if(b.number === "00") return 1;
-
-        return Number(a.number) - Number(b.number);
+        searchPlayers(searchInput.value);
 
     });
 
-    const list =
-        document.getElementById("playerList");
+}
 
-    list.innerHTML =
-        `<h2 class="playerlist-title">${year}年 選手一覧</h2>`;
 
-    players.forEach(player=>{
+function normalizeSearchText(text){
+
+    return String(text || "")
+
+        /*
+        半角スペース、全角スペース、
+        CSVに混ざりやすい特殊スペースを除外
+        */
+        .replace(/[\s\u00A0]+/g, "")
+
+        /*
+        カタカナをひらがなへ変換
+        */
+        .replace(/[\u30A1-\u30F6]/g, character =>
+            String.fromCharCode(
+                character.charCodeAt(0) - 0x60
+            )
+        )
+
+        .toLowerCase();
+}
+
+function getPositionClass(position){
+
+    if(position === "投手"){
+        return "pitcher";
+    }
+
+    if(position === "捕手"){
+        return "catcher";
+    }
+
+    if(position === "内野手"){
+        return "infielder";
+    }
+
+    if(position === "外野手"){
+        return "outfielder";
+    }
+
+    return "";
+}
+
+function createPlayerRow(player){
 
     const div =
         document.createElement("div");
 
-    let posClass = "";
+    div.className =
+        `player ${getPositionClass(player.position)}`;
 
-        if(player.position === "投手"){
-            posClass = "pitcher";
-        }else if(player.position === "捕手"){
-            posClass = "catcher";
-        }else if(player.position === "内野手"){
-            posClass = "infielder";
-        }else if(player.position === "外野手"){
-            posClass = "outfielder";
-        }
-        div.className = `player ${posClass}`;
+    const number =
+        document.createElement("span");
 
-    div.innerHTML =
-    `<span class="number">${player.displayNumber}</span>${player.player}`;
+    number.className = "number";
+    number.textContent = player.displayNumber;
 
-    div.onclick = ()=>{
+    div.appendChild(number);
+
+    div.appendChild(
+        document.createTextNode(player.player)
+    );
+
+    div.addEventListener("click", () => {
 
         showPlayerDetail(
-            year,
+            player.year || "",
             player.player
         );
 
-    };
+    });
 
-    list.appendChild(div);
-
-});
-    
+    return div;
 }
+
+
+function showPlayers(year){
+
+    document
+        .getElementById("playerDetail")
+        .classList.add("hidden");
+
+    const players =
+        Object.values(
+
+            allData
+
+                .filter(row =>
+                    row.year === year
+                )
+
+                .reduce((accumulator, row) => {
+
+                    if(!accumulator[row.player]){
+
+                        accumulator[row.player] = {
+                            year: row.year,
+                            player: row.player,
+                            playerKana: row.playerKana,
+                            number: row.number,
+                            displayNumber: row.displayNumber,
+                            position: row.position
+                        };
+
+                    }
+
+                    return accumulator;
+
+                }, {})
+
+        )
+
+        .sort((a, b) => {
+
+            if(a.number === "00") return -1;
+            if(b.number === "00") return 1;
+
+            return Number(a.number) - Number(b.number);
+
+        });
+
+    const list =
+        document.getElementById("playerList");
+
+    list.innerHTML = "";
+
+    const title =
+        document.createElement("h2");
+
+    title.className = "playerlist-title";
+
+    title.textContent =
+        `${year}年 在籍選手（${players.length}名）`;
+
+    list.appendChild(title);
+
+    players.forEach(player => {
+
+        list.appendChild(
+            createPlayerRow(player)
+        );
+
+    });
+
+}
+
+function searchPlayers(searchText){
+
+    const keyword =
+        normalizeSearchText(searchText);
+
+    const list =
+        document.getElementById("playerList");
+
+    /*
+    検索欄が空なら、現在選択中の年度一覧へ戻す
+    */
+    if(keyword === ""){
+
+        const selectedYear =
+            document.getElementById("yearSelect").value;
+
+        showPlayers(selectedYear);
+
+        return;
+    }
+
+    document
+        .getElementById("playerDetail")
+        .classList.add("hidden");
+
+    /*
+    全年度から検索し、
+    選手名＋背番号の組み合わせで重複を除外する
+    */
+    const resultMap = {};
+
+    allData.forEach(row => {
+
+        const normalizedName =
+            normalizeSearchText(row.player);
+
+        const normalizedKana =
+            normalizeSearchText(row.playerKana);
+
+        const matched =
+            normalizedName.includes(keyword) ||
+            normalizedKana.includes(keyword);
+
+        if(!matched){
+            return;
+        }
+
+        /*
+        同じ選手・同じ背番号は1件。
+        背番号が違えば別件として残す。
+        */
+        const resultKey =
+            `${normalizedName}__${row.displayNumber}`;
+
+        if(!resultMap[resultKey]){
+
+            resultMap[resultKey] = {
+                year: row.year,
+                player: row.player,
+                playerKana: row.playerKana,
+                number: row.number,
+                displayNumber: row.displayNumber,
+                position: row.position
+            };
+
+        }
+
+    });
+
+    const results =
+        Object.values(resultMap)
+
+            .sort((a, b) => {
+
+                const kanaCompared =
+                    normalizeSearchText(a.playerKana)
+                        .localeCompare(
+                            normalizeSearchText(b.playerKana),
+                            "ja"
+                        );
+
+                if(kanaCompared !== 0){
+                    return kanaCompared;
+                }
+
+                if(a.number === "00") return -1;
+                if(b.number === "00") return 1;
+
+                return Number(a.number) - Number(b.number);
+
+            });
+
+    list.innerHTML = "";
+
+    const title =
+        document.createElement("h2");
+
+    title.className = "playerlist-title";
+
+    title.textContent =
+        `「${searchText.trim()}」の検索結果（${results.length}件）`;
+
+    list.appendChild(title);
+
+    if(results.length === 0){
+
+        const message =
+            document.createElement("p");
+
+        message.textContent =
+            "該当する選手はいません。";
+
+        list.appendChild(message);
+
+        return;
+    }
+
+    results.forEach(player => {
+
+        list.appendChild(
+            createPlayerRow(player)
+        );
+
+    });
+
+}
+
+
+
 
 function showPlayerDetail(year,player){
 
