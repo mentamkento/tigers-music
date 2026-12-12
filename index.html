@@ -210,6 +210,97 @@ h2{
     font-size:14px;
 }
 
+.position-filter-caption{
+    margin-top:10px;
+    margin-bottom:4px;
+
+    color:#555;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.position-filter{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+
+    margin:0;
+}
+
+.position-filter-button{
+    flex:0 0 90px;
+    width:90px;
+    box-sizing:border-box;
+
+    margin:0;
+    padding:3px 6px;
+
+    border:2px solid transparent;
+    border-radius:5px;
+
+    color:#333;
+    font-size:14px;
+    font-weight:bold;
+    text-align:center;
+
+    cursor:pointer;
+}
+
+.position-filter-button:hover{
+    filter:brightness(0.95);
+}
+
+.position-filter-button.active{
+    border-color:#333;
+}
+
+.position-filter-button:not(.active){
+    opacity:0.72;
+}
+
+.pitcher-button{
+    background:#e9aac2;
+}
+
+.catcher-button{
+    background:#aac3e9;
+}
+
+.infielder-button{
+    background:#e9d0aa;
+}
+
+.outfielder-button{
+    background:#b7e9aa;
+}
+
+
+.no-search-result{
+    margin:15px 0 30px 0;
+    padding:15px 20px;
+
+    border-left:6px solid #ffe201;
+    border-top:3px solid #bbb;
+
+    background:rgba(255,255,255,0.9);
+    color:#333;
+}
+
+.no-search-result-title{
+    margin-bottom:8px;
+
+    font-size:18px;
+    font-weight:bold;
+}
+
+.no-search-result ul{
+    margin:0;
+    padding-left:22px;
+}
+
+.no-search-result li{
+    margin:4px 0;
+}
 
 
 .player{
@@ -481,6 +572,9 @@ summary:hover{
     margin-bottom:2em;
 }
 
+.mobile-break{
+    display:none;
+}
 
 @media (max-width:768px){
 
@@ -607,6 +701,37 @@ summary:hover{
         font-size:12px;
     }
 
+    .position-filter-caption{
+        margin-top:8px;
+        font-size:11px;
+    }
+
+    .position-filter{
+        gap:3px;
+    }
+
+    .position-filter-button{
+        flex:1 1 0;
+        width:auto;
+        min-width:0;
+
+        padding:6px 3px;
+
+        font-size:12px;
+    }
+
+    .no-search-result{
+        padding:12px;
+    }
+
+    .no-search-result-title{
+        font-size:16px;
+    }
+
+    .no-search-result ul{
+        font-size:12px;
+    }
+
 }
 
 
@@ -729,9 +854,6 @@ summary:hover{
     width:80%;
 }
 
-.mobile-break{
-    display:none;
-}
 
 
 
@@ -858,7 +980,7 @@ footer summary::before{
     <input
         type="search"
         id="playerSearch"
-        placeholder="例：佐藤、さとう、テルアキ"
+        placeholder="例：佐藤、さとう、サトウ、てる"
         autocomplete="off"
     >
 
@@ -868,7 +990,53 @@ footer summary::before{
 
 </div>
 
+    <div class="position-filter-caption">
+        ポジションで絞る
+    </div>
 
+    <div class="position-filter" aria-label="ポジションで絞り込む">
+
+        <button
+            type="button"
+            class="position-filter-button active"
+            data-position=""
+        >
+            すべて
+        </button>
+
+        <button
+            type="button"
+            class="position-filter-button pitcher-button"
+            data-position="投手"
+        >
+            投手
+        </button>
+
+        <button
+            type="button"
+            class="position-filter-button catcher-button"
+            data-position="捕手"
+        >
+            捕手
+        </button>
+
+        <button
+            type="button"
+            class="position-filter-button infielder-button"
+            data-position="内野手"
+        >
+            内野手
+        </button>
+
+        <button
+            type="button"
+            class="position-filter-button outfielder-button"
+            data-position="外野手"
+        >
+            外野手
+        </button>
+
+    </div>
 
 <div id="playerList"></div>
 
@@ -883,9 +1051,8 @@ footer summary::before{
 <p>
 2026.10.21　登場曲データ取込完了<br>
 2026.10.23　テスト公開期間　開始<br>
-2026.11.15　画面レイアウトの更新<br>
-2026.11.19　画面レイアウトの更新<br>
 2026.12.11　名前検索の実装<br>
+2026.12.13　ポジションで絞る機能の実装<br>
 その他、細かな更新を実施することがあります。
 </p>
 </details>
@@ -899,6 +1066,7 @@ footer summary::before{
 <script>
 
 let allData = [];
+let selectedPosition = "";
 
 fetch("archive_20261208.csv")
 .then(response => {
@@ -1004,6 +1172,10 @@ function setupYears(){
         const searchInput =
             document.getElementById("playerSearch");
 
+        /*
+        年度を選んだら名前検索は解除する。
+        ポジション選択は維持する。
+        */
         searchInput.value = "";
 
         showPlayers(select.value);
@@ -1019,13 +1191,77 @@ function setupPlayerSearch(){
     const searchInput =
         document.getElementById("playerSearch");
 
+    const yearSelect =
+        document.getElementById("yearSelect");
+
+    const positionButtons =
+        document.querySelectorAll(
+            ".position-filter-button"
+        );
+
+    /*
+    名前入力時
+    */
     searchInput.addEventListener("input", () => {
 
-        searchPlayers(searchInput.value);
+        const keyword =
+            searchInput.value.trim();
+
+        if(keyword === ""){
+
+            showPlayers(yearSelect.value);
+
+        }else{
+
+            searchPlayers(searchInput.value);
+
+        }
+
+    });
+
+    /*
+    ポジションボタン選択時
+    */
+    positionButtons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            selectedPosition =
+                button.dataset.position;
+
+            positionButtons.forEach(otherButton => {
+
+                otherButton.classList.remove("active");
+
+            });
+
+            button.classList.add("active");
+
+            const keyword =
+                searchInput.value.trim();
+
+            if(keyword === ""){
+
+                /*
+                名前未入力なら年度一覧を絞り込む
+                */
+                showPlayers(yearSelect.value);
+
+            }else{
+
+                /*
+                名前入力中なら名前検索結果を絞り込む
+                */
+                searchPlayers(searchInput.value);
+
+            }
+
+        });
 
     });
 
 }
+
 
 
 function normalizeSearchText(text){
@@ -1104,6 +1340,47 @@ function createPlayerRow(player){
 }
 
 
+function createNoSearchResult(titleText){
+
+    const noResult =
+        document.createElement("div");
+
+    noResult.className = "no-search-result";
+
+    const heading =
+        document.createElement("div");
+
+    heading.className = "no-search-result-title";
+    heading.textContent = titleText;
+
+    const helpList =
+        document.createElement("ul");
+
+    const helpMessages = [
+        "別のポジションを選ぶと表示対象が変わります",
+        "「すべて」を選ぶと全ポジションを表示します",
+        "名前検索は漢字・ひらがな・カタカナに対応しています",
+        "姓名の間にスペースを入れなくても検索できます",
+        "現在収録しているのは2023年以降の選手です"
+    ];
+
+    helpMessages.forEach(helpMessage => {
+
+        const item =
+            document.createElement("li");
+
+        item.textContent = helpMessage;
+
+        helpList.appendChild(item);
+
+    });
+
+    noResult.appendChild(heading);
+    noResult.appendChild(helpList);
+
+    return noResult;
+}
+
 function showPlayers(year){
 
     document
@@ -1115,10 +1392,25 @@ function showPlayers(year){
 
             allData
 
-                .filter(row =>
-                    row.year === year
-                )
+                /*
+                年度とポジションの両方で絞り込む
+                */
+                .filter(row => {
 
+                    const yearMatched =
+                        row.year === year;
+
+                    const positionMatched =
+                        selectedPosition === "" ||
+                        row.position === selectedPosition;
+
+                    return yearMatched && positionMatched;
+
+                })
+
+                /*
+                同じ年度の同じ選手を1件にまとめる
+                */
                 .reduce((accumulator, row) => {
 
                     if(!accumulator[row.player]){
@@ -1140,10 +1432,18 @@ function showPlayers(year){
 
         )
 
+        /*
+        年度一覧は背番号順
+        */
         .sort((a, b) => {
 
-            if(a.number === "00") return -1;
-            if(b.number === "00") return 1;
+            if(a.number === "00" && b.number !== "00"){
+                return -1;
+            }
+
+            if(b.number === "00" && a.number !== "00"){
+                return 1;
+            }
 
             return Number(a.number) - Number(b.number);
 
@@ -1159,10 +1459,27 @@ function showPlayers(year){
 
     title.className = "playerlist-title";
 
+    const positionLabel =
+        selectedPosition === ""
+            ? "在籍選手"
+            : `${selectedPosition}`;
+
     title.textContent =
-        `${year}年 在籍選手（${players.length}名）`;
+        `${year}年 ${positionLabel}（${players.length}件）`;
 
     list.appendChild(title);
+
+    if(players.length === 0){
+
+        const noResult =
+            createNoSearchResult(
+                `${year}年には、該当する${selectedPosition}が登録されていません。`
+            );
+
+        list.appendChild(noResult);
+
+        return;
+    }
 
     players.forEach(player => {
 
@@ -1213,11 +1530,15 @@ function searchPlayers(searchText){
         const normalizedKana =
             normalizeSearchText(row.playerKana);
 
-        const matched =
+        const nameMatched =
             normalizedName.includes(keyword) ||
             normalizedKana.includes(keyword);
 
-        if(!matched){
+        const positionMatched =
+            selectedPosition === "" ||
+            row.position === selectedPosition;
+
+        if(!nameMatched || !positionMatched){
             return;
         }
 
@@ -1286,20 +1607,23 @@ function searchPlayers(searchText){
 
     title.className = "playerlist-title";
 
-    title.textContent =
-        `「${searchText.trim()}」の検索結果（${results.length}件）`;
+    const positionLabel =
+        selectedPosition === ""
+            ? ""
+            : `・${selectedPosition}`;
 
-    list.appendChild(title);
+    title.textContent =
+        `「${searchText.trim()}」${positionLabel}の検索結果（${results.length}件）`;
+        list.appendChild(title);
 
     if(results.length === 0){
 
-        const message =
-            document.createElement("p");
+        const noResult =
+            createNoSearchResult(
+                "該当する選手はいません。"
+            );
 
-        message.textContent =
-            "該当する選手はいません。";
-
-        list.appendChild(message);
+        list.appendChild(noResult);
 
         return;
     }
