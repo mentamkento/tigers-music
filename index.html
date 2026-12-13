@@ -339,6 +339,47 @@ h2{
     margin-bottom:10px;
 }    
 
+.share-row td{
+    padding:1px 6px 3px 6px;
+
+    border-top:none;
+
+    background:#eeeeff;
+
+    text-align:right;
+    line-height:1.2;
+}
+
+.x-share-link{
+    display:inline-block;
+
+    margin:0;
+    padding:2px 6px;
+
+    color:#0066cc;
+
+    font-size:11px;
+    font-weight:bold;
+    text-decoration:underline;
+
+    cursor:pointer;
+}
+
+.x-share-link:visited{
+    color:#0066cc;
+}
+
+.x-share-link:hover{
+    color:#004999;
+}
+
+.x-share-link:focus-visible{
+    outline:2px solid #ffe201;
+    outline-offset:2px;
+}
+
+
+
 table{
     width:100%;
     table-layout:fixed;
@@ -356,7 +397,7 @@ td{
 }
 
 th{
-    background:#f5f5f5;
+    background:#ccc;
 }
 
 th:nth-child(1),
@@ -736,6 +777,15 @@ summary:hover{
         font-size:12px;
     }
 
+    .share-row td{
+        padding:1px 3px 2px 3px;
+    }
+
+    .x-share-link{
+        padding:2px 3px;
+        font-size:10px;
+    }
+
 }
 
 
@@ -761,8 +811,23 @@ summary:hover{
     font-weight:bold;
     z-index:900;
     text-align: center;
-
 }
+
+.player-title-name{
+    line-height:1.2;
+}
+
+.player-title-kana{
+    margin-top:3px;
+
+    color:#ddd;
+
+    font-size:0.48em;
+    font-weight:normal;
+    line-height:1.2;
+    letter-spacing:0.08em;
+}
+
 
 @media (max-width:768px){
 
@@ -1644,6 +1709,42 @@ function searchPlayers(searchText){
 
 
 
+function escapeHtmlAttribute(text){
+
+    return String(text)
+        .replaceAll("&", "&amp;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;");
+
+}
+
+function createXShareUrl({
+    year,
+    player,
+    artist,
+    song
+}){
+
+    const shareText =
+        `\n\n` +
+        `私のお気に入りの登場曲！\n` +
+        `●${player} 選手\n` +
+        `●${year}年\n` +
+        `●${song}／${artist}\n\n` +
+        `阪神タイガース選手登場曲アーカイブ｜めんたむケント`;
+
+    const siteUrl =
+        "https://mentamkento.github.io/tigers-music/";
+
+    const params =
+        new URLSearchParams({
+            text: shareText,
+            url: siteUrl
+        });
+
+    return `https://x.com/intent/post?${params.toString()}`;
+}
 
 function showPlayerDetail(year,player){
 
@@ -1651,6 +1752,9 @@ function showPlayerDetail(year,player){
         allData.filter(r =>
             r.player === player
         );
+
+    const playerKana =
+        rows[0]?.playerKana || "";
 
     const years =
         [...new Set(
@@ -1693,17 +1797,25 @@ function showPlayerDetail(year,player){
     `;
 
 
-let html = `
-    <div class="player-title">
-        ${player}
-    </div>
+    let html = `
+        <div class="player-title">
 
-    <button onclick="
-        document.getElementById('playerDetail').classList.add('hidden')
-    ">
-        閉じる
-    </button>    
-`;
+            <div class="player-title-name">
+                ${player}
+            </div>
+
+            <div class="player-title-kana">
+                ${playerKana}
+            </div>
+
+        </div>
+
+        <button onclick="
+            document.getElementById('playerDetail').classList.add('hidden')
+        ">
+            閉じる
+        </button>
+    `;
 
     years.forEach(year => {
 
@@ -1779,17 +1891,39 @@ let html = `
             </tr>
             `;
 
-            grouped[order].forEach(row=>{
+    grouped[order].forEach(row=>{
 
-                html += `
-                <tr>
-                    <td>${row.artist}</td>
-                    <td>${row.song}</td>
-                    <td>${row.condition}</td>
-                    <td>${row.note}</td>
-                </tr>
-                `;
+        const shareUrl =
+            createXShareUrl({
+                year: year,
+                player: player,
+                artist: row.artist,
+                song: row.song
             });
+
+        html += `
+        <tr>
+            <td>${row.artist}</td>
+            <td>${row.song}</td>
+            <td>${row.condition}</td>
+            <td>${row.note}</td>
+        </tr>
+
+        <tr class="share-row">
+            <td colspan="4">
+                <a
+                    class="x-share-link"
+                    href="${escapeHtmlAttribute(shareUrl)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    好きな登場曲をXで共有！
+                </a>
+            </td>
+        </tr>
+        `;
+
+    });
 
             html += `
             </table>
