@@ -358,6 +358,51 @@ h2{
     line-height:1.2;
 }
 
+.share-actions{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:8px;
+}
+.favorite-button{
+    display:inline-flex;
+    align-items:center;
+    gap:4px;
+    margin:0;
+    padding:4px 6px;
+    border:0;
+    background:transparent;
+    color:#333;
+    font-size:12px;
+    font-weight:bold;
+    line-height:1.2;
+    cursor:pointer;
+}
+.favorite-heart{
+    display:inline-block;
+    width:18px;
+    font-size:0;
+    line-height:1;
+    text-align:center;
+}
+
+.favorite-heart::before{
+    content:"♥";
+    font-size:17px;
+    color:transparent;
+    -webkit-text-stroke:1.3px #666;
+}
+
+.favorite-button[aria-pressed="true"] .favorite-heart::before{
+    color:#d60028;
+    -webkit-text-stroke:1.3px #d60028;
+}
+
+.favorite-button:disabled{opacity:0.65;cursor:wait;}
+.favorite-button:focus-visible{
+    outline:2px solid #0066cc;
+    outline-offset:2px;
+}
 .x-share-link{
     display:inline-block;
 
@@ -792,10 +837,17 @@ summary:hover{
         padding:1px 3px 2px 3px;
     }
 
-    .x-share-link{
+      .x-share-link{
         padding:2px 3px;
         font-size:10px;
-    }
+      }
+      .favorite-button{
+          font-size:11px;
+          padding:4px 3px;
+      }
+      .favorite-heart{
+          font-size:16px;
+      }
 
 }
 
@@ -1123,6 +1175,58 @@ footer summary::before{
 </footer>
 
 
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
+import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
+import { getFirestore, doc, getDoc, setDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAQa2VIOqlGTNfeXOvAcUP53Z5V7kFVeoY",
+  authDomain: "tigers-music.firebaseapp.com",
+  projectId: "tigers-music",
+  storageBucket: "tigers-music.firebasestorage.app",
+  messagingSenderId: "678177219840",
+  appId: "1:678177219840:web:e4cce1459cd8e1e71b3fe5",
+  measurementId: "G-6SV7RFHMJF"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+let authPromise;
+function getUser(){
+  if(!authPromise){
+    authPromise = new Promise((resolve, reject) => {
+      const unsubscribe = onAuthStateChanged(auth, async user => {
+        if(user){ unsubscribe(); resolve(user); }
+        else {
+          try { await signInAnonymously(auth); }
+          catch(error){ unsubscribe(); reject(error); }
+        }
+      }, reject);
+    }).catch(error => { authPromise = null; throw error; });
+  }
+  return authPromise;
+}
+async function voteRef(key){
+  const user = await getUser();
+  const bytes = new TextEncoder().encode(key);
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  const id = [...new Uint8Array(digest)].map(n => n.toString(16).padStart(2,"0")).join("");
+  return doc(db, "votes", id, "users", user.uid);
+}
+window.firebaseVotes = {
+  async isVoted(key){
+    const ref = await voteRef(key);
+    return (await getDoc(ref)).exists();
+  },
+  async setVoted(key, selected){
+    const ref = await voteRef(key);
+    if(selected) await setDoc(ref, {voted:true});
+    else await deleteDoc(ref);
+  }
+};
+window.dispatchEvent(new Event("firebase-votes-ready"));
+</script>
 <script>
 
 let allData = [];
@@ -1724,6 +1828,81 @@ function openPlayerFromSharedLink(){
     showPlayerDetail(matchingRow.year, matchingRow.player);
 }
 
+// 第1段階：このブラウザ内だけにお気に入りを保存。
+// 全利用者の投票数は、データベース接続後に実装する。
+// Firebaseへの投票が成功した場合だけ状態を更新します。
+// 旧localStorageの試作票は本番投票に引き継ぎません。
+function favoriteKey(row){
+    return JSON.stringify([row.year.trim(), row.player.trim(), row.artist.trim(), row.song.trim()]);
+}
+let favoriteKeys = new Set();
+const pendingFavoriteKeys = new Set();
+const failedFavoriteKeys = new Set();
+let detailGeneration = 0;
+function updateFavoriteButtons(key){
+    document.querySelectorAll(".favorite-button").forEach(button => {
+        if(button.dataset.favoriteKey !== key) return;
+        const selected = favoriteKeys.has(key);
+        button.setAttribute("aria-pressed", String(selected));
+        button.setAttribute("aria-label", selected ? "お気に入りを取り消す" : "お気に入りに追加する");
+        button.querySelector(".favorite-heart").textContent = selected ? "♥" : "♡";
+        button.querySelector(".favorite-label").textContent = selected ? "お気に入り済み" : "お気に入り";
+        button.disabled = pendingFavoriteKeys.has(key) || failedFavoriteKeys.has(key);
+    });
+}
+async function refreshFavoriteButtons(generation){
+    if(!window.firebaseVotes){
+        await new Promise(resolve => window.addEventListener("firebase-votes-ready", resolve, {once:true}));
+    }
+    const keys = [...new Set([...document.querySelectorAll(".favorite-button")].map(b => b.dataset.favoriteKey))];
+    for(const key of keys){
+        if(generation !== detailGeneration) return;
+        pendingFavoriteKeys.add(key);
+        updateFavoriteButtons(key);
+        try{
+            const selected = await window.firebaseVotes.isVoted(key);
+            if(generation !== detailGeneration) return;
+            if(selected) favoriteKeys.add(key);
+            else favoriteKeys.delete(key);
+        }catch(error){
+            console.error("投票状態の取得に失敗しました", error);
+            // 取得できなければ投票を受け付けず、誤表示を防ぐ
+            failedFavoriteKeys.add(key);
+            if(generation === detailGeneration){
+                document.querySelectorAll(".favorite-button").forEach(button => {
+                    if(button.dataset.favoriteKey === key){
+                        button.title = "通信エラー：再読み込みしてお試しください";
+                        button.disabled = true;
+                    }
+                });
+            }
+            continue;
+        }finally{
+            pendingFavoriteKeys.delete(key);
+        }
+        updateFavoriteButtons(key);
+    }
+}
+document.getElementById("playerDetail").addEventListener("click", async event => {
+    const button = event.target.closest(".favorite-button");
+    if(!button || button.disabled) return;
+    const key = button.dataset.favoriteKey;
+    if(pendingFavoriteKeys.has(key)) return;
+    pendingFavoriteKeys.add(key);
+    updateFavoriteButtons(key);
+    const selected = !favoriteKeys.has(key);
+    try{
+        await window.firebaseVotes.setVoted(key, selected);
+        if(selected) favoriteKeys.add(key);
+        else favoriteKeys.delete(key);
+    }catch(error){
+        console.error("投票の保存に失敗しました", error);
+        alert("投票を保存できませんでした。通信状態をご確認ください。");
+    }finally{
+        pendingFavoriteKeys.delete(key);
+        updateFavoriteButtons(key);
+    }
+});
 function createXShareUrl({
     year,
     player,
@@ -1909,6 +2088,8 @@ function showPlayerDetail(year,player){
                 artist: row.artist,
                 song: row.song
             });
+        const key = favoriteKey(row);
+        const isFavorite = favoriteKeys.has(key);
 
         html += `
         <tr>
@@ -1920,14 +2101,27 @@ function showPlayerDetail(year,player){
 
         <tr class="share-row">
             <td colspan="4">
-                <a
-                    class="x-share-link"
-                    href="${escapeHtmlAttribute(shareUrl)}"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    好きな登場曲をXで共有！
-                </a>
+                <div class="share-actions">
+                    <button
+                        type="button"
+                        class="favorite-button"
+                          disabled
+                        data-favorite-key="${escapeHtmlAttribute(key)}"
+                        aria-pressed="${isFavorite}"
+                        aria-label="${isFavorite ? 'お気に入りを取り消す' : 'お気に入りに追加する'}"
+                    >
+                        <span class="favorite-heart" aria-hidden="true">${isFavorite ? '♥' : '♡'}</span>
+                        <span class="favorite-label">${isFavorite ? 'お気に入り済み' : 'お気に入り'}</span>
+                    </button>
+                    <a
+                        class="x-share-link"
+                        href="${escapeHtmlAttribute(shareUrl)}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        好きな登場曲をXで共有！
+                    </a>
+                </div>
             </td>
         </tr>
         `;
@@ -1956,6 +2150,7 @@ html += `
     detail.innerHTML = html;
 
     detail.classList.remove("hidden");
+    refreshFavoriteButtons(++detailGeneration);
 
     const header =
     document.querySelector(".header");
