@@ -1189,6 +1189,7 @@ fetch("archive_20261208.csv")
 
     setupYears();
     setupPlayerSearch();
+    openPlayerFromSharedLink();
 
 })
 .catch(error => {
@@ -1710,6 +1711,19 @@ function escapeHtmlAttribute(text){
 
 }
 
+// Xからの共有リンクで訪れた場合、指定選手の詳細を開く。
+// 指定がない場合や存在しない選手の場合は通常のトップ表示のままにする。
+function openPlayerFromSharedLink(){
+    const params = new URLSearchParams(window.location.search);
+    const player = params.get("player");
+    if(!player) return;
+
+    const matchingRow = allData.find(row => row.player === player);
+    if(!matchingRow) return;
+
+    showPlayerDetail(matchingRow.year, matchingRow.player);
+}
+
 function createXShareUrl({
     year,
     player,
@@ -1725,13 +1739,17 @@ function createXShareUrl({
         `●${song}／${artist}\n\n` +
         `阪神タイガース選手登場曲アーカイブ｜めんたむケント\n`;
 
-    const siteUrl =
-        "https://mentamkento.github.io/tigers-music/";
+    // 共有された選手の詳細を直接表示できるURLにする。
+    // 曲名・年度は投稿本文に残し、リンク先は選手詳細全体とする。
+    const siteUrl = new URL(
+        "https://mentamkento.github.io/tigers-music/"
+    );
+    siteUrl.searchParams.set("player", player);
 
     const params =
         new URLSearchParams({
             text: shareText,
-            url: siteUrl
+            url: siteUrl.toString()
         });
 
     return `https://x.com/intent/post?${params.toString()}`;
