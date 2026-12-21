@@ -22,10 +22,50 @@ jobs:
           workload_identity_provider: projects/678177219840/locations/global/workloadIdentityPools/tigers-music-github/providers/github-actions
           service_account: tigers-ranking-reader@tigers-music.iam.gserviceaccount.com
 
-      - name: Set up Google Cloud SDK
-        uses: google-github-actions/setup-gcloud@v3
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
-      - name: Verify authentication
+      - name: Install Firestore library
+        run: python -m pip install google-cloud-firestore
+
+      - name: Test Firestore read
         run: |
-          gcloud auth print-access-token > /dev/null
-          echo "Firebase authentication successful"
+          python - <<'PY'
+          from google.cloud import firestore
+
+          db = firestore.Client(project="tigers-music")
+
+          print("Firestoreへの接続を確認しています")
+
+          # 登場曲の参照を取得（最大20件）
+          songs = db.collection("votes").list_documents(
+              page_size=20
+          )
+
+          found = False
+
+          for index, song in enumerate(songs):
+              if index >= 20:
+                  break
+
+              # 投票記録を最大1件だけ確認
+              votes = song.collection("users").limit(1).stream()
+
+              for vote in votes:
+                  if vote.to_dict().get("voted") is True:
+                      found = True
+                  break
+
+              if found:
+                  break
+
+          if found:
+              print("Firestore read successful")
+              print("投票記録を正常に読み取れました")
+          else:
+              raise RuntimeError(
+                  "対象範囲で投票記録を確認できませんでした"
+              )
+          PY
