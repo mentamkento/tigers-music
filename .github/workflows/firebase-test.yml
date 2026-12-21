@@ -1,0 +1,31 @@
+name: Firebase Connection Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@v3
+        with:
+          project_id: tigers-music
+          workload_identity_provider: projects/678177219840/locations/global/workloadIdentityPools/tigers-music-github/providers/github-actions
+          service_account: tigers-ranking-reader@tigers-music.iam.gserviceaccount.com
+
+      - name: Set up Google Cloud SDK
+        uses: google-github-actions/setup-gcloud@v3
+
+      - name: Verify authentication
+        run: |
+          gcloud auth print-access-token > /dev/null
+          echo "Firebase authentication successful"
