@@ -1,0 +1,1056 @@
+<!DOCTYPE html><html lang="ja"><head><link rel="icon" type="image/png" href="favicon.png"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="阪神タイガース選手登場曲アーカイブの年度別みんなのお気に入りランキング。"><title>みんなのお気に入りランキング｜阪神タイガース選手登場曲アーカイブ｜めんたむケント</title><style>
+
+html{
+    overflow-y:scroll;
+}
+
+
+
+
+
+
+body{
+    font-family:sans-serif;
+    max-width:1200px;
+    margin:auto;
+    padding:0 20px 0px 20px;
+    line-height:1.6;
+
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    box-sizing:border-box;
+
+}
+
+
+.header{
+    position:sticky;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ffe201;
+    z-index:1000;    
+    margin-bottom:15px;
+}
+
+.sp-title{
+    display:none;
+}
+
+.sns-links{
+    display:flex;
+    align-items:flex-start;
+    padding-right:15px;
+    gap:5px;
+}
+.sns-item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-decoration:none;
+    color:#333;
+    font-size:20px;
+    font-weight:bold;
+}
+.sns-item img{
+    width:clamp(55px,10vw,100px);
+    height:clamp(55px,10vw,100px);
+    border-radius:0;
+}
+.sns-item span{
+    margin-top:2px;
+}
+    
+.youtube-link{
+    color:#cc0000;
+    font-weight:bold;
+    text-decoration:none;
+}
+.youtube-link:hover{
+    text-decoration:underline;
+}
+.x-link{
+    color:#333355;
+    font-weight:bold;
+    text-decoration:none;
+}
+.x-link:hover{
+    text-decoration:underline;
+}
+    
+h1{
+    margin:10px 0 20px 0;
+    font-size:clamp(20px,4vw,48px);
+
+    padding-left:10px
+}
+    
+h2{
+    margin-top:30px;
+}
+
+.top-message{
+    margin-left:5px;
+    color:#333;
+    font-weight:bold;
+    font-size:18px;
+}
+
+
+.year-selector{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:12px 0 5px 0;
+}
+
+.year-selector select{
+    width:110px;
+    margin:0;
+    padding:8px;
+    font-size:18px;
+}
+
+.year-selector span{
+    font-size:18px;
+
+}
+
+.search-guide{
+    background:#333;
+    color:#fff;
+
+    border-bottom:5px solid #ffe201;
+
+    padding:10px 20px 5px 20px;
+    margin:5px 0 5px 0;
+}
+
+.guide-title{
+    color:#ffe201;
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.guide-text{
+    margin-top:5px;
+    color:#fff;
+}
+
+.name-search-guide{
+    background:#333;
+    color:#fff;
+
+    border-bottom:5px  solid #ffe201;
+
+    padding:10px 20px;
+    margin:5px 0 0 0;
+}
+
+.name-search-title{
+    color:#ffe201;
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+#playerSearch{
+    width:100%;
+    box-sizing:border-box;
+
+    padding:10px 12px;
+
+    border:2px solid #aaa;
+    border-radius:5px;
+
+    background:#fff;
+    color:#333;
+
+    font-size:17px;
+}
+
+#playerSearch:focus{
+    border-color:#ffe201;
+    outline:none;
+}
+
+.name-search-text{
+    margin-top:8px;
+    color:#ddd;
+    font-size:14px;
+}
+
+.position-filter-caption{
+    margin-top:10px;
+    margin-bottom:4px;
+
+    color:#555;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.position-filter{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+
+    margin:0;
+}
+
+.position-filter-button{
+    flex:0 0 90px;
+    width:90px;
+    box-sizing:border-box;
+
+    margin:0;
+    padding:3px 6px;
+
+    border:2px solid transparent;
+    border-radius:5px;
+
+    color:#333;
+    font-size:14px;
+    font-weight:bold;
+    text-align:center;
+
+    cursor:pointer;
+}
+
+.position-filter-button:hover{
+    filter:brightness(0.95);
+}
+
+.position-filter-button.active{
+    border-color:#333;
+}
+
+.position-filter-button:not(.active){
+    opacity:0.72;
+}
+
+.pitcher-button{
+    background:#e9aac2;
+}
+
+.catcher-button{
+    background:#aac3e9;
+}
+
+.infielder-button{
+    background:#e9d0aa;
+}
+
+.outfielder-button{
+    background:#b7e9aa;
+}
+
+
+.no-search-result{
+    margin:15px 0 30px 0;
+    padding:15px 20px;
+
+    border-left:6px solid #ffe201;
+    border-top:3px solid #bbb;
+
+    background:rgba(255,255,255,0.9);
+    color:#333;
+}
+
+.no-search-result-title{
+    margin-bottom:8px;
+
+    font-size:18px;
+    font-weight:bold;
+}
+
+.no-search-result ul{
+    margin:0;
+    padding-left:22px;
+}
+
+.no-search-result li{
+    margin:4px 0;
+}
+
+
+.player{
+    position:relative;
+    padding:8px;
+    border-bottom:1px solid #bbb;
+    cursor:pointer;
+}
+.player::after{
+    content:"";
+    position:absolute;
+    top:3px;
+    bottom:3px;
+    right:0;
+    width:12px;
+    border-radius:3px;
+}
+
+.player:hover{
+    background:#f5f5f5;
+}
+.player.pitcher::after{
+    background:#ff84a9;
+}
+.player.catcher::after{
+    background:#84b5ff;
+}
+.player.infielder::after{
+    background:#f3ff84;
+}
+.player.outfielder::after{
+    background:#84ff8a;
+}
+
+.change-block{
+    margin-bottom:10px;
+}    
+
+.share-row td{
+    padding:1px 6px 3px 6px;
+
+    border-top:none;
+
+    background:#eeeeff;
+
+    text-align:right;
+    line-height:1.2;
+}
+
+.share-actions{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:8px;
+}
+.favorite-button{
+    display:inline-flex;
+    align-items:center;
+    gap:4px;
+    margin:0;
+    padding:4px 6px;
+    border:0;
+    background:transparent;
+    color:#333;
+    font-size:12px;
+    font-weight:bold;
+    line-height:1.2;
+    cursor:pointer;
+}
+.favorite-heart{
+    display:inline-block;
+    width:18px;
+    font-size:0;
+    line-height:1;
+    text-align:center;
+}
+
+.favorite-heart::before{
+    content:"♥";
+    font-size:17px;
+    color:transparent;
+    -webkit-text-stroke:1.3px #666;
+}
+
+.favorite-button[aria-pressed="true"] .favorite-heart::before{
+    color:#d60028;
+    -webkit-text-stroke:1.3px #d60028;
+}
+
+.favorite-button:disabled{opacity:0.65;cursor:wait;}
+.favorite-button:focus-visible{
+    outline:2px solid #0066cc;
+    outline-offset:2px;
+}
+.x-share-link{
+    display:inline-block;
+
+    margin:0;
+    padding:2px 6px;
+
+    color:#0066cc;
+
+    font-size:11px;
+    font-weight:bold;
+    text-decoration:underline;
+
+    cursor:pointer;
+}
+
+.x-share-link:visited{
+    color:#0066cc;
+}
+
+.x-share-link:hover{
+    color:#004999;
+}
+
+.x-share-link:focus-visible{
+    outline:2px solid #ffe201;
+    outline-offset:2px;
+}
+
+
+
+table{
+    width:100%;
+    table-layout:fixed;
+    border-collapse:collapse;
+    font-size:clamp(12px,2.5vw,16px);
+}
+
+th,
+td{
+    border:1px solid #ddd;
+    padding:8px;
+    vertical-align:top;
+    white-space:normal;
+    word-break:break-word;
+}
+
+th{
+    background:#ccc;
+}
+
+th:nth-child(1),
+td:nth-child(1){
+    width:30%;
+}
+
+th:nth-child(2),
+td:nth-child(2){
+    width:30%;
+}
+
+th:nth-child(3),
+td:nth-child(3){
+    width:20%;
+}
+
+th:nth-child(4),
+td:nth-child(4){
+    width:20%;
+}
+
+.hidden{
+    display:none;
+}
+
+button{
+    padding:8px 12px;
+    cursor:pointer;
+    margin-top:15px;
+    margin-bottom:15px;
+}
+
+#topButton{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    padding:10px 15px;
+    border:1px solid #555;
+    border-radius:8px;
+    background:#333;
+    color:#fff;
+    cursor:pointer;
+    display:none;
+    z-index:999;
+}
+
+#topButton:hover{
+    background:#555;
+}
+
+details{
+    margin-bottom:10px;
+    padding:10px;
+    border:1px solid #555;
+    border-radius:8px;
+    background:#fafafa;
+}
+summary{
+    cursor:pointer;
+    font-weight:bold;
+    list-style:none;
+}
+.game summary{
+    display:grid;
+    grid-template-columns:
+        20px    /* 矢印 */
+        110px   /* 日付 */
+        70px    /* 球場 */
+        25px    /* 勝敗 */
+        32px    /* 神 */
+        35px    /* 得点 */
+        20px    /* - */
+        35px    /* 得点 */
+        32px;   /* 相手 */
+
+    align-items:center;
+    gap:6px;
+    padding:5px 10px;
+}
+.game > summary::before{
+    justify-self:center;
+    margin-right:0;
+}
+.game{
+    margin:4px 0 4px 20px;
+    padding:5px;
+}
+.game > summary{
+    padding:0;
+    min-height: 22px;
+}
+
+
+
+summary::-webkit-details-marker{
+    display:none;
+}
+
+summary::before{
+    content:"";
+    display:inline-block;
+
+    width:8px;
+    height:8px;
+
+    margin-right:10px;
+
+    border-right:2px solid #666;
+    border-bottom:2px solid #666;
+
+    transform:rotate(-45deg);
+
+    transition:transform 0.2s;
+}
+
+details[open] > summary::before{
+    transform:rotate(45deg);
+}
+
+.date{
+    font-weight:bold;
+}
+.stadium{
+    text-align:left;
+}
+.team{
+    width:24px;
+    height:18px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:3px;
+
+    font-size:14px;
+    font-weight:bold;
+}
+.tigers{
+    background:#ffe201;
+    color:#000;
+    border:1px solid #000;
+}
+.carp{
+    background:#ff0000;
+    color:#fff;
+    border:1px solid #000;
+}
+.giants{
+    background:#ff8c00;
+    color:#000;
+    border:1px solid #000;
+}
+.dragons{
+    background:#002277;
+    color:#fff;
+    border:1px solid #000;
+}
+.baystars{
+    background:#0088ff;
+    color:#fff;
+    border:1px solid #000;
+}
+.swallows{
+    background:#0d8a47;
+    color:#000;
+    border:1px solid #000;
+}
+.fighters{
+    background:#70723c;
+    color:#fff;
+    border:1px solid #000;
+}
+.marines{
+    background:#333;
+    color:#fff;
+    border:1px solid #000;
+}
+.lions{
+    background:#090c99;
+    color:#fff;
+    border:1px solid #000;
+}
+
+.judge,
+.score,
+.dash{
+    text-align:center;
+}
+.score{
+    font-family: Consolas, Monaco, monospace;
+    font-weight:bold;
+    min-width:24px;
+}
+.win{
+    color:#008000;
+}
+.report{
+    padding:10px 20px;
+    line-height:1.6;
+}
+
+summary:hover{
+    color:#555;
+}
+
+.sp-date{
+    display:none;
+}
+
+#playerList{
+    margin-bottom:2em;
+}
+
+.mobile-break{
+    display:none;
+}
+
+@media (max-width:768px){
+
+    .pc-title{
+        display:none;
+    }
+    .sp-title{
+        display:block;
+    }
+    .sns-links{
+        padding-right:3px;
+        gap:3px;
+    }   
+    .sns-item{
+        font-size:10px;
+    }
+
+    .top-message{
+        font-size:12px;
+    }
+
+    .header,
+    footer{
+        margin-left:-20px;
+        margin-right:-20px;
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+
+
+    summary{
+        font-size:14px;
+    }
+    details{
+        font-size:12px;
+        padding:8px;
+        margin-bottom:15px;
+    }
+    details p{
+        margin-top:8px;
+        margin-bottom:8px;
+    }
+    p{
+        font-size:14px;
+    }
+
+    .game{
+        margin-left:0px;
+    }
+    .game > summary{
+        grid-template-columns:
+            20px   /* 矢印 */
+            65px   /* 日付 */
+            40px   /* 球場 */
+            15px   /* 勝敗 */
+            18px   /* 神 */
+            22px   /* 得点 */
+            10px   /* - */
+            22px   /* 得点 */
+            18px;  /* 相手 */
+        gap:2px;
+        font-size:11px;
+    }
+    .team{
+        width:16px;
+        height:14px;
+        font-size:10px;
+    }
+    .score{
+        font-size:11px;
+    }
+    .pc-date{
+        display:none;
+    }
+
+    .sp-date{
+        display:inline;
+    }
+    .year-number{
+        width:60px;
+        font-size:0.9em;
+    }
+    .mobile-break{
+        display:inline;
+    }
+
+    .year-selector{
+        gap:6px;
+    }
+
+    .year-selector select{
+        width:95px;
+        font-size:16px;
+    }
+
+    .year-selector span{
+        font-size:15px;
+    }
+
+    .guide-text{
+    margin-top:8px;
+    color:#ddd;
+    }
+
+    .search-guide{
+        padding:10px 12px 5px 12px;
+    }
+
+    .name-search-guide{
+        padding:10px 12px 5px 12px;
+    }
+
+    .name-search-title{
+        font-size:16px;
+    }
+
+    .guide-title{
+        font-size:16px;
+    }
+
+    #playerSearch{
+        font-size:16px;
+    }
+
+    .search-text{
+        font-size:12px;
+    }
+
+    .name-search-text{
+        font-size:12px;
+    }
+
+    .position-filter-caption{
+        margin-top:8px;
+        font-size:11px;
+    }
+
+    .position-filter{
+        gap:3px;
+    }
+
+    .position-filter-button{
+        flex:1 1 0;
+        width:auto;
+        min-width:0;
+
+        padding:6px 3px;
+
+        font-size:12px;
+    }
+
+    .no-search-result{
+        padding:12px;
+    }
+
+    .no-search-result-title{
+        font-size:16px;
+    }
+
+    .no-search-result ul{
+        font-size:12px;
+    }
+
+    .share-row td{
+        padding:1px 3px 2px 3px;
+    }
+
+      .x-share-link{
+        padding:2px 3px;
+        font-size:10px;
+      }
+      .favorite-button{
+          font-size:11px;
+          padding:4px 3px;
+      }
+      .favorite-heart{
+          font-size:0px;
+      }
+
+}
+
+
+.number{
+    display:inline-block;
+    width:55px;
+    background:#ffe201;
+    border-left:6px solid #d4b800;
+    padding-left:5px;
+    margin-right:10px;
+    color:#333;
+    font-weight:bold;
+}
+
+.player-title{
+    position:sticky;
+    top:var(--header-height);
+    color:#fff;
+    background:#333;
+    border-bottom:7px solid #ffe201;
+    padding:8px 10px;
+    font-size:clamp(24px,5vw,32px);
+    font-weight:bold;
+    z-index:900;
+    text-align: center;
+}
+
+.player-title-name{
+    line-height:1.2;
+}
+
+.player-title-kana{
+    margin-top:3px;
+
+    color:#ddd;
+
+    font-size:0.48em;
+    font-weight:normal;
+    line-height:1.2;
+    letter-spacing:0.08em;
+}
+
+
+@media (max-width:768px){
+
+.player-title{
+
+        margin-left:-20px;
+        margin-right:-20px;
+        padding-left:20px;
+        padding-right:20px;
+
+}
+
+}
+
+
+
+
+.playerlist-title{
+    border-bottom:3px solid #d4b800;
+}
+    
+.year-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:stretch;
+    background:#ffe201;
+    color:#333;
+    border-left:6px solid #d4b800;
+    margin-top:25px;
+    margin-bottom:0;
+    font-weight:bold;
+}
+.year-label{
+    padding:8px 12px;
+}
+.year-number{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:90px;
+    padding:0 12px;
+    font-size:1.0em;
+    color:#666;
+    font-style:italic;
+    font-family:Consolas, Monaco, monospace;
+}
+.year-number.pitcher{
+    background:#ff84a9;
+}
+.year-number.catcher{
+    background:#84b5ff;
+}
+.year-number.infielder{
+    background:#f3ff84;
+}
+.year-number.outfielder{
+    background:#84ff8a;
+}
+
+.year-card{
+    border:1px solid #ddd;
+    border-radius:0 0 10px 10px;
+    padding:15px;
+    margin-bottom:20px;
+    background:#fff;
+}
+
+.note-guide{
+    margin-top:15px;
+}
+
+.guide-table{
+    width:100%;
+    margin-top:10px;
+    border-collapse:collapse;
+    table-layout:fixed;
+}
+
+.guide-table th,
+.guide-table td{
+    border:1px solid #ddd;
+    padding:8px;
+    vertical-align:top;
+}
+
+.guide-table th:nth-child(1),
+.guide-table td:nth-child(1){
+    width:20%;
+}
+
+.guide-table th:nth-child(2),
+.guide-table td:nth-child(2){
+    width:80%;
+}
+
+
+
+
+html::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+    background-image:url("bg_koshien.jpg");
+    background-repeat:no-repeat;
+    background-position:center center;
+    background-size:cover;
+    opacity:0.3;
+    z-index:-1;
+}
+
+footer{
+    background:#333;
+    border-top:5px solid #ffe201;
+    padding-bottom:20px;
+
+    flex-grow:1;
+
+}
+
+footer details{
+    margin-top:5px;
+    margin-left:5px;
+    margin-right:5px;
+    background:#111;
+    border:1px solid #444;
+    color:#fff;
+}
+
+footer summary:hover{
+    color:#ddd;
+}
+
+footer summary::before{
+    border-right:2px solid #ddd;
+    border-bottom:2px solid #ddd;
+}
+
+    
+
+/* 共通サイトナビゲーション */
+.site-navigation a{max-width:100%;overflow-wrap:anywhere}
+.site-navigation{display:flex;flex-wrap:wrap;background:#333;border-bottom:4px solid #ffe201;gap:0}
+.site-navigation a{display:inline-block;padding:8px 16px;color:#fff;text-decoration:none;font-weight:bold;font-size:16px;border-right:1px solid #777}
+.site-navigation a[aria-current="page"]{background:#ffe201;color:#222}
+.site-navigation a:hover{background:#555;color:#ffe201}
+.site-navigation a[aria-current="page"]:hover{background:#ffe201;color:#222}
+@media(max-width:768px){.site-navigation{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}.site-navigation a{font-size:12px;padding:9px 8px}}
+
+/* ランキングページ専用 */
+.rank-guide{background:#333;color:#fff;border-bottom:5px solid #ffe201;padding:10px 20px 15px;margin:5px 0}
+.rank-guide h2{color:#ffe201;font-size:20px;margin:0 0 10px}
+.rank-guide label{font-weight:bold}.rank-guide select{padding:8px;font-size:18px}
+.rank-hint{font-size:13px;color:#ddd;margin:12px 0 0}
+.rank-title{border-bottom:3px solid #d4b800;font-size:24px;margin:24px 0 8px}
+.rank-results{background:rgba(255,255,255,.86);min-height:170px;margin-bottom:15px}
+.rank-notice{text-align:center;padding:32px 12px;font-weight:bold;line-height:1.8}
+.rank-entry{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:11px 8px;border-bottom:1px solid #bbb}
+.rank-place{background:#ffe201;border-left:5px solid #d4b800;font-weight:bold;text-align:center;padding:5px 2px;align-self:start}
+.rank-song{font-size:17px;font-weight:bold}.rank-artist{color:#444}.rank-player{font-size:14px;margin-top:4px}.rank-player a{color:#0056a6}
+.rank-updated{font-size:13px;color:#444}
+.rank-footer{margin-top:auto;min-height:50px}
+@media(max-width:768px){.rank-guide{padding:10px 12px}.rank-guide h2{font-size:17px}.rank-title{font-size:20px}.rank-entry{grid-template-columns:55px 1fr}}
+</style></head><body><nav class="site-navigation" aria-label="サイト内ナビゲーション"><a href="index.html">ホーム</a><a href="ranking.html" aria-current="page">みんなのお気に入りランキング</a></nav><div class="header">
+
+    <h1>
+    <span class="pc-title">
+        阪神タイガース選手登場曲アーカイブ
+    </span>
+
+    <span class="sp-title">
+        阪神タイガース<br>
+        選手登場曲アーカイブ
+    </span>
+    </h1>
+
+    <div class="sns-links">
+     <a class="sns-item"
+       href="https://www.youtube.com/@mentam_yanen"
+       target="_blank">
+        <img src="y_icon.png">
+        <span>YouTube</span>
+    </a>
+    <a class="sns-item"
+       href="https://x.com/mentambase"
+       target="_blank">
+        <img src="x_icon.png">
+        <span>X</span>
+    </a>
+    </div>
+
+</div><div class="top-message">
+    阪神タイガースの選手登場曲を<span class="mobile-break"><br></span>過去も含めて検索できるファンサイトです。
+</div><section class="rank-guide"><h2>🏆 みんなのお気に入りランキング</h2><label for="year">年度を選択：</label> <select id="year" aria-label="ランキングの年度"></select><p class="rank-hint">年度ごとに集計しています。ランキングは週1回更新予定です。</p></section><h2 class="rank-title">みんなのお気に入りランキング</h2><section class="rank-results" id="results" aria-live="polite"><div class="rank-notice">ランキング公開に向けて投票受付中です。</div></section><p class="rank-updated" id="updated"></p><footer class="rank-footer"></footer><script>
+(()=>{const y=document.getElementById('year'),res=document.getElementById('results'),updated=document.getElementById('updated');const safe=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));let catalog=[],counts=null;function render(){const group=counts?.years?.[y.value];if(!group?.published){res.innerHTML='<div class="rank-notice">この年度はランキング公開準備中です。<br>お気に入り投票への参加をお待ちしています。</div>';return}const byId=new Map(catalog.map(s=>[s.id,s]));const items=(group.ranking||[]).map((id,i)=>{const s=byId.get(id);return s?'<div class="rank-entry"><span class="rank-place">'+(i+1)+'位</span><div><div class="rank-song">'+safe(s.song)+'</div><div class="rank-artist">'+safe(s.artist)+'</div><div class="rank-player"><a href="index.html?player='+encodeURIComponent(s.player)+'">'+safe(s.player)+'</a>　背番号 '+safe(s.number)+'</div></div></div>':''}).join('');res.innerHTML=items||'<div class="rank-notice">表示可能な曲がありません。</div>'}y.addEventListener('change',render);Promise.all([fetch('ranking_catalog.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),fetch('ranking_counts.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([c,n])=>{catalog=c.songs||[];counts=n;const years=[...new Set(catalog.map(s=>String(s.year)))].sort((a,b)=>Number(b)-Number(a));y.innerHTML=years.map(v=>'<option value="'+safe(v)+'">'+safe(v)+'年</option>').join('');render();if(n?.generated_at){const d=new Date(n.generated_at);if(!isNaN(d.getTime()))updated.textContent='最終集計：'+d.toLocaleDateString('ja-JP',{timeZone:'Asia/Tokyo'})}}).catch(()=>{res.innerHTML='<div class="rank-notice">プレビュー用です。公開時はランキングデータと一緒に配置してください。</div>'})})();
+</script></body></html>
