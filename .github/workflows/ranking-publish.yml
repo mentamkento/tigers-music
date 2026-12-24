@@ -1,0 +1,72 @@
+name: Weekly ranking and Pages publish
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Sundays 03:17 UTC (12:17 JST). Schedule may be delayed by GitHub.
+    - cron: '17 3 * * 0'
+  push:
+    branches: [main]
+    paths:
+      - '*.html'
+      - '*.csv'
+      - '*.jpg'
+      - '*.png'
+      - '*.xml'
+      - 'ranking_update.py'
+      - 'prepare_ranking.py'
+      - 'ranking_catalog.json'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-ranking
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authenticate to Firestore (keyless)
+        uses: google-github-actions/auth@v3
+        with:
+          project_id: tigers-music
+          workload_identity_provider: projects/678177219840/locations/global/workloadIdentityPools/tigers-music-github/providers/github-actions
+          service_account: tigers-ranking-reader@tigers-music.iam.gserviceaccount.com
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install google-cloud-firestore
+      - run: python prepare_ranking.py
+      - run: python ranking_update.py --mode production
+      - name: Prepare public static files only
+        shell: bash
+        run: |
+          mkdir -p _site
+          shopt -s nullglob
+          for file in *.html *.css *.js *.jpg *.jpeg *.png *.svg *.ico *.csv *.xml; do
+            cp "$file" _site/
+          done
+          cp ranking_catalog.json ranking_counts.json _site/
+          touch _site/.nojekyll
+          test -f _site/index.html
+          test -f _site/ranking.html
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
