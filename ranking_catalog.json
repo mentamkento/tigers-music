@@ -1,0 +1,4524 @@
+{
+  "songs": [
+    {
+      "id": "3f787ac224a6598aa249183f063a194d457874f7c9c056ca65b29cd069ce2bee",
+      "year": "2023",
+      "player": "木浪 聖也",
+      "artist": "Fitz and the Tantrums",
+      "song": "HandClap",
+      "number": "0"
+    },
+    {
+      "id": "f7014a4ac1fbef88d8c0e117aeb16ae49482d4184ec058fa7c561f3fba358250",
+      "year": "2023",
+      "player": "木浪 聖也",
+      "artist": "平井大",
+      "song": "永遠に続く日々の階段を",
+      "number": "0"
+    },
+    {
+      "id": "45df2e0a6bd56599ada2d2c498cde778944999854c8bf721d42a86413f73a0c5",
+      "year": "2023",
+      "player": "森下 翔太",
+      "artist": "Farruko",
+      "song": "Pepas",
+      "number": "1"
+    },
+    {
+      "id": "cccbf11d7565a9766ef978cf375abe75912074860b7f236e2059592536def0bc",
+      "year": "2023",
+      "player": "森下 翔太",
+      "artist": "湘南乃風",
+      "song": "バブル",
+      "number": "1"
+    },
+    {
+      "id": "a1e6730c56ef68c95ece06ba110cd3635dce5a309f8ec445fff180569488ce24",
+      "year": "2023",
+      "player": "森下 翔太",
+      "artist": "湘南乃風",
+      "song": "Joker",
+      "number": "1"
+    },
+    {
+      "id": "a95633d2cc520815b58805fd7efe83183bed6dc943b75211fc8c85ba81ec25ab",
+      "year": "2023",
+      "player": "森下 翔太",
+      "artist": "Ado",
+      "song": "逆光",
+      "number": "1"
+    },
+    {
+      "id": "ab9960377921b6a27a59ae2537f08cfc5500d997162b098091007cd192b405a9",
+      "year": "2023",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "Life",
+      "number": "2"
+    },
+    {
+      "id": "9f9f42a9de66e90c51a2b65c906c147b061c7b431080ae5130f472a0a49e5f66",
+      "year": "2023",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "繋いでいけ",
+      "number": "2"
+    },
+    {
+      "id": "a06d5b4311201d5828c05b9a1f224e4c4c303afd0aa0599a43c6f7c47cd6c6b5",
+      "year": "2023",
+      "player": "大山 悠輔",
+      "artist": "あいみょん",
+      "song": "空の青さを知る人よ",
+      "number": "3"
+    },
+    {
+      "id": "776e636e04374ff39a572a80cb0d0fb3777d60577229249fb46eb57a62c8f948",
+      "year": "2023",
+      "player": "大山 悠輔",
+      "artist": "GReeeeN",
+      "song": "every",
+      "number": "3"
+    },
+    {
+      "id": "96ed8b31a01f56124106c78e8605c587e74e15850715effe4a26d2626cadf2d2",
+      "year": "2023",
+      "player": "大山 悠輔",
+      "artist": "AK-69",
+      "song": "START IT AGAIN",
+      "number": "3"
+    },
+    {
+      "id": "fba44829b387b1cf680cce98b91ab0baa4e0a86222ad3891fd88b23ca3b473bf",
+      "year": "2023",
+      "player": "大山 悠輔",
+      "artist": "GReeeeN",
+      "song": "ビリーヴ",
+      "number": "3"
+    },
+    {
+      "id": "951df082d4b62e5e3f6238861ab392b50f995eaf03ab11ee2b5d404b8ba6fb04",
+      "year": "2023",
+      "player": "大山 悠輔",
+      "artist": "Def Tech",
+      "song": "Bolero",
+      "number": "3"
+    },
+    {
+      "id": "3a1808b6dbdcdf71b07bf1886d575a78bcc767760bd479d6e8c4c9f56658b22a",
+      "year": "2023",
+      "player": "大山 悠輔",
+      "artist": "ONE OK ROCK",
+      "song": "キミシダイ列車",
+      "number": "3"
+    },
+    {
+      "id": "1e083b3a22c10b8b584207efa9cb01d912750fe0a6f03649a99168e2d80df5f3",
+      "year": "2023",
+      "player": "大山 悠輔",
+      "artist": "MAN WITH A MISSION",
+      "song": "Emotions",
+      "number": "3"
+    },
+    {
+      "id": "c34cca2825220bf5d3b8edef41822815f54ed70e6cb352d1bb24fd7aed37cec1",
+      "year": "2023",
+      "player": "熊谷 敬宥",
+      "artist": "Stray Kids",
+      "song": "CASE 143",
+      "number": "4"
+    },
+    {
+      "id": "7e3c4f34f613091ca0bd5ddc55e9cd1606de63c61aedb05fa0e752baaa5e99fa",
+      "year": "2023",
+      "player": "熊谷 敬宥",
+      "artist": "氷川きよし",
+      "song": "限界突破×サバイバー",
+      "number": "4"
+    },
+    {
+      "id": "0b97c167a82e19fc05d09510bae0bacdc97513fd1c7513b05ce661387ca09c5b",
+      "year": "2023",
+      "player": "近本 光司",
+      "artist": "C&K",
+      "song": "ドラマ",
+      "number": "5"
+    },
+    {
+      "id": "0f5e5b87c027a96512ebb8980f0602d7ed57697280f6a35008584eb80b2ce6da",
+      "year": "2023",
+      "player": "近本 光司",
+      "artist": "SUPER BEAVER",
+      "song": "予感",
+      "number": "5"
+    },
+    {
+      "id": "778d7ba9c6b0ef9ff4485890f76710c27c927b147a6723d4bcbb533733fd7a86",
+      "year": "2023",
+      "player": "近本 光司",
+      "artist": "SUPER BEAVER",
+      "song": "人として",
+      "number": "5"
+    },
+    {
+      "id": "0114790a9dbb2731e8ddaa0a4eaede41d3c70f8263ecd1542b81c65adf2620c1",
+      "year": "2023",
+      "player": "シェルドン・ノイジー",
+      "artist": "六四三プロジェクト",
+      "song": "NARUTO Main Theme",
+      "number": "7"
+    },
+    {
+      "id": "3108858413314703626425703e273ef68281f5114076816040e52da60e7ca0dd",
+      "year": "2023",
+      "player": "シェルドン・ノイジー",
+      "artist": "Moby",
+      "song": "Flower",
+      "number": "7"
+    },
+    {
+      "id": "d4a950645eacdbf09b584ddcdcc17a6cc3c874cdfd05cd1e9b3a106494b83207",
+      "year": "2023",
+      "player": "シェルドン・ノイジー",
+      "artist": "George Strait",
+      "song": "Take Me To Texas",
+      "number": "7"
+    },
+    {
+      "id": "fa82fcdc3be7a86e0d8571a923414b3c4da9d5324bda6516750bd4b8df18ddd9",
+      "year": "2023",
+      "player": "佐藤 輝明",
+      "artist": "LEX",
+      "song": "This is me",
+      "number": "8"
+    },
+    {
+      "id": "9a2dc1a5bf990d3292a800cb46781567be7053779aed6753fc3765f4700686c0",
+      "year": "2023",
+      "player": "佐藤 輝明",
+      "artist": "KICK THE CAN CREW",
+      "song": "マルシェ",
+      "number": "8"
+    },
+    {
+      "id": "a3da2d43f89fbac05bdc791d088fe423caed152ab5d708c4045eb05c2d22392d",
+      "year": "2023",
+      "player": "佐藤 輝明",
+      "artist": "Niko Moon",
+      "song": "Good Time",
+      "number": "8"
+    },
+    {
+      "id": "fd6022f8104bb4df969b11f3e055d36b1d3711f413478f6e596bbfececf9e62c",
+      "year": "2023",
+      "player": "佐藤 輝明",
+      "artist": "ELIONE",
+      "song": "Keep Going feat. CHICO CARLITO＆唾奇",
+      "number": "8"
+    },
+    {
+      "id": "b0cb78ad194a49c1e6a65b40ae493cb93d7f705d26ec5deb2dccf9b475e51db8",
+      "year": "2023",
+      "player": "髙山 俊",
+      "artist": "XG",
+      "song": "MASCARA",
+      "number": "9"
+    },
+    {
+      "id": "d8503fe4c1a4ce4d6a6f604d9891928eecf2b6f09b59621e61b354812501c656",
+      "year": "2023",
+      "player": "髙山 俊",
+      "artist": "Sarah L-ee",
+      "song": "Mr.Mastermind",
+      "number": "9"
+    },
+    {
+      "id": "522c1c0dd738cba3714afaf1217e37646769df0421ae55b27244a8a71f8f01bb",
+      "year": "2023",
+      "player": "髙山 俊",
+      "artist": "chay",
+      "song": "あともう少し",
+      "number": "9"
+    },
+    {
+      "id": "51781242e07a7c261d04ded0219dcc8cc6b9efdfd2524f081bc373cf2189ac2a",
+      "year": "2023",
+      "player": "髙山 俊",
+      "artist": "Nissy(西島隆弘)",
+      "song": "The Days",
+      "number": "9"
+    },
+    {
+      "id": "cdb93654b30d004a8e697487bccbc79e0c5d3164a4dc7ddf90d2703f1aa20ebf",
+      "year": "2023",
+      "player": "坂本 誠志郎",
+      "artist": "DISH//",
+      "song": "沈丁花",
+      "number": "12"
+    },
+    {
+      "id": "a86d86924470989adaec211cef0fc25c25e29535c7badac48f12263dd5981bcd",
+      "year": "2023",
+      "player": "坂本 誠志郎",
+      "artist": "BiSH",
+      "song": "オーケストラ",
+      "number": "12"
+    },
+    {
+      "id": "d950ac9c85f73ef8272266fc464cbbc6561a49e4911ab2bbe1f7243a56489bef",
+      "year": "2023",
+      "player": "坂本 誠志郎",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "僕のこと",
+      "number": "12"
+    },
+    {
+      "id": "d8f2ec4147a5733c120165bbe0f7edd36752851982ced794a78732f87c6fc5f2",
+      "year": "2023",
+      "player": "坂本 誠志郎",
+      "artist": "あいみょん",
+      "song": "満月の夜なら",
+      "number": "12"
+    },
+    {
+      "id": "030f521c6721f61c69f6a6c23cff9f4b8352261952f62729904c73d7043ed621",
+      "year": "2023",
+      "player": "岩崎 優",
+      "artist": "河野万里奈",
+      "song": "アイキャントライ",
+      "number": "13"
+    },
+    {
+      "id": "1883a09a666a67d96e82728ccdd0f4a134283817f832d83d6271ab95a28e357c",
+      "year": "2023",
+      "player": "岩貞 祐太",
+      "artist": "平井大",
+      "song": "Dream",
+      "number": "14"
+    },
+    {
+      "id": "1c34d4b603a401c3964384c1c64b721e354bee59a68f7606d5e3cec5164ac5a9",
+      "year": "2023",
+      "player": "岩貞 祐太",
+      "artist": "NiziU",
+      "song": "CLAP CLAP",
+      "number": "14"
+    },
+    {
+      "id": "3f899c5311dce372d1e22b8357cdbf520611946e4e62a26d171a4627bf82c39c",
+      "year": "2023",
+      "player": "西 純矢",
+      "artist": "DJ Khaled",
+      "song": "I'm The One ft. Justin Bieber, Quavo, Chance the Rapper, Lil Wayne",
+      "number": "15"
+    },
+    {
+      "id": "7819883a4751716cd7ed93c82589ed664a45745ab56a28ac77cd0f7303c0eb74",
+      "year": "2023",
+      "player": "西 純矢",
+      "artist": "AK-69",
+      "song": "Stronger",
+      "number": "15"
+    },
+    {
+      "id": "a6581282201f26581e280f142cf4191649f9a4c03c2da6f7632aaaf8d7f68334",
+      "year": "2023",
+      "player": "西 勇輝",
+      "artist": "光永亮太",
+      "song": "always",
+      "number": "16"
+    },
+    {
+      "id": "ce0f3ed241cdf32918ffdce4cf5a432d59a318be22ea17f4c1c2250e9a887546",
+      "year": "2023",
+      "player": "西 勇輝",
+      "artist": "スピッツ",
+      "song": "運命の人",
+      "number": "16"
+    },
+    {
+      "id": "c3ca6bdafa48c26a43f31c9ec8714edd10a0281b4612840f8082a790422c2c98",
+      "year": "2023",
+      "player": "青柳 晃洋",
+      "artist": "ウルフルズ",
+      "song": "サムライソウル",
+      "number": "17"
+    },
+    {
+      "id": "7456ea83bd5bf4251e2e1ff8e82568f1a5f933d6a2245d302ae60282052aa942",
+      "year": "2023",
+      "player": "青柳 晃洋",
+      "artist": "明石家さんま",
+      "song": "Mr.アンダースロー",
+      "number": "17"
+    },
+    {
+      "id": "292b895df55acc25e54364565411ab8bb6caf1c8528054622425bba43a068d98",
+      "year": "2023",
+      "player": "馬場 皐輔",
+      "artist": "T.レックス",
+      "song": "20センチュリー・ボーイ",
+      "number": "18"
+    },
+    {
+      "id": "d9a77c06e0c63fca135e37ca3b49828ba8a98265fe7da59a1e40ff61c5f9c740",
+      "year": "2023",
+      "player": "森木 大智",
+      "artist": "GReeeeN",
+      "song": "ビリーヴ",
+      "number": "20"
+    },
+    {
+      "id": "3206435efb5c7c879d912988771a5f37e19e3d3c1cb540b4ceee60a490de8e9e",
+      "year": "2023",
+      "player": "秋山 拓巳",
+      "artist": "EXILE ATSUSHI",
+      "song": "Put it on the line",
+      "number": "21"
+    },
+    {
+      "id": "ac66465f92037f0f5fe695aa364175285beb434bc7c218b48328675bd0d86595",
+      "year": "2023",
+      "player": "秋山 拓巳",
+      "artist": "Creepy Nuts",
+      "song": "パッと咲いて散って灰に",
+      "number": "21"
+    },
+    {
+      "id": "acda9b6b9b38a85398643fd1182f3550a4d28e10d02db12f30d4d1fe3fc1a6c7",
+      "year": "2023",
+      "player": "ブライアン・ケラー",
+      "artist": "Lacrae & Andy Mineo",
+      "song": "Coming in Hot",
+      "number": "24"
+    },
+    {
+      "id": "031368d95e74b1328409e7e7f28d9dd8a4c848bede1bb29f10d5a6c7497751ef",
+      "year": "2023",
+      "player": "渡邉 諒",
+      "artist": "GReeeeN",
+      "song": "pride",
+      "number": "25"
+    },
+    {
+      "id": "2562550e065c5aaa41ba370191c37fea3201bc033491c13dee89e3ed6f25b1c5",
+      "year": "2023",
+      "player": "北條 史也",
+      "artist": "DISH//",
+      "song": "ありのまんまが愛しい君へ",
+      "number": "26"
+    },
+    {
+      "id": "27a51226689cb89309b9026c6830fc84385db21afc4707a1478c5eb1b541b4a0",
+      "year": "2023",
+      "player": "伊藤 将司",
+      "artist": "BEANIE",
+      "song": "Skaai",
+      "number": "27"
+    },
+    {
+      "id": "1d30394359d5c840e3ddd75565149ebd08c02636b3f75a643795bb493153d6c2",
+      "year": "2023",
+      "player": "伊藤 将司",
+      "artist": "ゴールデンボンバー",
+      "song": "まさし",
+      "number": "27"
+    },
+    {
+      "id": "6557470b02b486a18bdb8af4cfab6790acdba94ebffc41eeeb9269f17bd610f6",
+      "year": "2023",
+      "player": "鈴木 勇斗",
+      "artist": "-",
+      "song": "スターウォーズのテーマ",
+      "number": "28"
+    },
+    {
+      "id": "ab570c6f4cb553533d45ec6627d48b0d8b959f72a11aafe0fba0fbb37cebda0b",
+      "year": "2023",
+      "player": "髙橋 遥人",
+      "artist": "to the top",
+      "song": "小山翔吾",
+      "number": "29"
+    },
+    {
+      "id": "ff94e7f5b6ed2339169c58b8137a9f152be79fb01249067bf0153345f0f7421d",
+      "year": "2023",
+      "player": "門別 啓人",
+      "artist": "Snoop Dodd & Wiz Khalifa",
+      "song": "Young Wild & Free ft. Bruno Mars",
+      "number": "30"
+    },
+    {
+      "id": "50b9cbc66253cd5e4e084f5ad5badff45ef0bc43bdcaba582c190147f0807eb1",
+      "year": "2023",
+      "player": "井上 広大",
+      "artist": "HIPPY",
+      "song": "君に捧げる応援歌",
+      "number": "32"
+    },
+    {
+      "id": "c18d863e76fbb0934e8625e46cd959782a7554935c04bb5a64cc86a3f20c9bbe",
+      "year": "2023",
+      "player": "井上 広大",
+      "artist": "米米CLUB",
+      "song": "浪漫飛行",
+      "number": "32"
+    },
+    {
+      "id": "8517f41259ea5f659600ef8813774d6fc622a1e39d1715a25b2837466e7d2c37",
+      "year": "2023",
+      "player": "糸原 健斗",
+      "artist": "FREAK",
+      "song": "誓いの歌",
+      "number": "33"
+    },
+    {
+      "id": "74758ccb1ff49a9170350b79ea5bdbd4717298b644fcacdef3ae23679666a439",
+      "year": "2023",
+      "player": "二保 旭",
+      "artist": "TEE",
+      "song": "虹",
+      "number": "34"
+    },
+    {
+      "id": "917b9ff1f5946dab27f0896c143376d34dfe0ac13c5237839ce8013767c0f8c4",
+      "year": "2023",
+      "player": "才木 浩人",
+      "artist": "緑黄色社会",
+      "song": "始まりの歌",
+      "number": "35"
+    },
+    {
+      "id": "80cb8634246cbc0253b6b6598ff6097a5e66c1a2322d52d5731c38ce9a53a82b",
+      "year": "2023",
+      "player": "浜地 真澄",
+      "artist": "Mr.Children",
+      "song": "ヒカリノアトリエ",
+      "number": "36"
+    },
+    {
+      "id": "91cce13dea9998a8db7589d7e000ef56f29941203ef386476b8dc944fdd278ca",
+      "year": "2023",
+      "player": "及川 雅貴",
+      "artist": "遊助",
+      "song": "オセロ(オリジナル)",
+      "number": "37"
+    },
+    {
+      "id": "31c8bc50990d606ef73be8ffe231ac06b29a47bdf9238fa0c5a5ce1b49553ab0",
+      "year": "2023",
+      "player": "小幡 竜平",
+      "artist": "MOCA",
+      "song": "No rain, No rainbow(小幡バージョン)",
+      "number": "38"
+    },
+    {
+      "id": "8afac7319490129aa6c4af649a40e1a6dc47989fb2c2b6efa6da0332fd09601a",
+      "year": "2023",
+      "player": "榮枝 裕貴",
+      "artist": "ケツメイシ",
+      "song": "走り続けた日々",
+      "number": "39"
+    },
+    {
+      "id": "61b477ca6c679dfa62e73dc5764df67b1b4ae5472e2353fb596459b642165c2a",
+      "year": "2023",
+      "player": "榮枝 裕貴",
+      "artist": "Ado",
+      "song": "逆光",
+      "number": "39"
+    },
+    {
+      "id": "75b733a51b10ad5cd5f4d745679989962fafacb94520ad60431bb63c75d3f0d2",
+      "year": "2023",
+      "player": "井坪 陽生",
+      "artist": "FUNKY MONKEY BABYS",
+      "song": "太陽おどり ～新八王子音頭～",
+      "number": "40"
+    },
+    {
+      "id": "e48a49737fdc0d7ee069f5604c1360a9d51f3df8af488561c11e8fd1face3513",
+      "year": "2023",
+      "player": "村上 頌樹",
+      "artist": "日向坂46",
+      "song": "青春の馬",
+      "number": "41"
+    },
+    {
+      "id": "3396a85165638c581b1fcee9735ecaee13db8888b408abc4fe97030a11587dea",
+      "year": "2023",
+      "player": "カイル・ケラー",
+      "artist": "Yeah Yeah Yeahs",
+      "song": "Heads Will Roll (A-Trak Remix)",
+      "number": "42"
+    },
+    {
+      "id": "9e008226dd561eecc8b469f2a4cfd67e0e2c6d851d05929902cd8eff939f571c",
+      "year": "2023",
+      "player": "髙濱 祐仁",
+      "artist": "平井大",
+      "song": "題名のない今日",
+      "number": "43"
+    },
+    {
+      "id": "869ccf1fed8552805933547039c36e0703f6ef76062a033f1d5625971930eba2",
+      "year": "2023",
+      "player": "髙濱 祐仁",
+      "artist": "Jonas Blue",
+      "song": "Rise",
+      "number": "43"
+    },
+    {
+      "id": "7a3760180befe3c83bc562faf616c019248503582ff837f4590f50ad456fb2b8",
+      "year": "2023",
+      "player": "戸井 零士",
+      "artist": "山猿",
+      "song": "常超",
+      "number": "44"
+    },
+    {
+      "id": "714a2ce9ee61afbcf5046b6052026109b72b7c036894c73b0ec8853e091c82ef",
+      "year": "2023",
+      "player": "遠藤 成",
+      "artist": "Justin Bieber",
+      "song": "Never Say Never feat. Jaden Smith",
+      "number": "45"
+    },
+    {
+      "id": "4d868d1b6f3f5e7c4d80bf944246b5380b680dd0461a24b9cd7b2992ba2419e9",
+      "year": "2023",
+      "player": "島本 浩也",
+      "artist": "THE BEAT GARDEN",
+      "song": "Start Over",
+      "number": "46"
+    },
+    {
+      "id": "1b20ce2397dc7c4bd556d25ab9a6fe6fe727a293809db702d8edb15f4c390711",
+      "year": "2023",
+      "player": "桐敷 拓馬",
+      "artist": "浜田省吾",
+      "song": "J.BOY",
+      "number": "47"
+    },
+    {
+      "id": "b3b25d0eb2b03727008069fbd2dfaa29e5a6e301dcb5ffb837cdb5372e8d6aa2",
+      "year": "2023",
+      "player": "茨木 秀俊",
+      "artist": "DOBERMAN INFINTY",
+      "song": "we are the one",
+      "number": "48"
+    },
+    {
+      "id": "19d5becf0d475d2ac18defe5513bcb6cd8d374d554a26c8e9283fa7c4095ece8",
+      "year": "2023",
+      "player": "大竹 耕太郎",
+      "artist": "Back number",
+      "song": "水平線",
+      "number": "49"
+    },
+    {
+      "id": "a3486728f535bdec4996871d042db020d3008e75d0e11422f7e542683e9b8557",
+      "year": "2023",
+      "player": "大竹 耕太郎",
+      "artist": "RefRise",
+      "song": "人生ゲーム",
+      "number": "49"
+    },
+    {
+      "id": "675687737102e9b3a48b91d1adebca6cc5ef9bb700c8c79e53fc0be26b78ed9a",
+      "year": "2023",
+      "player": "富田 蓮",
+      "artist": "ONE OK ROCK",
+      "song": "We are",
+      "number": "50"
+    },
+    {
+      "id": "52c7f0a30ed209e0d85faeb92fddfca9ec82c30526de66085900bcc98c518121",
+      "year": "2023",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "ハイライト(中野バージョン)",
+      "number": "51"
+    },
+    {
+      "id": "c1767e142f61f589c13e2b0e26adcd487df77334140b91b6f3badb26714c0fd2",
+      "year": "2023",
+      "player": "中野 拓夢",
+      "artist": "GReeeeN",
+      "song": "歩み",
+      "number": "51"
+    },
+    {
+      "id": "f054806d36f7537995c53fe17faef0a72f11127976c8e50e45e1eec9590c8ace",
+      "year": "2023",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "雑草",
+      "number": "51"
+    },
+    {
+      "id": "ab3068c7adab6b1e9724eadbeb47714b2de9a5ea80cd4274ce6bec4da9f45386",
+      "year": "2023",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "チョベリグ",
+      "number": "51"
+    },
+    {
+      "id": "7209c4af971f88ae2ae60f6de75dbf55059efa187462766d58d01db3a2702463",
+      "year": "2023",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "必ず何かの天才",
+      "number": "51"
+    },
+    {
+      "id": "600b093a3572f65505c1e048725df41321506ae75914484a6e573ba46983c698",
+      "year": "2023",
+      "player": "島田 海吏",
+      "artist": "澤野弘之",
+      "song": "Barricades",
+      "number": "53"
+    },
+    {
+      "id": "766395c9f1761936f484af56ec17b92c033b92fdf349c67782e10018194baf54",
+      "year": "2023",
+      "player": "島田 海吏",
+      "artist": "Back number",
+      "song": "ベルベットの詩",
+      "number": "53"
+    },
+    {
+      "id": "e4ff3e56b75dea7a1c7e6ec9b2d3851f1d195a258c7be0dff6ce4d90ec16956b",
+      "year": "2023",
+      "player": "加治屋 蓮",
+      "artist": "ロードオブメジャー",
+      "song": "大切なもの",
+      "number": "54"
+    },
+    {
+      "id": "71d2c6884f26f8793d63d6f50df2979842eadbc724249d66adf85f936946b5e6",
+      "year": "2023",
+      "player": "ヨハン・ミエセス",
+      "artist": "Bad Bunny",
+      "song": "YO VISTO ASÌ",
+      "number": "55"
+    },
+    {
+      "id": "92800434c3c75b14f3c549b07aa0ad9cdc5c09b57bb18f5e57b69309c5fc00fb",
+      "year": "2023",
+      "player": "ヨハン・ミエセス",
+      "artist": "Biyonce",
+      "song": "Crazy In Love ft. Jay Z",
+      "number": "55"
+    },
+    {
+      "id": "d1b4c392899c0f8413afc95dc28ff948447242815ade9d7904402ca0e9d3e178",
+      "year": "2023",
+      "player": "ヨハン・ミエセス",
+      "artist": "可愛くてごめん",
+      "song": "HoneyWorks feat. ちゅーたん(CV：早見沙織)",
+      "number": "55"
+    },
+    {
+      "id": "626561235a4505d8baecf755bad29c56c57d0ad92fd5b9e21fbc1670546425a6",
+      "year": "2023",
+      "player": "小林 慶祐",
+      "artist": "Mr.Children",
+      "song": "Prelude",
+      "number": "56"
+    },
+    {
+      "id": "7f6acda1cee43c7076c2c54fc083cac39926dcb112fc3521ded571bea3e749d1",
+      "year": "2023",
+      "player": "長坂 拳弥",
+      "artist": "L'Arc~en~Ciel",
+      "song": "Driver's High",
+      "number": "57"
+    },
+    {
+      "id": "b483e0691ed0a24cb88288b2feb354ae1ca00d26441c2dcde800f942716a782b",
+      "year": "2023",
+      "player": "長坂 拳弥",
+      "artist": "Ichigo",
+      "song": "STONE OCEAN",
+      "number": "57"
+    },
+    {
+      "id": "08256c2fe5f3a874fa416c8c2461eb7df09a05d244132df733980e20fce8895d",
+      "year": "2023",
+      "player": "前川 右京",
+      "artist": "ZARD",
+      "song": "負けないで",
+      "number": "58"
+    },
+    {
+      "id": "f163c5732d5c8d5a2ae0a0d7338f848cadcc099fbf3137b7dade1678bdba821a",
+      "year": "2023",
+      "player": "前川 右京",
+      "artist": "かりゆし58",
+      "song": "アンマー",
+      "number": "58"
+    },
+    {
+      "id": "b02b666398f604c4c14e7a3340824ccfbec62e19748fa41c1f1c0254ac0ab4e7",
+      "year": "2023",
+      "player": "藤田 健斗",
+      "artist": "ゆず",
+      "song": "ヒカレ",
+      "number": "59"
+    },
+    {
+      "id": "4d0132a85d5f53b0c5b378cb633ee58a0bf11603f669c14146eded917aa6d78d",
+      "year": "2023",
+      "player": "小野寺 暖",
+      "artist": "FIELD OF VIEW",
+      "song": "DAN DAN 心魅かれてく",
+      "number": "60"
+    },
+    {
+      "id": "b85d0f2d9fbfe5f518a48593ab58ba35053a3af7f816569835e165a43b20cca7",
+      "year": "2023",
+      "player": "小野寺 暖",
+      "artist": "Bigfumi",
+      "song": "Giant Killing",
+      "number": "60"
+    },
+    {
+      "id": "edc99eb4004f05546e6046e70c9d7a4c94d78379d75b4aaa24786e6c1fd63729",
+      "year": "2023",
+      "player": "豊田 寛",
+      "artist": "Ms.OOJA",
+      "song": "It's OK",
+      "number": "61"
+    },
+    {
+      "id": "8eba66fb5fac49832cea543b1c3b84406e06682306774122c8a95bfeb76570bd",
+      "year": "2023",
+      "player": "豊田 寛",
+      "artist": "HRVY, Matoma",
+      "song": "Good Vibes",
+      "number": "61"
+    },
+    {
+      "id": "c2488155b1337d953e1c72e8906dc1c6459181c6eb87af1f20cabec112868c45",
+      "year": "2023",
+      "player": "植田 海",
+      "artist": "嵐",
+      "song": "Happiness",
+      "number": "62"
+    },
+    {
+      "id": "031b34bcefc8551a259fa398ad04b1e419b9a18999d04a8422fa47dc59bcac87",
+      "year": "2023",
+      "player": "板山 祐太郎",
+      "artist": "Andy Grammer",
+      "song": "Don’t Give Up On Me",
+      "number": "63"
+    },
+    {
+      "id": "74487f6d10d854a0d5a16f0f8b0f146c1e2eb66ee2f36f3324b49efbcceeff48",
+      "year": "2023",
+      "player": "板山 祐太郎",
+      "artist": "甲斐バンド",
+      "song": "HERO(ヒーローになる時、それは今)",
+      "number": "63"
+    },
+    {
+      "id": "d5547fa8f78b808832cfff78153b7e1f792d9d4c2163a6067de33d8f47203256",
+      "year": "2023",
+      "player": "岡留 英貴",
+      "artist": "ORANGE RANGE",
+      "song": "チャンピオーネ",
+      "number": "64"
+    },
+    {
+      "id": "df3052fc01ca2a1a571ae8211d5080853f2205530af38a8bbaa3dc02e131fb5b",
+      "year": "2023",
+      "player": "岡留 英貴",
+      "artist": "お願いマッスル（カバー）",
+      "song": "なかやまきんに君 & Singing Cosplayer Hikari",
+      "number": "64"
+    },
+    {
+      "id": "acdbee4af46a499fcfbb02ca91b7226e87dbb6a6680199f1023672ecda9be780",
+      "year": "2023",
+      "player": "湯浅 京己",
+      "artist": "ベリーグッドマン",
+      "song": "オドリバ☆ジャポニカ",
+      "number": "65"
+    },
+    {
+      "id": "a0c6d4f034f152c53d7b604e1665403fb9f00060cde3f84b6d20d59b808d39b7",
+      "year": "2023",
+      "player": "湯浅 京己",
+      "artist": "Novelbright",
+      "song": "ラストシーン",
+      "number": "65"
+    },
+    {
+      "id": "1767afbbb7994f27cb680c75b09ea45ac1a74e8ce5cc92956a91e72a5af6ff60",
+      "year": "2023",
+      "player": "小川 一平",
+      "artist": "イマジン・ドラゴンズ",
+      "song": "Believer",
+      "number": "66"
+    },
+    {
+      "id": "333f49631a93c019a88ed80b836e677f3c3cd0bcea71c4eb6c4801c7de4ada66",
+      "year": "2023",
+      "player": "髙寺 望夢",
+      "artist": "DOBERMAN INFINITY",
+      "song": "6 -Six-",
+      "number": "67"
+    },
+    {
+      "id": "c34a0fbfe1f8158f40f314e879fedbcd3ee8d4c41d4b7c0c95de006a958edef8",
+      "year": "2023",
+      "player": "中川 勇斗",
+      "artist": "AK-69",
+      "song": "Forever Young",
+      "number": "68"
+    },
+    {
+      "id": "a1426266bcb9e53b431a41e7e8f38f284395753480f811988f93879237a51347",
+      "year": "2023",
+      "player": "石井 大智",
+      "artist": "高橋優",
+      "song": "HIGH FIVE",
+      "number": "69"
+    },
+    {
+      "id": "2f2c97cea0f5ff697f0b1544fe6e5b1796f4f64ec6d1d15bb330062095ea8f4c",
+      "year": "2023",
+      "player": "渡邊 雄大",
+      "artist": "落合みつを",
+      "song": "少年が見た未来へ",
+      "number": "92"
+    },
+    {
+      "id": "cdf352448f5ddc21bf5c550e53606c5a21bd872522f5f3a542311145910aa0ac",
+      "year": "2023",
+      "player": "岩田 将貴",
+      "artist": "乃木坂46",
+      "song": "Against",
+      "number": "93"
+    },
+    {
+      "id": "e8d354c842242e8e670b7c849bd57d9d6d6a90b432867f28d5d5141a8d7b026b",
+      "year": "2023",
+      "player": "原口 文仁",
+      "artist": "-",
+      "song": "-",
+      "number": "94"
+    },
+    {
+      "id": "613930785f8b648c6c11f31d131880dfcec7fd35894018d44339b0cf45298291",
+      "year": "2023",
+      "player": "片山 雄哉",
+      "artist": "矢沢永吉",
+      "song": "止まらないHa～Ha",
+      "number": "95"
+    },
+    {
+      "id": "5774a3c21ea41f8e67d81595dadaeedd855978a0af168bc8b75e73d28f19d27f",
+      "year": "2023",
+      "player": "片山 雄哉",
+      "artist": "Eminem",
+      "song": "Lose Yourself",
+      "number": "95"
+    },
+    {
+      "id": "0e7d2761e9fb619315e5862febb0119e6640f566b3a4c1a2022e5c4ba6b1eec7",
+      "year": "2023",
+      "player": "コルテン・ブルワー",
+      "artist": "Kid Rock",
+      "song": "Tennessee Mountain Top",
+      "number": "98"
+    },
+    {
+      "id": "eaaabaab01b763edc2bd41a77aec81ac7156e4bd9c01b5464544eb6e1ff86217",
+      "year": "2023",
+      "player": "ジェレミー・ビーズリー",
+      "artist": "Metallica",
+      "song": "For Whom The Bell Tolls (Remastered)",
+      "number": "99"
+    },
+    {
+      "id": "e03a3a0f0586c29f7a9a9293564411157fcc1537aafae50b781b41e8229c291f",
+      "year": "2023",
+      "player": "野口 恭佑",
+      "artist": "TWICE",
+      "song": "Talk that Talk",
+      "number": "121"
+    },
+    {
+      "id": "f19391d7e2dfadd9009efbff0196a608a4c79910b9a9b4d9940f7eec690a34f0",
+      "year": "2023",
+      "player": "野口 恭佑",
+      "artist": "TWICE",
+      "song": "The Feels",
+      "number": "121"
+    },
+    {
+      "id": "8ad951451857c311152cb059b706044e15311de20c589e8d65da52622ff01323",
+      "year": "2023",
+      "player": "望月 惇志",
+      "artist": "平井大",
+      "song": "EndlessSky",
+      "number": "124"
+    },
+    {
+      "id": "fbe8a62fc2c57772932e85d039f38aea981348a3e8ebc97e6c9d1adce90b7a7e",
+      "year": "2023",
+      "player": "伊藤 稜",
+      "artist": "緑黄色社会",
+      "song": "陽はまた昇るから",
+      "number": "125"
+    },
+    {
+      "id": "6989e3671d5cdd233f707b059660d6782bd77f0ccef3e63b67341326c1a28a23",
+      "year": "2023",
+      "player": "川原 陸",
+      "artist": "Back number",
+      "song": "スーパースターになったら",
+      "number": "127"
+    },
+    {
+      "id": "111cc2715acc6cfe9ad7cac8ef2322edc25a52ce2f16baa9442b7a8a234710d8",
+      "year": "2023",
+      "player": "佐藤 蓮",
+      "artist": "Mr.Children",
+      "song": "終わりなき旅",
+      "number": "130"
+    },
+    {
+      "id": "77817d289f5fce9b29b986ceea76c8a7b96901e5455a4006e0c226a240a244b9",
+      "year": "2023",
+      "player": "山本 泰寛",
+      "artist": "Little Glee Monster",
+      "song": "明日へ",
+      "number": "0"
+    },
+    {
+      "id": "be66210b8fe4bbbb868bffa311a10925d4151bd17c9cae8633ec100e5602eb01",
+      "year": "2024",
+      "player": "木浪 聖也",
+      "artist": "Fitz and the Tantrums",
+      "song": "HandClap",
+      "number": "0"
+    },
+    {
+      "id": "9bcc56c3ef7b4a526454f516515d19b28a2dfc1342a99cdca01d791739d0eae8",
+      "year": "2024",
+      "player": "木浪 聖也",
+      "artist": "若旦那",
+      "song": "守るべきもの",
+      "number": "0"
+    },
+    {
+      "id": "832c02eaf6cf0d054e919be3319102c5069e6cba69b5e11a187489d8f071fa37",
+      "year": "2024",
+      "player": "森下 翔太",
+      "artist": "湘南乃風",
+      "song": "Left & Right ～名も無き足跡～",
+      "number": "1"
+    },
+    {
+      "id": "f8fb3b35c400f61b3ad5c25076b2aa65a518c2bc2067fcb2aadfa6911725f114",
+      "year": "2024",
+      "player": "森下 翔太",
+      "artist": "Ado",
+      "song": "逆光",
+      "number": "1"
+    },
+    {
+      "id": "6e8dad903eee66c7f35cc589824fad27b2cc649bd04ed17c006a1c089e13f185",
+      "year": "2024",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "Life",
+      "number": "2"
+    },
+    {
+      "id": "33ac8e98b7c51ca6ec04a2e42875c2162591f2493948b30f7a50124598583bb7",
+      "year": "2024",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "繋いでいけ",
+      "number": "2"
+    },
+    {
+      "id": "e921d2473a079d2dab6c9eba4cdd488dc799fa31a6ce92285a7c8cafe5d04e03",
+      "year": "2024",
+      "player": "梅野 隆太郎",
+      "artist": "東京ディズニーリゾート",
+      "song": "ジャンボリミッキー！",
+      "number": "2"
+    },
+    {
+      "id": "16bbe0334f36e081d5370e26b9f1f3ba23bae70d6cd2889c852fec378293e9ea",
+      "year": "2024",
+      "player": "梅野 隆太郎",
+      "artist": "反町隆史",
+      "song": "POISON ～言いたい事も言えないこんな世の中は～",
+      "number": "2"
+    },
+    {
+      "id": "6628fce7447c3e8ba3a26fd40d67c5bdfc15295953ec5e8a4945a5e752a3a521",
+      "year": "2024",
+      "player": "大山 悠輔",
+      "artist": "Mr.Children",
+      "song": "Brand new planet",
+      "number": "3"
+    },
+    {
+      "id": "6fbe857913733f9a6076df8abab3b30ee7f6764b97f34ae117618efc07b51a84",
+      "year": "2024",
+      "player": "大山 悠輔",
+      "artist": "Def Tech",
+      "song": "Bolero",
+      "number": "3"
+    },
+    {
+      "id": "4b80cf48b3b17fb3f1b693de75249b07ecbf18cbc0b86400e71ab4d09cfc3ff2",
+      "year": "2024",
+      "player": "大山 悠輔",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "In the Morning",
+      "number": "3"
+    },
+    {
+      "id": "5c8c7d01e94c9a40e26a3d16a048c2238e9b2a2487566295e67820bccc4b0e73",
+      "year": "2024",
+      "player": "大山 悠輔",
+      "artist": "湘南乃風",
+      "song": "炎天夏",
+      "number": "3"
+    },
+    {
+      "id": "5a271c6f090b918d3a7be378eeb7f05d9e4cd47caffc25634445427f61e9abf6",
+      "year": "2024",
+      "player": "大山 悠輔",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "ケセラセラ",
+      "number": "3"
+    },
+    {
+      "id": "f56bc95e4f27878f30ac6f1d00855307763de7f598a8a89b3815d86f9503c506",
+      "year": "2024",
+      "player": "熊谷 敬宥",
+      "artist": "DOBERMAN INFINITY",
+      "song": "Never Change",
+      "number": "4"
+    },
+    {
+      "id": "0fdfcac281b575b50e5a9f55f179853abe6e302078a88b43425c6b9c4a8379dd",
+      "year": "2024",
+      "player": "熊谷 敬宥",
+      "artist": "WEST.",
+      "song": "ええじゃないか",
+      "number": "4"
+    },
+    {
+      "id": "3a72f239892ef1fd8df8099b60c19edb8d3d4ab9cda3e7ab8496bb6ae0c047d7",
+      "year": "2024",
+      "player": "近本 光司",
+      "artist": "C&K",
+      "song": "ドラマ",
+      "number": "5"
+    },
+    {
+      "id": "22a719a7d4fff6809c1618c3f89e19ddfefb900d839bac4f399238505f441c9b",
+      "year": "2024",
+      "player": "近本 光司",
+      "artist": "LONGMAN",
+      "song": "spiral",
+      "number": "5"
+    },
+    {
+      "id": "918f116ff7f94b322d8fe317d90251517b0a0ddb6acacfd5f63b77a2200073f4",
+      "year": "2024",
+      "player": "近本 光司",
+      "artist": "SUPER BEAVER",
+      "song": "人として",
+      "number": "5"
+    },
+    {
+      "id": "b96a8cdaf78a1dc1b4cfa24dd9f04476b4c85bda8ec2ff2bf193957b9e9a0d29",
+      "year": "2024",
+      "player": "シェルドン・ノイジー",
+      "artist": "George Strait",
+      "song": "Take Me To Texas",
+      "number": "7"
+    },
+    {
+      "id": "7ea3e58d0ae0ff9c204540d488bc6f6e9484360a3b62f52d1d4f64ebee4fa2d2",
+      "year": "2024",
+      "player": "シェルドン・ノイジー",
+      "artist": "Jax Jones, MNEK",
+      "song": "Where Did You Go?",
+      "number": "7"
+    },
+    {
+      "id": "b472880f9f21587ee792cf655d027aa499b5318b2882cc038265685937d73cb8",
+      "year": "2024",
+      "player": "佐藤 輝明",
+      "artist": "Morgan Wallen",
+      "song": "You Proof",
+      "number": "8"
+    },
+    {
+      "id": "373e3d1e68bcd6952f492cb44b1e48fb43a2319f681ba54660b376ec3d8dcd38",
+      "year": "2024",
+      "player": "佐藤 輝明",
+      "artist": "KICK THE CAN CREW",
+      "song": "マルシェ",
+      "number": "8"
+    },
+    {
+      "id": "d7b9e4f96ca4f5c90a684165bbb0bfeeeda61af5d8a43f8300257a259d5fe837",
+      "year": "2024",
+      "player": "佐藤 輝明",
+      "artist": "Niko Moon",
+      "song": "Good Time",
+      "number": "8"
+    },
+    {
+      "id": "e5cc50f88a84a9d869e0285fab2d9227362bc6fc8d87e90235795e49673056c5",
+      "year": "2024",
+      "player": "坂本 誠志郎",
+      "artist": "DISH//",
+      "song": "沈丁花",
+      "number": "12"
+    },
+    {
+      "id": "9f50e6f3a0a6683dfe87a77d11adc8f5a4e1435292fdb6af639ced5863df7cc2",
+      "year": "2024",
+      "player": "坂本 誠志郎",
+      "artist": "BiSH",
+      "song": "オーケストラ",
+      "number": "12"
+    },
+    {
+      "id": "8ba6536284e0ad007be36cfc344001c5f12c6bd1039bf0e15db0cccfa1168b5e",
+      "year": "2024",
+      "player": "坂本 誠志郎",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "Dear",
+      "number": "12"
+    },
+    {
+      "id": "bafd5b4b30cca463aa8282eedbe593e4e283bee978921a9d8fc1cd7123398629",
+      "year": "2024",
+      "player": "坂本 誠志郎",
+      "artist": "あいみょん",
+      "song": "満月の夜なら",
+      "number": "12"
+    },
+    {
+      "id": "6b5dd756665f26907b6fd124cf65240065dfaac57587b4a7ce20ebf73b548c0c",
+      "year": "2024",
+      "player": "坂本 誠志郎",
+      "artist": "あいみょん",
+      "song": "ラッキーカラー",
+      "number": "12"
+    },
+    {
+      "id": "c794bc134739971bb59dbdabf23a9a7f9a4cba881c6629bd93f7c7fc13223384",
+      "year": "2024",
+      "player": "坂本 誠志郎",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "僕のこと",
+      "number": "12"
+    },
+    {
+      "id": "4ddfaf1e436d64879a373fcc6c03ad1404ae843295fd22117659c5dd075c6189",
+      "year": "2024",
+      "player": "岩崎 優",
+      "artist": "作曲：林哲司",
+      "song": "「RAIJIN『雷神』」清水エスパルス公式選手入場曲",
+      "number": "13"
+    },
+    {
+      "id": "80b8cada6169ccece4f1429bb6a1ed0d597f535d30b5a811042a23849fbfb7a7",
+      "year": "2024",
+      "player": "岩貞 祐太",
+      "artist": "平井大",
+      "song": "Dream",
+      "number": "14"
+    },
+    {
+      "id": "fde9dd9361547bece4fc95ed212e4c981248278348c544f45ae7db4fed7d2a8e",
+      "year": "2024",
+      "player": "岩貞 祐太",
+      "artist": "NiziU",
+      "song": "CLAP CLAP",
+      "number": "14"
+    },
+    {
+      "id": "53d8e0db7a5ab036dda17563849515837d7fdb568d385b9ac35822fbe85d03b0",
+      "year": "2024",
+      "player": "西 純矢",
+      "artist": "DJ Khaled",
+      "song": "I'm The One ft. Justin Bieber, Quavo, Chance the Rapper, Lil Wayne",
+      "number": "15"
+    },
+    {
+      "id": "9de832000566d02353046c59a03a54c0fca40e75ad50daef3d06daefb3b48ee5",
+      "year": "2024",
+      "player": "西 純矢",
+      "artist": "AK-69",
+      "song": "Stronger",
+      "number": "15"
+    },
+    {
+      "id": "c51db3331e01fb21acc348fc8c8d21ae8bd81563d4deb32e5b64ee0c502c80df",
+      "year": "2024",
+      "player": "西 勇輝",
+      "artist": "光永亮太",
+      "song": "always",
+      "number": "16"
+    },
+    {
+      "id": "43a152518d99f2a20954f79721ac8826a31f109f1ca9048682cecf57fdb68dba",
+      "year": "2024",
+      "player": "西 勇輝",
+      "artist": "EXILE",
+      "song": "Together",
+      "number": "16"
+    },
+    {
+      "id": "7ededdcbcbf342ef16a8dbba7bc439dca9787b82f092d4af01c1e9bd3ec0adf1",
+      "year": "2024",
+      "player": "青柳 晃洋",
+      "artist": "ウルフルズ",
+      "song": "サムライソウル",
+      "number": "17"
+    },
+    {
+      "id": "a52e537f657b5e46de1d72bda044859dccf8cba445c0f0721b847c1ff5fdd0a5",
+      "year": "2024",
+      "player": "青柳 晃洋",
+      "artist": "明石家さんま",
+      "song": "Mr.アンダースロー",
+      "number": "17"
+    },
+    {
+      "id": "b13a6d391b6a57a9a7f1564d0a61db9b9adbb23333026acc1b99fc5e35e9c4be",
+      "year": "2024",
+      "player": "下村 海翔",
+      "artist": "GReeeeN",
+      "song": "花唄",
+      "number": "19"
+    },
+    {
+      "id": "0461e9d67adbfd2337cdbdd694e6d407c0c9cfaa3a64f0d811e76f10a8aa6a29",
+      "year": "2024",
+      "player": "森木 大智",
+      "artist": "TWICE",
+      "song": "FANCY",
+      "number": "20"
+    },
+    {
+      "id": "93bd8f4a6ea9721a908a5547cfb7412a6da86a2028c208fe99d93d1eca618946",
+      "year": "2024",
+      "player": "秋山 拓巳",
+      "artist": "EXILE ATSUSHI",
+      "song": "Put it on the line",
+      "number": "21"
+    },
+    {
+      "id": "df40adcdd0311b585eff4abd0542452ca83d8f14b1e61919b038311a64fa1394",
+      "year": "2024",
+      "player": "秋山 拓巳",
+      "artist": "Creepy Nuts",
+      "song": "パッと咲いて散って灰に",
+      "number": "21"
+    },
+    {
+      "id": "65d0115ba6030204ae8974a7d485947d4f47f72bbc2bfa3663849d7d4030a9b6",
+      "year": "2024",
+      "player": "渡邉 諒",
+      "artist": "GReeeeN",
+      "song": "pride",
+      "number": "25"
+    },
+    {
+      "id": "7355a99d66b6adb4bcbc0d3429ce379e6617eaf2bd862df67b2896e5fa35b752",
+      "year": "2024",
+      "player": "椎葉 剛",
+      "artist": "The ROOTLESS",
+      "song": "One day",
+      "number": "26"
+    },
+    {
+      "id": "609e115575eec3e26e6f92ca883ee04549c60dc3659e1113df1659ae23dac792",
+      "year": "2024",
+      "player": "伊藤 将司",
+      "artist": "AK-69 & ¥ellow Bucks",
+      "song": "The Mountain",
+      "number": "27"
+    },
+    {
+      "id": "fca8484d5bbe9853e8cd2d700c2b0e1893eca5fbb0ecd221d6dab2bfd01d018a",
+      "year": "2024",
+      "player": "伊藤 将司",
+      "artist": "ゴールデンボンバー",
+      "song": "まさし",
+      "number": "27"
+    },
+    {
+      "id": "bdc9808f22da1c50c21aaab61f9fe15fb8a9775a00eb4f7b02820124f806a251",
+      "year": "2024",
+      "player": "鈴木 勇斗",
+      "artist": "-",
+      "song": "スターウォーズのテーマ",
+      "number": "28"
+    },
+    {
+      "id": "458a7653f44d41cb4ec37d16876d179528d5a20cf5fef4bf4f1cf8f2972ed9be",
+      "year": "2024",
+      "player": "髙橋 遥人",
+      "artist": "Aqua Timez",
+      "song": "決意の朝に",
+      "number": "29"
+    },
+    {
+      "id": "383eb14410e824c36cbf8950ec14fdefe68f1736cada9e97691ad2cce6e830dd",
+      "year": "2024",
+      "player": "髙橋 遥人",
+      "artist": "シカ部",
+      "song": "シカ色デイズ",
+      "number": "29"
+    },
+    {
+      "id": "271f7ed7f8e155d6013c8977570adf98dc7d0dc2992a4f2b47accd2c84a4bbd4",
+      "year": "2024",
+      "player": "門別 啓人",
+      "artist": "BAD HOP",
+      "song": "Day N Night",
+      "number": "30"
+    },
+    {
+      "id": "53a897a2067edc9752bdbc5cde887a42fdcd5a2425aecf8a37a2f27bf4c943d2",
+      "year": "2024",
+      "player": "井上 広大",
+      "artist": "-",
+      "song": "オリジナル曲",
+      "number": "32"
+    },
+    {
+      "id": "f34ec8181e98c85058e29de11a79e4c1f407d71a48adc88ded93d59e47f57f09",
+      "year": "2024",
+      "player": "井上 広大",
+      "artist": "寿君",
+      "song": "バタフライエフェクト",
+      "number": "32"
+    },
+    {
+      "id": "5ade909bba0bb8c8f339c4a727e1d0ccd4ebf61a009819bcfca08ab9b04b7d3c",
+      "year": "2024",
+      "player": "井上 広大",
+      "artist": "BASS MASTER",
+      "song": "Gwaan to di Top feat.寿君＆BIG BEAR",
+      "number": "32"
+    },
+    {
+      "id": "6dd0635548a11eef2d05d944324868ebc2a27960c7d46c903d7903a02fdd0465",
+      "year": "2024",
+      "player": "糸原 健斗",
+      "artist": "FREAK",
+      "song": "誓いの歌",
+      "number": "33"
+    },
+    {
+      "id": "403baa0cbe9bd8c66842645b4ccb62a541d4a1dd8e02c9cc57106291a1910a0f",
+      "year": "2024",
+      "player": "漆原 大晟",
+      "artist": "Ava Max",
+      "song": "Kings & Queens",
+      "number": "34"
+    },
+    {
+      "id": "d1ad7058fb6fba92b9355a33398325739c1d2e9330a9716d2f467b132de824c8",
+      "year": "2024",
+      "player": "才木 浩人",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "Magic",
+      "number": "35"
+    },
+    {
+      "id": "826c1927b04be6fc2bf1386bb8600a9fd74ff140109aa912e5c5a0b86273d4ca",
+      "year": "2024",
+      "player": "才木 浩人",
+      "artist": "Ado",
+      "song": "向日葵",
+      "number": "35"
+    },
+    {
+      "id": "9472e4b9fd6147e44d1f53cf44bf1e24a9975625baea6cab57906fa20fa9fc08",
+      "year": "2024",
+      "player": "浜地 真澄",
+      "artist": "Mr.Children",
+      "song": "ヒカリノアトリエ",
+      "number": "36"
+    },
+    {
+      "id": "1d0e451183b486bc8959a54de78da4fff745042e20e50e1b02050bcccb300862",
+      "year": "2024",
+      "player": "及川 雅貴",
+      "artist": "遊助",
+      "song": "オセロ(オリジナル)",
+      "number": "37"
+    },
+    {
+      "id": "e9e34ea76886a928814c28e72b44cd6a99fc2c6a343cb972656320a9a5802524",
+      "year": "2024",
+      "player": "小幡 竜平",
+      "artist": "MOCA",
+      "song": "No rain, No rainbow(小幡バージョン)",
+      "number": "38"
+    },
+    {
+      "id": "a3db44736a5625e94de339f4ea21494318e54378bc875cfd40fbbe40cb0c4e86",
+      "year": "2024",
+      "player": "榮枝 裕貴",
+      "artist": "ケツメイシ",
+      "song": "LOVE LOVE SUMMER",
+      "number": "39"
+    },
+    {
+      "id": "25f367b7ba0e18ef5a279118d64724ad99ce454b30b11989eade72c36418bc55",
+      "year": "2024",
+      "player": "榮枝 裕貴",
+      "artist": "菅野祐悟",
+      "song": "END TITLE",
+      "number": "39"
+    },
+    {
+      "id": "e97c362d7659db44cf51d9fee1e8e7cde4043982c9d16cc36bb3eafd4e701124",
+      "year": "2024",
+      "player": "井坪 陽生",
+      "artist": "FUNKY MONKEY BABYS",
+      "song": "太陽おどり ～新八王子音頭～",
+      "number": "40"
+    },
+    {
+      "id": "ddb83910321b22b28ea25092070ad2e9d4877a11e31ece74246bbea0c90905f0",
+      "year": "2024",
+      "player": "井坪 陽生",
+      "artist": "TWICE",
+      "song": "I CAN'T STOP ME",
+      "number": "40"
+    },
+    {
+      "id": "a60524db5e5c432c4a61284c0f2247ea220d24dcab4b81556e7da49baa6d4150",
+      "year": "2024",
+      "player": "村上 頌樹",
+      "artist": "Alan Walker",
+      "song": "Alone",
+      "number": "41"
+    },
+    {
+      "id": "16fa1697d90516d4d2007a255aeefc781ea6496ae4c6f10725636ce6d73d90de",
+      "year": "2024",
+      "player": "村上 頌樹",
+      "artist": "TWICE",
+      "song": "GO HARD",
+      "number": "41"
+    },
+    {
+      "id": "226beac0ad3a0edd05234f38fd2dee2ae1eaf5ca67a97c2d4e89c13ef33fbafe",
+      "year": "2024",
+      "player": "村上 頌樹",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "soranji",
+      "number": "41"
+    },
+    {
+      "id": "c3fbbaca683730bf486c641324e3ae4e7841caaad5c46b66ade3fe9077457512",
+      "year": "2024",
+      "player": "髙濱 祐仁",
+      "artist": "平井大",
+      "song": "題名のない今日",
+      "number": "43"
+    },
+    {
+      "id": "6b9a9f120ead6b8323b3d31577e6c023b7037e864513dc999c931fa44748d299",
+      "year": "2024",
+      "player": "髙濱 祐仁",
+      "artist": "Jonas Blue",
+      "song": "Rise",
+      "number": "43"
+    },
+    {
+      "id": "e44f4b9a201774f182da8c94787270c6708b33e22ff53686a9b832f793849944",
+      "year": "2024",
+      "player": "戸井 零士",
+      "artist": "山猿",
+      "song": "常超",
+      "number": "44"
+    },
+    {
+      "id": "eb1a38d586b1e868f84bf4a36cad666a6de83f6c1d98b49516c0abe7079fb6cf",
+      "year": "2024",
+      "player": "戸井 零士",
+      "artist": "GADORO",
+      "song": "PINO",
+      "number": "44"
+    },
+    {
+      "id": "b8a83b2b36b78338646f40fb389aefdf2de6431cd5af73d25806f83be88ebb76",
+      "year": "2024",
+      "player": "遠藤 成",
+      "artist": "VOG",
+      "song": "道程(オリジナル曲)",
+      "number": "45"
+    },
+    {
+      "id": "69817395b8da344a4dc7a12f11512cce6d0cd4ae6293aeec457a5c8afbb4962d",
+      "year": "2024",
+      "player": "島本 浩也",
+      "artist": "THE BEAT GARDEN",
+      "song": "Start Over",
+      "number": "46"
+    },
+    {
+      "id": "a445c80d8306858af31d0da3e9e6e58b7b8537521e843225aceb1b5a105c378a",
+      "year": "2024",
+      "player": "桐敷 拓馬",
+      "artist": "浜田省吾",
+      "song": "J.BOY",
+      "number": "47"
+    },
+    {
+      "id": "093a1912ebb5e8a9b7d6ada45a461d4eb817570abaa905ac1630dacddd63d818",
+      "year": "2024",
+      "player": "桐敷 拓馬",
+      "artist": "yosugala",
+      "song": "スペードのエース",
+      "number": "47"
+    },
+    {
+      "id": "10558d9df130a1b56db80c42db95639cd950e6722696024338a779c1ce2289f9",
+      "year": "2024",
+      "player": "茨木 秀俊",
+      "artist": "DOBERMAN INFINTY",
+      "song": "we are the one",
+      "number": "48"
+    },
+    {
+      "id": "674a7c47adb7455f8c1fb1add02c81fbc3d0b085d1d3b7ad5a8fd679c4ab7f1b",
+      "year": "2024",
+      "player": "大竹 耕太郎",
+      "artist": "Back number",
+      "song": "水平線",
+      "number": "49"
+    },
+    {
+      "id": "d05f23f6767270aa3f80b8cf209a47a9f5494447b44763a400c33923711c6033",
+      "year": "2024",
+      "player": "大竹 耕太郎",
+      "artist": "八代亜紀",
+      "song": "雨の慕情",
+      "number": "49"
+    },
+    {
+      "id": "1065136a883133a4de317b1dcfe0607126cfc6db7d71c95671e107267deffbce",
+      "year": "2024",
+      "player": "大竹 耕太郎",
+      "artist": "ソルティー・シュガー",
+      "song": "走れコウタロー",
+      "number": "49"
+    },
+    {
+      "id": "488686fe7a5f52761b20e50c2e38a06035d3db4c42515a9d39de785bffa27991",
+      "year": "2024",
+      "player": "富田 蓮",
+      "artist": "Fall Out Boy",
+      "song": "The Phoenix",
+      "number": "50"
+    },
+    {
+      "id": "a888ac5bd8c51584e08df8f1f71510b17a28caf4767c7d5eaffebf3a4a1999db",
+      "year": "2024",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "ハイライト(中野バージョン)",
+      "number": "51"
+    },
+    {
+      "id": "bedbb48260967692679448686668b6ae848fd1d0201e365a37a7b69d2719c446",
+      "year": "2024",
+      "player": "中野 拓夢",
+      "artist": "Crush",
+      "song": "Love You With All Heart",
+      "number": "51"
+    },
+    {
+      "id": "7741b0673183b9eab1f4383daa78eed881b3bd8de1d2a6f7a69b1d9cd6ca0525",
+      "year": "2024",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "CLASSIC",
+      "number": "51"
+    },
+    {
+      "id": "426bbec7b9668ec46d3cd0887db4c48945695e812195a45cbdf2a4187deec0aa",
+      "year": "2024",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "Dreamer",
+      "number": "51"
+    },
+    {
+      "id": "47f7d8c1454ecf4b3ef2c78e1244e4630616cf8b8a3fde7ffd3244475ab62037",
+      "year": "2024",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "チョベリグ",
+      "number": "51"
+    },
+    {
+      "id": "6ab3feef4e997ebc0674c9696ce59afdfabd944036c0a60981feb965cedf2943",
+      "year": "2024",
+      "player": "山田 脩也",
+      "artist": "ONE OK ROCK",
+      "song": "キミシダイ列車",
+      "number": "52"
+    },
+    {
+      "id": "86cefe39a45d24c8f4d5a62415b47f9a1bc4d928c7591a7c6a07f76779f042d8",
+      "year": "2024",
+      "player": "島田 海吏",
+      "artist": "澤野弘之",
+      "song": "Barricades",
+      "number": "53"
+    },
+    {
+      "id": "9cfff827e1eb454029dc72519f6bf14c34f459794b8146c33cfe7717800d883c",
+      "year": "2024",
+      "player": "加治屋 蓮",
+      "artist": "ロードオブメジャー",
+      "song": "大切なもの",
+      "number": "54"
+    },
+    {
+      "id": "eace39194239280171b2f23689a111cad1cc3a11cd9108fef669fb2bd062556b",
+      "year": "2024",
+      "player": "ヨハン・ミエセス",
+      "artist": "AKB48",
+      "song": "365日の紙飛行機",
+      "number": "55"
+    },
+    {
+      "id": "5018f8f0f04b81b30ed6aeade310cea53b45c5c99a528bd648c9b5d552f7733d",
+      "year": "2024",
+      "player": "百﨑 蒼生",
+      "artist": "井上絃",
+      "song": "幸せについて、僕が考えたこと",
+      "number": "56"
+    },
+    {
+      "id": "1e83dfa5966d5bf944c7055615a46d2e9a7a075b309cc83bd098df60e7279bcd",
+      "year": "2024",
+      "player": "百﨑 蒼生",
+      "artist": "百足＆韻マン",
+      "song": "君のまま",
+      "number": "56"
+    },
+    {
+      "id": "8a859b6cc02ceeaf6d7cdb842b1d56093966f5e753ef8cad899ebe69f410e7a7",
+      "year": "2024",
+      "player": "長坂 拳弥",
+      "artist": "GLAY",
+      "song": "サバイバル",
+      "number": "57"
+    },
+    {
+      "id": "39bd7e0e36b7ae6c58933c5c8ecd609693982aa8a668521d284affd3e407ed14",
+      "year": "2024",
+      "player": "長坂 拳弥",
+      "artist": "sana",
+      "song": "Heaven’s falling down",
+      "number": "57"
+    },
+    {
+      "id": "d2782bd25087fcb06edb706bf35a535b8a0c2e114af8f8be0ed75c3824a723d9",
+      "year": "2024",
+      "player": "前川 右京",
+      "artist": "ZARD",
+      "song": "負けないで",
+      "number": "58"
+    },
+    {
+      "id": "f3fc1bfc20d1e076edb2f691e22dcea576b591737ef39794d04d5970e08a9642",
+      "year": "2024",
+      "player": "前川 右京",
+      "artist": "かりゆし58",
+      "song": "アンマー",
+      "number": "58"
+    },
+    {
+      "id": "00adc9b2dbdda47684126f32c6362c3a80c713f4672cadbd996833c1b79ded22",
+      "year": "2024",
+      "player": "前川 右京",
+      "artist": "大事MANブラザーズバンド",
+      "song": "それが大事",
+      "number": "58"
+    },
+    {
+      "id": "71b6638a2b2c2d841ee124c12fc0a78e2582eef993397a1e72e03623a709d91d",
+      "year": "2024",
+      "player": "藤田 健斗",
+      "artist": "Vaundy",
+      "song": "しわあわせ",
+      "number": "59"
+    },
+    {
+      "id": "1d51ce34a280de0d6327f469f9ebfdf8b3eee1d93d07da51f6e94c3f7a892f4e",
+      "year": "2024",
+      "player": "小野寺 暖",
+      "artist": "FIELD OF VIEW",
+      "song": "DAN DAN 心魅かれてく",
+      "number": "60"
+    },
+    {
+      "id": "6b1e3eabd2b459bafe1d86d1b32b1dcd31f2c1f3029784c886ffde826ea586d5",
+      "year": "2024",
+      "player": "小野寺 暖",
+      "artist": "Bigfumi",
+      "song": "Giant Killing",
+      "number": "60"
+    },
+    {
+      "id": "ac9d2976bb8abe73f1ad3f9c361086c5e6566a9d43b50c8fb02ae48aba9c0d90",
+      "year": "2024",
+      "player": "豊田 寛",
+      "artist": "安田レイ",
+      "song": "Brand New Day",
+      "number": "61"
+    },
+    {
+      "id": "0af76e41761409433523df305f1521711bc6176109e8c9d994fdb94166bcc909",
+      "year": "2024",
+      "player": "豊田 寛",
+      "artist": "ゆず",
+      "song": "REASON",
+      "number": "61"
+    },
+    {
+      "id": "2a07a4de1c439fb46188c967a2c6fb2e454284aa512b026fad869fd4d481fc26",
+      "year": "2024",
+      "player": "植田 海",
+      "artist": "嵐",
+      "song": "Happiness",
+      "number": "62"
+    },
+    {
+      "id": "169d8d3d4f210e95c2faa56e1f6299304aa6733639125cb474fe0d9b2b1b6ff0",
+      "year": "2024",
+      "player": "石黒 佑弥",
+      "artist": "SUPER BEAVER",
+      "song": "決心",
+      "number": "63"
+    },
+    {
+      "id": "ee031b11c28d25f90fb44e575998cf244a55c6153a547275ad294ba76a91ac95",
+      "year": "2024",
+      "player": "岡留 英貴",
+      "artist": "ORANGE RANGE",
+      "song": "ミチシルベ～ a road home ～",
+      "number": "64"
+    },
+    {
+      "id": "8a9d6ceeff61db2e38f7a0110703c832f0a3540f52db207083b6f013e16c6134",
+      "year": "2024",
+      "player": "湯浅 京己",
+      "artist": "Novelbright",
+      "song": "ODYSSEY",
+      "number": "65"
+    },
+    {
+      "id": "dc7ab1b7ec456f695418a658bcb19776e589f1311f7c388dd1512ecccbd565b5",
+      "year": "2024",
+      "player": "湯浅 京己",
+      "artist": "ベリーグッドマン",
+      "song": "Hello",
+      "number": "65"
+    },
+    {
+      "id": "cc7f267b606b92c2ae1daf0aa1aa60e324d2651fe50ee28e92193a8948799be7",
+      "year": "2024",
+      "player": "津田 淳哉",
+      "artist": "作曲:佐藤直紀",
+      "song": "Departure(「GOOD LUCK!!」より)",
+      "number": "66"
+    },
+    {
+      "id": "40b5e251656f3139dd364542344414de27847df9ee3c9c69d721ec6986db1ca7",
+      "year": "2024",
+      "player": "髙寺 望夢",
+      "artist": "DOBERMAN INFINITY",
+      "song": "6 -Six-",
+      "number": "67"
+    },
+    {
+      "id": "8368ca9c9af5ae6f7d7cffafd11f066fc427def17b48cfc625792d32a9ba657c",
+      "year": "2024",
+      "player": "中川 勇斗",
+      "artist": "AK-69",
+      "song": "Divine Wind -KAMIKAZE-",
+      "number": "68"
+    },
+    {
+      "id": "fe9ecd68d4fdb8b8369b79bf3a603705647ae695b7914f8f7764e212752c7446",
+      "year": "2024",
+      "player": "中川 勇斗",
+      "artist": "AK-69",
+      "song": "Ride Wit Us",
+      "number": "68"
+    },
+    {
+      "id": "24ba380a043f9855b870a3a9472e373a800d73a358d4ce9f70ca2d66e711463b",
+      "year": "2024",
+      "player": "石井 大智",
+      "artist": "高橋優",
+      "song": "HIGH FIVE",
+      "number": "69"
+    },
+    {
+      "id": "aea296b4a1224ced5133e5712bdb71e24383c6a38871af49afc9f981332555c5",
+      "year": "2024",
+      "player": "川原 陸",
+      "artist": "Back number",
+      "song": "スーパースターになったら",
+      "number": "92"
+    },
+    {
+      "id": "640451d75689a520a45d4989a21d44cc85318b615802dfa865618049f280893f",
+      "year": "2024",
+      "player": "岩田 将貴",
+      "artist": "乃木坂46",
+      "song": "僕の衝動",
+      "number": "93"
+    },
+    {
+      "id": "1579f8af1ea4e902f5e67dab9ca1160df6702a98d9dd225d58cd1ee9a42bb73a",
+      "year": "2024",
+      "player": "原口 文仁",
+      "artist": "MONKEY MAJIK",
+      "song": "空はまるで",
+      "number": "94"
+    },
+    {
+      "id": "84e79afa9bcc3ea959dc9010707f7f6c4f9168f0e0f7cc1c74831dfba7101138",
+      "year": "2024",
+      "player": "片山 雄哉",
+      "artist": "iKON",
+      "song": "Driving Slowly",
+      "number": "95"
+    },
+    {
+      "id": "f648fd252927a8fbf6115d6c1bc84fd2644f7766f96948c91b24944bb8ccafa3",
+      "year": "2024",
+      "player": "片山 雄哉",
+      "artist": "ケツメイシ",
+      "song": "いい感じ",
+      "number": "95"
+    },
+    {
+      "id": "b4193d67153c94c040552ec0126457fffeb18417bc6364df90700ccfa1bd1524",
+      "year": "2024",
+      "player": "野口 恭佑",
+      "artist": "TWICE",
+      "song": "Feel Special",
+      "number": "97"
+    },
+    {
+      "id": "e28d19280a6aac46291ee2e7f6c47e5bf1cee4c118cd9da09351779f07abf399",
+      "year": "2024",
+      "player": "野口 恭佑",
+      "artist": "TWICE",
+      "song": "Hare Hare",
+      "number": "97"
+    },
+    {
+      "id": "d884c1e32a6b7df268048cd7874e9d0ceb7566b39342338d570da805c56b984a",
+      "year": "2024",
+      "player": "佐藤 蓮",
+      "artist": "Mr.Children",
+      "song": "The song of praise",
+      "number": "98"
+    },
+    {
+      "id": "220b0a520340559224f3b8d792eb158b4a146ffad80a3f3451eee35147798a53",
+      "year": "2024",
+      "player": "ジェレミー・ビーズリー",
+      "artist": "Led Zeppelin",
+      "song": "Immigrant Song",
+      "number": "99"
+    },
+    {
+      "id": "36e7b029400b218dc8930e2f9fc0bbddf56ad886f9e5dca1300fee1b96cb2cfc",
+      "year": "2024",
+      "player": "ジェレミー・ビーズリー",
+      "artist": "Post Malone",
+      "song": "Cooped Up / Return Of The Mack",
+      "number": "99"
+    },
+    {
+      "id": "85ac766f334ddb88eaaff5707bbdffdd11af0bafd8d89c57e3a0f52344fad2ef",
+      "year": "2024",
+      "player": "小川 一平",
+      "artist": "イマジン・ドラゴンズ",
+      "song": "Believer",
+      "number": "122"
+    },
+    {
+      "id": "fe915bf02390aa2bbb748d43a4ddffce69fb594e31b1c55ad27e3de091feec12",
+      "year": "2024",
+      "player": "松原 快",
+      "artist": "feat. ドン・オマール",
+      "song": "Danza Kuduro",
+      "number": "123"
+    },
+    {
+      "id": "046ba5e3b2a27a792850e17124a2fabb51aa498d99b4e43a8e5ebdaad9e16d00",
+      "year": "2024",
+      "player": "伊藤 稜",
+      "artist": "SUPER BEAVER",
+      "song": "361°",
+      "number": "125"
+    },
+    {
+      "id": "416d3ebcde546ee132205fda44d8035820c2c7d9f26e784b5e9a3aeaf2f3d5be",
+      "year": "2024",
+      "player": "福島 圭音",
+      "artist": "GADORO",
+      "song": "カナデ",
+      "number": "126"
+    },
+    {
+      "id": "b30fe457f402b1b96912484617fe483c7cf7418aef38ac6726432efa8d69a434",
+      "year": "2024",
+      "player": "福島 圭音",
+      "artist": "GReeeeN",
+      "song": "アカリ",
+      "number": "126"
+    },
+    {
+      "id": "cd8d85a63285502f33cda551389953643df8b27b7122a5fe6a3d561e01c1bf73",
+      "year": "2024",
+      "player": "ホセ・ベタンセス",
+      "artist": "公式発表無し",
+      "song": "公式発表無し",
+      "number": "131"
+    },
+    {
+      "id": "75abd7f7a3dc2bfdcc0ff21575620eea209e38655cac9ccaccc07160b67b8ad1",
+      "year": "2024",
+      "player": "アンソニー・マルティネス",
+      "artist": "公式発表無し",
+      "song": "公式発表無し",
+      "number": "132"
+    },
+    {
+      "id": "3a02ba1ce19b69a979b2abcc0d33afde49e2f16336f41b25fde0130d2ebd52ca",
+      "year": "2024",
+      "player": "ハビー・ゲラ",
+      "artist": "Kanye West",
+      "song": "Exclusive Off The Grid",
+      "number": "0"
+    },
+    {
+      "id": "84823249312346d55e16e4d4b6d639520b90a2b1f94f7e885bbe1bf4997ec5ea",
+      "year": "2024",
+      "player": "ハビー・ゲラ",
+      "artist": "Kafu Banton",
+      "song": "Vamos Pa La Playa",
+      "number": "0"
+    },
+    {
+      "id": "215c35fe92f9ce730b0595b5b092f7c2a9a357669096c09e9aed6530a2be35c7",
+      "year": "2025",
+      "player": "木浪 聖也",
+      "artist": "Fitz and the Tantrums",
+      "song": "HandClap",
+      "number": "0"
+    },
+    {
+      "id": "541af60a222adfa522666238f414e848812266a2a9c780d6fa101df144045c45",
+      "year": "2025",
+      "player": "木浪 聖也",
+      "artist": "若旦那",
+      "song": "愛してる",
+      "number": "0"
+    },
+    {
+      "id": "b6c303cd957a4624e3f3ceb66248b29814272cb1b67d2e8a15f33721cde4334f",
+      "year": "2025",
+      "player": "森下 翔太",
+      "artist": "Ado",
+      "song": "逆光",
+      "number": "1"
+    },
+    {
+      "id": "318020a365a25afd26954fbcf9d35c46146710689e9143ca9b59136cf9d2e57d",
+      "year": "2025",
+      "player": "森下 翔太",
+      "artist": "SugLawd Familiar,CHICO CARLITO&Awich",
+      "song": "LONGINESS REMIX",
+      "number": "1"
+    },
+    {
+      "id": "dfc1f7059712d1e62b20718aba9d70207a4f85bd32cb925a46a1e0e92af6634e",
+      "year": "2025",
+      "player": "森下 翔太",
+      "artist": "湘南乃風",
+      "song": "炎天夏",
+      "number": "1"
+    },
+    {
+      "id": "0b8de1190b9be9d8b9cc7fcdd217fdf8d6179889797e65c140e119d5f916b805",
+      "year": "2025",
+      "player": "森下 翔太",
+      "artist": "HANA",
+      "song": "Tiger",
+      "number": "1"
+    },
+    {
+      "id": "5efaf3e09db9b724fe71ab17994d914b9bca9b149e8ab000b421e34fb1a0c326",
+      "year": "2025",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "Life",
+      "number": "2"
+    },
+    {
+      "id": "5772f340375a0de4c31c50ca3c4ea78ceda1e9b5044ff0afa1025cc8a7e653b0",
+      "year": "2025",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "繋いでいけ",
+      "number": "2"
+    },
+    {
+      "id": "2384b850b7380f84ee9874dcaa2b022c6df7552f8a110031da76123adf39b8e8",
+      "year": "2025",
+      "player": "梅野 隆太郎",
+      "artist": "Motivate Life Words",
+      "song": "俺たちのStyle",
+      "number": "2"
+    },
+    {
+      "id": "897c6a8f3d112e5dd67f0c59d9759c28fffe154990de329ab9a11bcf81b7bc10",
+      "year": "2025",
+      "player": "大山 悠輔",
+      "artist": "ONE OK ROCK",
+      "song": "Delusion:All",
+      "number": "3"
+    },
+    {
+      "id": "c098fdf6d569c1780bc5f74480db32f04987611bdc29708f3dea5c31194d7f37",
+      "year": "2025",
+      "player": "大山 悠輔",
+      "artist": "JAMOSA",
+      "song": "何かひとつ feat. JAY'ED & 若旦那",
+      "number": "3"
+    },
+    {
+      "id": "440ad711221f206ae4f766f61403029cf7eb3467ff0e7ebf24b94a2fd6f7dde6",
+      "year": "2025",
+      "player": "大山 悠輔",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "In the Morning",
+      "number": "3"
+    },
+    {
+      "id": "6b2ea0769eeca37c447ff7bce3b693fb93fbc2eb0199073c350f6e9c046b0dd9",
+      "year": "2025",
+      "player": "大山 悠輔",
+      "artist": "Def Tech",
+      "song": "Bolero",
+      "number": "3"
+    },
+    {
+      "id": "10c7fde5d6ca48162216dfe7aaab162d3e82431adbc606f6b14da19690f8e468",
+      "year": "2025",
+      "player": "大山 悠輔",
+      "artist": "GRe4N BOYZ",
+      "song": "U R not alone",
+      "number": "3"
+    },
+    {
+      "id": "50699f53160ba747d00df50d6d13eb28b289c1f501d325890cfa99c4d8be3dcf",
+      "year": "2025",
+      "player": "熊谷 敬宥",
+      "artist": "Number_i",
+      "song": "GOD_i",
+      "number": "4"
+    },
+    {
+      "id": "18ae8bfa60e0880975c26816c16a402dc4f1ef8cf0bc811bf20ee1f24d0352e6",
+      "year": "2025",
+      "player": "熊谷 敬宥",
+      "artist": "DOBERMAN INFINITY",
+      "song": "Never Change",
+      "number": "4"
+    },
+    {
+      "id": "c58fefb150affd060f13bcf023e51ff53df877808bccb6b863e07484b68a0d84",
+      "year": "2025",
+      "player": "熊谷 敬宥",
+      "artist": "TAKAHIRO",
+      "song": "GLORIA",
+      "number": "4"
+    },
+    {
+      "id": "adebb879aeea5bffdff0ece03b500f425515f49aba4fecc3499ad9b505d291af",
+      "year": "2025",
+      "player": "近本 光司",
+      "artist": "C&K",
+      "song": "ドラマ",
+      "number": "5"
+    },
+    {
+      "id": "1ab367e6c674dafcfb15f78b2058074f240f5734a0d3f0d8a87f2a03b33655a0",
+      "year": "2025",
+      "player": "近本 光司",
+      "artist": "めいちゃん",
+      "song": "シャッターチャンス",
+      "number": "5"
+    },
+    {
+      "id": "0a16b13667501361ff54da32688b39e922263a4b272fcb5a6ac683bc25582809",
+      "year": "2025",
+      "player": "近本 光司",
+      "artist": "SUPER BEAVER",
+      "song": "人として",
+      "number": "5"
+    },
+    {
+      "id": "6a5ec755381449ec22a115a76b1f16465f781a77ab76ac97a542477eb8dcefa8",
+      "year": "2025",
+      "player": "近本 光司",
+      "artist": "嵐",
+      "song": "感謝カンゲキ雨嵐",
+      "number": "5"
+    },
+    {
+      "id": "6ed24e9dc81a2bdb410cb16b6010c6cc01a9d3f8dc30fe2af7392d4cbe72bc83",
+      "year": "2025",
+      "player": "佐藤 輝明",
+      "artist": "NCT DREAM",
+      "song": "Moonlight",
+      "number": "8"
+    },
+    {
+      "id": "641526ad57cf8b4c6bcc7546334b45e34d8cfc48b132b9bb38998e0342942a35",
+      "year": "2025",
+      "player": "佐藤 輝明",
+      "artist": "KICK THE CAN CREW",
+      "song": "マルシェ",
+      "number": "8"
+    },
+    {
+      "id": "27b863c55981e0f7fc456286a40a4ec674687d177f8fb3309d78bdc963212679",
+      "year": "2025",
+      "player": "佐藤 輝明",
+      "artist": "Metro Boomin, Future, Chris Brown",
+      "song": "Superhero (Heroes & Villains)",
+      "number": "8"
+    },
+    {
+      "id": "5cf608242c1ff9b15426ee1820bf89b489c59a23b68dfb4f19e3a2653665af37",
+      "year": "2025",
+      "player": "佐藤 輝明",
+      "artist": "KEIJU",
+      "song": "backseat feat. Kvi Baba & tofubeats",
+      "number": "8"
+    },
+    {
+      "id": "9f322f28d24b21b3121ab2f874295093b0313b86bef4595ab70360e78ea6b204",
+      "year": "2025",
+      "player": "坂本 誠志郎",
+      "artist": "あいみょん",
+      "song": "マリーゴールド",
+      "number": "12"
+    },
+    {
+      "id": "f69dffda5e4eeece0ee3f8227ca0409247c45809a2af5bb1522983c8d7927cb6",
+      "year": "2025",
+      "player": "坂本 誠志郎",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "ダーリン",
+      "number": "12"
+    },
+    {
+      "id": "ae5d61fec3a57745d302929af6d16179cf78d1f002ed3481361e08443245b365",
+      "year": "2025",
+      "player": "坂本 誠志郎",
+      "artist": "あいみょん",
+      "song": "さよならの今日に",
+      "number": "12"
+    },
+    {
+      "id": "3842090125009f844e24d88aa756c592c9ff93dc621acd3261fbcf9d5d8cc074",
+      "year": "2025",
+      "player": "坂本 誠志郎",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "僕のこと",
+      "number": "12"
+    },
+    {
+      "id": "740a1781048deed91f39a55305e9155a38042a65a0fb00d34d93a0bb51d44fe3",
+      "year": "2025",
+      "player": "坂本 誠志郎",
+      "artist": "あいみょん",
+      "song": "会いに行くのに",
+      "number": "12"
+    },
+    {
+      "id": "1451385b12e936604201c8b62e07eb9049b77b78459ddd6fa7f9a7e61d6a2b0d",
+      "year": "2025",
+      "player": "坂本 誠志郎",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "ナハトムジーク",
+      "number": "12"
+    },
+    {
+      "id": "c8f9bbcbd5d149e8c3620688dbfa16c9b585dcb6344c74fa705c956ae368c4e0",
+      "year": "2025",
+      "player": "岩崎 優",
+      "artist": "作曲：林哲司",
+      "song": "「RAIJIN『雷神』」清水エスパルス公式選手入場曲",
+      "number": "13"
+    },
+    {
+      "id": "c338575e440424f1e6be21345d2961aca861146006bebab77c729bf36587a11e",
+      "year": "2025",
+      "player": "岩崎 優",
+      "artist": "清木場俊介",
+      "song": "君の逝く道",
+      "number": "13"
+    },
+    {
+      "id": "7d198289684e9cc5fe89754bb2364a8cc70aa9037d913fd0bda1c70495b623bc",
+      "year": "2025",
+      "player": "岩貞 祐太",
+      "artist": "平井大",
+      "song": "Dream",
+      "number": "14"
+    },
+    {
+      "id": "d797377ca8ca8ff1a46e78a39a333b8e00ed94937eabee9fea787cfea1e3838a",
+      "year": "2025",
+      "player": "岩貞 祐太",
+      "artist": "NiziU",
+      "song": "CLAP CLAP",
+      "number": "14"
+    },
+    {
+      "id": "39debb825c36f1046665cd875cbd89b9c12ee5849e383e2bfcf53ccb042dcc24",
+      "year": "2025",
+      "player": "西 純矢",
+      "artist": "AK-69",
+      "song": "Stronger",
+      "number": "15"
+    },
+    {
+      "id": "060660f2c9b63e42e33b0758cc31d3a6a09084c0ab644e1657093bbf0d0aff3a",
+      "year": "2025",
+      "player": "西 純矢",
+      "artist": "DJ Khaled",
+      "song": "I'm The One ft. Justin Bieber, Quavo, Chance the Rapper, Lil Wayne",
+      "number": "15"
+    },
+    {
+      "id": "99506b6aba46cc34a3ac05b376ad94c672d7b9e98c0ebf1ea99ede94995e5783",
+      "year": "2025",
+      "player": "西 勇輝",
+      "artist": "Mr.Children",
+      "song": "終わりなき旅",
+      "number": "16"
+    },
+    {
+      "id": "6ee50fed64e29c0fa3a209575ca7f87ee7095f1fbd1d67dbd18e58eadd671e04",
+      "year": "2025",
+      "player": "西 勇輝",
+      "artist": "光永亮太",
+      "song": "always",
+      "number": "16"
+    },
+    {
+      "id": "2bb205e151f1f84cfe651b2163cac3628263d1333e50bcc48803e3cc84753229",
+      "year": "2025",
+      "player": "伊原 陵人",
+      "artist": "Mrs.GREEN APPLE",
+      "song": "StaRt",
+      "number": "18"
+    },
+    {
+      "id": "062971248e89f0546650873895692c70ff0366ea37fc526236886e4cf020b2b8",
+      "year": "2025",
+      "player": "伊原 陵人",
+      "artist": "TWICE",
+      "song": "Fanfare",
+      "number": "18"
+    },
+    {
+      "id": "abdff006c350de8a450645e15c5d0926d402ae699b0b949cb6499d2723e5e0bf",
+      "year": "2025",
+      "player": "下村 海翔",
+      "artist": "GRe4N BOYZ",
+      "song": "花唄",
+      "number": "19"
+    },
+    {
+      "id": "de44cb6eb974f986156b35aa487664dd909ff4b5560360aa62dec8293357eea7",
+      "year": "2025",
+      "player": "ジョン・デュプランティエ",
+      "artist": "Gary Clark Jr. & Junkie XL",
+      "song": "Come Together",
+      "number": "20"
+    },
+    {
+      "id": "d20df1048dbc1646474eb111503d4b33cf3ef84694de10a1b68d0524c3ecc2d0",
+      "year": "2025",
+      "player": "ジョン・デュプランティエ",
+      "artist": "Mike Jones",
+      "song": "Still Tippin’",
+      "number": "20"
+    },
+    {
+      "id": "4a83f1c1f119d63e17485ba7013417c8dcd34ebfd67d495e5948e40df6abab22",
+      "year": "2025",
+      "player": "ジョン・デュプランティエ",
+      "artist": "Creepy Nuts",
+      "song": "Bling‐Bang‐Bang‐Born",
+      "number": "20"
+    },
+    {
+      "id": "5b38eba5c7a8c1bd6e2f3e14fb0ba77125767260d20c339aed2fbb24634c1560",
+      "year": "2025",
+      "player": "工藤 泰成",
+      "artist": "ABBA",
+      "song": "Lay All Your Love On Me",
+      "number": "24"
+    },
+    {
+      "id": "e4ae826d4052208a1a84111ff7f8b05a5d2e4286a1f94bbb91248ca70c2e8447",
+      "year": "2025",
+      "player": "渡邉 諒",
+      "artist": "GRe4N BOYZ",
+      "song": "pride",
+      "number": "25"
+    },
+    {
+      "id": "b1cf61722f9dfc117a65508a8f9624ef5252e1d888697bbeea60f5dc2092384d",
+      "year": "2025",
+      "player": "椎葉 剛",
+      "artist": "The ROOTLESS",
+      "song": "One day",
+      "number": "26"
+    },
+    {
+      "id": "8482cd4a31eed308b10ce1de662ee405d94fe24b59e1d4681d74b0dfc222aaa7",
+      "year": "2025",
+      "player": "伊藤 将司",
+      "artist": "AK-69 & ¥ellow Bucks",
+      "song": "The Mountain",
+      "number": "27"
+    },
+    {
+      "id": "2782e222ef94161670cc29659eae3266ab25cb5b6e87e1ac3f07d049c7df6d96",
+      "year": "2025",
+      "player": "伊藤 将司",
+      "artist": "ゴールデンボンバー",
+      "song": "まさし",
+      "number": "27"
+    },
+    {
+      "id": "fb7d10212f95de0e9d8abba891cd3516fb115315009743b700bb2e825c351563",
+      "year": "2025",
+      "player": "伊藤 将司",
+      "artist": "KID",
+      "song": "WALK",
+      "number": "27"
+    },
+    {
+      "id": "7b3b9ea4f2065ff00cf6322927ae95cd2a2f421a76f773069e89f47ebcacccb3",
+      "year": "2025",
+      "player": "今朝丸 裕喜",
+      "artist": "ONE OK ROCK",
+      "song": "Renegades",
+      "number": "28"
+    },
+    {
+      "id": "cb939a15c6b562b36c1032e7b318e09c18a8177176411f01873fa745772a1563",
+      "year": "2025",
+      "player": "髙橋 遥人",
+      "artist": "Aqua Timez",
+      "song": "決意の朝に",
+      "number": "29"
+    },
+    {
+      "id": "0fbe970ba39f65e10689ef8db9014dec1e7daa15417e5bfd7f39a2d6b6e96346",
+      "year": "2025",
+      "player": "髙橋 遥人",
+      "artist": "シカ部",
+      "song": "シカ色デイズ",
+      "number": "29"
+    },
+    {
+      "id": "b88af4ad800d94719f6c9c8ec325c21a78494358a2599ef84d359ae5441abe3e",
+      "year": "2025",
+      "player": "髙橋 遥人",
+      "artist": "CUTIE STREET",
+      "song": "かわいいだけじゃだめですか？",
+      "number": "29"
+    },
+    {
+      "id": "a0c4d5bc8fe5e5b7731a289ec6e2da8d43cffe08b5b2298156af16ea98dd0a52",
+      "year": "2025",
+      "player": "髙橋 遥人",
+      "artist": "FRUITS ZIPPER",
+      "song": "NEW KAWAII",
+      "number": "29"
+    },
+    {
+      "id": "fb8b30e6aee2c28138aa9b73b19ef5d1b9ea9ba505e694abd95058f986bfc265",
+      "year": "2025",
+      "player": "門別 啓人",
+      "artist": "G-DRAGON",
+      "song": "POWER",
+      "number": "30"
+    },
+    {
+      "id": "60fe77f18c4271c3af8af806a953708e4039dc2b6bc0658661e95b39a3093bd2",
+      "year": "2025",
+      "player": "門別 啓人",
+      "artist": "BABYMONSTER",
+      "song": "BATTER UP -JP Ver.",
+      "number": "30"
+    },
+    {
+      "id": "f3c720a26ea5c3b3141b0cbbcd6019559e19ec89302f354df96e298e09645c75",
+      "year": "2025",
+      "player": "早川 太貴",
+      "artist": "Aqua Timez",
+      "song": "虹",
+      "number": "31"
+    },
+    {
+      "id": "825534e6929f464c1d8def743127a75f52850a14aeb699b21139868a5de136ef",
+      "year": "2025",
+      "player": "井上 広大",
+      "artist": "-",
+      "song": "オリジナル曲",
+      "number": "32"
+    },
+    {
+      "id": "bf2b32dac67fd7eaf66bb18b2916c58592d2c0795af8f13177d45c5c73676c29",
+      "year": "2025",
+      "player": "井上 広大",
+      "artist": "BASS MASTER",
+      "song": "Gwaan to di Top feat.寿君＆BIG BEAR",
+      "number": "32"
+    },
+    {
+      "id": "377a920a4eb3408cf3050520c95ded7bbc918088896934bdc877ee3ba2382499",
+      "year": "2025",
+      "player": "井上 広大",
+      "artist": "テセサク",
+      "song": "切り替えピース",
+      "number": "32"
+    },
+    {
+      "id": "4e94afd21ed6878c5b1e0d526fd5f459c35dcdb98717d4874fde377c8f157de6",
+      "year": "2025",
+      "player": "糸原 健斗",
+      "artist": "FREAK",
+      "song": "誓いの歌",
+      "number": "33"
+    },
+    {
+      "id": "9f8f0d93fc93cd7e65d9922c046bdc50040f0a7728aaa1fed5f90d95ed3840a5",
+      "year": "2025",
+      "player": "漆原 大晟",
+      "artist": "Ava Max",
+      "song": "Kings & Queens",
+      "number": "34"
+    },
+    {
+      "id": "d7b289bc988ee71ea9dd44b854a0b226343c60cfa9702e58ef8b5bb9f4003e07",
+      "year": "2025",
+      "player": "才木 浩人",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "CHEERS",
+      "number": "35"
+    },
+    {
+      "id": "7b4112d211c38385d79a56c11b322b215fc4cec9493e139d04f64c4baa828d2d",
+      "year": "2025",
+      "player": "才木 浩人",
+      "artist": "緑黄色社会",
+      "song": "始まりの歌",
+      "number": "35"
+    },
+    {
+      "id": "c3cecb664cc53c4f01195e1ed476047e182ba0f09924825369bb8e97d8d7a1a9",
+      "year": "2025",
+      "player": "畠 世周",
+      "artist": "Reiji",
+      "song": "Close to you",
+      "number": "36"
+    },
+    {
+      "id": "31a30528c3b5b84c9ac9760d13bd9dfb9cc224015c93b9da0e930d95aceb4001",
+      "year": "2025",
+      "player": "及川 雅貴",
+      "artist": "遊助",
+      "song": "オセロ(オリジナル)",
+      "number": "37"
+    },
+    {
+      "id": "196766e29bba8b1f6989cdb76194c900c49526cf23e73ecb2d22ca28d7fdcffe",
+      "year": "2025",
+      "player": "及川 雅貴",
+      "artist": "花田ゆういちろう&小野あつこ",
+      "song": "おたすけ！およよマン",
+      "number": "37"
+    },
+    {
+      "id": "67936e220b83b241ac03de3b820aa01a6001964da2a6ad2582411432a9ae1891",
+      "year": "2025",
+      "player": "小幡 竜平",
+      "artist": "MOCA",
+      "song": "No rain, No rainbow(小幡バージョン)",
+      "number": "38"
+    },
+    {
+      "id": "f90f3dcb23b928f94b462a2f46fc5f6a462922a3ab003b232d128a95b4292d82",
+      "year": "2025",
+      "player": "小幡 竜平",
+      "artist": "FRUITS ZIPPER",
+      "song": "フルーツバスケット",
+      "number": "38"
+    },
+    {
+      "id": "db6919bd9a64b5a06aec40d9ba11c2a98632c6c1ecc64a4a49f9137740609305",
+      "year": "2025",
+      "player": "榮枝 裕貴",
+      "artist": "ケツメイシ",
+      "song": "カーニバル",
+      "number": "39"
+    },
+    {
+      "id": "4fb0f5ecc2b0117f35ac42df5d78629e1ed1c0c25f12788aff343d8ae414115e",
+      "year": "2025",
+      "player": "榮枝 裕貴",
+      "artist": "Ado",
+      "song": "向日葵",
+      "number": "39"
+    },
+    {
+      "id": "267b3ccf516bcb4ae8fbd3c3d57b370dbb0afa8a9c250dcca7146f89b891dd2c",
+      "year": "2025",
+      "player": "井坪 陽生",
+      "artist": "FUNKY MONKEY BABYS",
+      "song": "太陽おどり ～新八王子音頭～",
+      "number": "40"
+    },
+    {
+      "id": "2b6a2b6a6afa766ca43012f35e8926ee340abe6b81842ce4271811f0af1d1e53",
+      "year": "2025",
+      "player": "井坪 陽生",
+      "artist": "TWICE",
+      "song": "I CAN'T STOP ME",
+      "number": "40"
+    },
+    {
+      "id": "f5022e1faa33cd6bd05101286b871c0b569fbd24b142a8ed7bd3fb0f667128f6",
+      "year": "2025",
+      "player": "村上 頌樹",
+      "artist": "TWICE",
+      "song": "GO HARD",
+      "number": "41"
+    },
+    {
+      "id": "3a573affc7dec10d00e217a67078fc10ff3dd29be72e24fd640ee7147b92f76b",
+      "year": "2025",
+      "player": "村上 頌樹",
+      "artist": "aespa",
+      "song": "Whiplash",
+      "number": "41"
+    },
+    {
+      "id": "a0718075bd5f5fa3c42fc5228b3ec5876244c4764afa80a055e64757e7f5b1ef",
+      "year": "2025",
+      "player": "ニック・ネルソン",
+      "artist": "Future",
+      "song": "712PM (Clean)",
+      "number": "42"
+    },
+    {
+      "id": "4c96eb35fa2546f3d013fb9ef2020d20199e60d1c6d890ec325c252248478261",
+      "year": "2025",
+      "player": "町田 隼乙",
+      "artist": "桑田佳祐",
+      "song": "SMILE〜晴れ渡る空のように〜",
+      "number": "43"
+    },
+    {
+      "id": "3354c27171a6ca83e41b78461d4bd285164c23316eb54ac32663fc934328779a",
+      "year": "2025",
+      "player": "戸井 零士",
+      "artist": "WANDS",
+      "song": "世界中の誰よりきっと",
+      "number": "44"
+    },
+    {
+      "id": "6affef06930e9237682fd830ba9914fae440f3823d874ca57bc0d09ace6618c5",
+      "year": "2025",
+      "player": "戸井 零士",
+      "artist": "WANDS",
+      "song": "もっと強く抱きしめたなら",
+      "number": "44"
+    },
+    {
+      "id": "f9a409e727e689491064db7f268963d1cd2c6ca5de24cb601d6b9986d3e49f00",
+      "year": "2025",
+      "player": "佐野 大陽",
+      "artist": "EXILE",
+      "song": "This Is My Life",
+      "number": "45"
+    },
+    {
+      "id": "14a0561dc51acae32d74e22a43391ce35925904a018338fd978902d672c350a2",
+      "year": "2025",
+      "player": "島本 浩也",
+      "artist": "THE BEAT GARDEN",
+      "song": "Start Over",
+      "number": "46"
+    },
+    {
+      "id": "620f78b100967382bd12e2671a2aaeb6c6bdc88ddd33ceb0bee76c30cfe3bb0b",
+      "year": "2025",
+      "player": "島本 浩也",
+      "artist": "Every Little Thing",
+      "song": "Grip!",
+      "number": "46"
+    },
+    {
+      "id": "50540abbba9a7b1fd05a56d4838f78a1d1fb34bd863f3b36d89c1ff4a1259f1f",
+      "year": "2025",
+      "player": "桐敷 拓馬",
+      "artist": "浜田省吾",
+      "song": "J.BOY",
+      "number": "47"
+    },
+    {
+      "id": "e4959b0b0b2674a0cc6995017da730943f2804ab6b74ad651c2485f03507ee78",
+      "year": "2025",
+      "player": "桐敷 拓馬",
+      "artist": "yosugala",
+      "song": "スペードのエース",
+      "number": "47"
+    },
+    {
+      "id": "2422e291b8538f466396da4fe6c977d4dac5096c57d4dadcab197c0267be4f0b",
+      "year": "2025",
+      "player": "茨木 秀俊",
+      "artist": "DOBERMAN INFINTY",
+      "song": "we are the one",
+      "number": "48"
+    },
+    {
+      "id": "0d40c2c700488104acda4ec070f39aab85172625e135b77c361777ab5aed8b5c",
+      "year": "2025",
+      "player": "大竹 耕太郎",
+      "artist": "作曲:木村秀彬",
+      "song": "グランメゾン東京 -Main Theme-",
+      "number": "49"
+    },
+    {
+      "id": "b574f52a0ab19e0990a49e9625d47d54ae3c36cfb63f97cda4c71983a8ee2b9e",
+      "year": "2025",
+      "player": "大竹 耕太郎",
+      "artist": "Lucky Kilimanjaro",
+      "song": "踊りの合図",
+      "number": "49"
+    },
+    {
+      "id": "fd6da681997e0c41beb890351b62b8a46c4e031746a1fe8f1316b9627d2f635e",
+      "year": "2025",
+      "player": "大竹 耕太郎",
+      "artist": "八代亜紀",
+      "song": "雨の慕情",
+      "number": "49"
+    },
+    {
+      "id": "f3f51aaa72c6cc44e559fbeeda8f0cbf6efbd67c174ef46dcbfe768c27e9e557",
+      "year": "2025",
+      "player": "大竹 耕太郎",
+      "artist": "ピンキッツ",
+      "song": "ハッピーサプライズ",
+      "number": "49"
+    },
+    {
+      "id": "8195d235b8b8d30cbf8c57343e702288c6cd194cea057b4f6be5f8c298f264cd",
+      "year": "2025",
+      "player": "富田 蓮",
+      "artist": "Fall Out Boy",
+      "song": "The Phoenix",
+      "number": "50"
+    },
+    {
+      "id": "e106ae3b1a5d5f9815f12a11e6d32ea9f8b3b7ea30be81683f427121fba913e1",
+      "year": "2025",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "ハイライト(中野バージョン)",
+      "number": "51"
+    },
+    {
+      "id": "71e2d5f2e3107178a89164870ecc91679e1119e586d6f414ae98ecc091b0b22b",
+      "year": "2025",
+      "player": "中野 拓夢",
+      "artist": "timelesz",
+      "song": "Anthem",
+      "number": "51"
+    },
+    {
+      "id": "542ed9f2e1648943d037061e0660b6079d2cad9d95a4536124c8f22a65f53ea8",
+      "year": "2025",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "CLASSIC",
+      "number": "51"
+    },
+    {
+      "id": "182a50d2f90636964fb9f013c66af1c67919cb18223ae9c3166dc4a5c75cfa24",
+      "year": "2025",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "チョベリグ",
+      "number": "51"
+    },
+    {
+      "id": "1a84adc7ae0c33f856ded374405de8700bf94e85ea03435cb08be72dd985bce4",
+      "year": "2025",
+      "player": "中野 拓夢",
+      "artist": "MISAMO",
+      "song": "Identity(Just be me～)",
+      "number": "51"
+    },
+    {
+      "id": "0c2261a8f6ce027f12a364c1db962468a819b51ea55a8dc3358ad5ede8a1985c",
+      "year": "2025",
+      "player": "中野 拓夢",
+      "artist": "Snow Man",
+      "song": "Dangerholic",
+      "number": "51"
+    },
+    {
+      "id": "ca995d40af573deeb6e402b3f74df1fe524050e94bdd5fdb047faa4203de54fe",
+      "year": "2025",
+      "player": "山田 脩也",
+      "artist": "ONE OK ROCK",
+      "song": "I was King",
+      "number": "52"
+    },
+    {
+      "id": "462d4c27089c1ce0b4c6f3a004e3d870c3fa39f2ffe2335427be6ceac9bfaadd",
+      "year": "2025",
+      "player": "山田 脩也",
+      "artist": "ゆず",
+      "song": "REASON",
+      "number": "52"
+    },
+    {
+      "id": "6f650e5d7f933752a19611f10c5aabe28b749fa5fef20aeb322d50e5478c61c0",
+      "year": "2025",
+      "player": "山田 脩也",
+      "artist": "Superfly",
+      "song": "Beautiful",
+      "number": "52"
+    },
+    {
+      "id": "9a345b64dfbd7a91ae7922ebffdc221412c70dff4e2a64570e719b6f8aaf17c3",
+      "year": "2025",
+      "player": "島田 海吏",
+      "artist": "EGG BRAIN",
+      "song": "World",
+      "number": "53"
+    },
+    {
+      "id": "0d4b5b3d445e6c2dd96a866d26f41d553100ce6c978c8378c698bf62741c8946",
+      "year": "2025",
+      "player": "木下 里都",
+      "artist": "BURNOUT SYNDROMES",
+      "song": "ヒカリアレ",
+      "number": "54"
+    },
+    {
+      "id": "fb6b0bd735ba85d3363c9a62cc1483d59e551e8adde305c229ccaea7b6f44279",
+      "year": "2025",
+      "player": "楠本 泰史",
+      "artist": "ベリーグッドマン",
+      "song": "ライトスタンド",
+      "number": "55"
+    },
+    {
+      "id": "e7e8080d10fab331c80e422d8096a3fbaf6a21b5e10a00e4259ad2f32efee856",
+      "year": "2025",
+      "player": "百﨑 蒼生",
+      "artist": "井上絃",
+      "song": "幸せについて、僕が考えたこと",
+      "number": "56"
+    },
+    {
+      "id": "16b793b1298068b8858adcca5089f7007cbf4ca0eae7425b4ebda85a88ed6ff0",
+      "year": "2025",
+      "player": "百﨑 蒼生",
+      "artist": "LANA",
+      "song": "For bbys",
+      "number": "56"
+    },
+    {
+      "id": "16a1964b30448cfd2f22dce4c6ffd88b99fda7b9ae32da792e88f76c7de2916a",
+      "year": "2025",
+      "player": "長坂 拳弥",
+      "artist": "GLAY",
+      "song": "SOUL LOVE",
+      "number": "57"
+    },
+    {
+      "id": "3d0d7f6594e986bdf80de399aa402473feece904433b8d0968a503a76e21a19c",
+      "year": "2025",
+      "player": "前川 右京",
+      "artist": "大事MANブラザーズバンド",
+      "song": "それが大事",
+      "number": "58"
+    },
+    {
+      "id": "1574688f483ce9bedbaa6bd5bebb7dc284c4394048a749941a720c4b7e2b5ca6",
+      "year": "2025",
+      "player": "前川 右京",
+      "artist": "ZARD",
+      "song": "負けないで",
+      "number": "58"
+    },
+    {
+      "id": "fed60d0c7831578bfa170fa389d24b5a3dec2a12f6a4c989127474c95a092031",
+      "year": "2025",
+      "player": "前川 右京",
+      "artist": "レベッカ",
+      "song": "フレンズ",
+      "number": "58"
+    },
+    {
+      "id": "fe28c8d958a142100dcd2b237ee97835ae372fd3b5bd42c738af29a33b15b59d",
+      "year": "2025",
+      "player": "前川 右京",
+      "artist": "東京佼成ウインドオーケストラ",
+      "song": "JOCK ROCK",
+      "number": "58"
+    },
+    {
+      "id": "79fff1dbbbb6f14f31bd2aaf72390d5597c6d4bbfd1c1934870e9c24771e0cca",
+      "year": "2025",
+      "player": "前川 右京",
+      "artist": "H Jungle with t",
+      "song": "WOW WAR TONIGHT ～時には起こせよムーヴメント～",
+      "number": "58"
+    },
+    {
+      "id": "fed525a2f5470552c84c4d0384b66bafabe5452ae872b39c92322a2a2dfdad33",
+      "year": "2025",
+      "player": "藤田 健斗",
+      "artist": "GRe4N BOYZ",
+      "song": "扉",
+      "number": "59"
+    },
+    {
+      "id": "886daffce202caa04808c66823a1c68d334f239aef13e6293f1da579d4a243d0",
+      "year": "2025",
+      "player": "藤田 健斗",
+      "artist": "GRe4N BOYZ",
+      "song": "歩み",
+      "number": "59"
+    },
+    {
+      "id": "c14630112fcc864ef15067c9f2b61b7acc8c3c9d2777051ca26b8c5ec8a7e604",
+      "year": "2025",
+      "player": "小野寺 暖",
+      "artist": "FIELD OF VIEW",
+      "song": "DAN DAN 心魅かれてく",
+      "number": "60"
+    },
+    {
+      "id": "4cb65b2226a06b61e7f55ec49bae252294006399033cbd0877ba930eb636d2f3",
+      "year": "2025",
+      "player": "小野寺 暖",
+      "artist": "Bigfumi",
+      "song": "Giant Killing",
+      "number": "60"
+    },
+    {
+      "id": "3b4f5f9797eaf9a6ac2457ee9abf9fe7f7c64d2e384f8961b78e20375d4a2f9a",
+      "year": "2025",
+      "player": "豊田 寛",
+      "artist": "安田レイ",
+      "song": "Brand New Day",
+      "number": "61"
+    },
+    {
+      "id": "9609e32035e7f36ac372784b8c52d00b89dfa61104691315fd8519b31dea0b3d",
+      "year": "2025",
+      "player": "豊田 寛",
+      "artist": "ゆず",
+      "song": "REASON",
+      "number": "61"
+    },
+    {
+      "id": "8ed7d3e5915741b66d8decc3632f932730c39b9ce1f4c3e96d7abc197ee41569",
+      "year": "2025",
+      "player": "植田 海",
+      "artist": "嵐",
+      "song": "Happiness",
+      "number": "62"
+    },
+    {
+      "id": "8901cfe8b1e3d1e146ba9ba56c3562f07941f1091340552e1508833fb9af42ce",
+      "year": "2025",
+      "player": "石黒 佑弥",
+      "artist": "SUPER BEAVER",
+      "song": "決心",
+      "number": "63"
+    },
+    {
+      "id": "892149b84a3ff5f0b93c8c5b87ba592e72a4a84d9b0ace2e2101051815a37f14",
+      "year": "2025",
+      "player": "岡留 英貴",
+      "artist": "ORANGE RANGE",
+      "song": "ミチシルベ～ a road home ～",
+      "number": "64"
+    },
+    {
+      "id": "972b5e31a33db0a59f01cb1264012da494af05f1d34a47300967d09cc7d3cb68",
+      "year": "2025",
+      "player": "湯浅 京己",
+      "artist": "Novelbright",
+      "song": "The Warrior",
+      "number": "65"
+    },
+    {
+      "id": "d47077664719fab394439b07da1b79600d7eea05c23ef8bede8d50d4fb3434d2",
+      "year": "2025",
+      "player": "湯浅 京己",
+      "artist": "ベリーグッドマン",
+      "song": "オドリバ☆ジャポニカ",
+      "number": "65"
+    },
+    {
+      "id": "6c382662043fd5b069f24e9df2ed5b8cf0e275d1024034da34f28aa72213512d",
+      "year": "2025",
+      "player": "津田 淳哉",
+      "artist": "作曲:佐藤直紀",
+      "song": "Departure(「GOOD LUCK!!」より)",
+      "number": "66"
+    },
+    {
+      "id": "f0f39324898ea18be1c3020ad7cba4fdc954b72e2cd5111c63eb778bacb27935",
+      "year": "2025",
+      "player": "髙寺 望夢",
+      "artist": "DOBERMAN INFINITY",
+      "song": "6 -Six-",
+      "number": "67"
+    },
+    {
+      "id": "d9c8a52c890f4f8f326ee7d7085000238c67006f60356937ac46b6d2b1d11575",
+      "year": "2025",
+      "player": "中川 勇斗",
+      "artist": "AK-69",
+      "song": "Divine Wind -KAMIKAZE-",
+      "number": "68"
+    },
+    {
+      "id": "bba693b2afc0b9c6a861619780a20c76fe3c18306d7849ffd8c253f25e784300",
+      "year": "2025",
+      "player": "中川 勇斗",
+      "artist": "布袋寅泰",
+      "song": "D.O.F.",
+      "number": "68"
+    },
+    {
+      "id": "c106b9f3f3fd41c1bef4caea29a361ba81c4979d8ccf36170a975a74deff0052",
+      "year": "2025",
+      "player": "石井 大智",
+      "artist": "高橋優",
+      "song": "HIGH FIVE",
+      "number": "69"
+    },
+    {
+      "id": "98fe78315f09e35b869ccc9f5db677cf04899cb6790dc12e5069931cada3e51f",
+      "year": "2025",
+      "player": "グラント・ハートウィグ",
+      "artist": "X Ambassadors",
+      "song": "Jungle",
+      "number": "82"
+    },
+    {
+      "id": "59ff934f4c25bc0ac8de19cc5e36ec63d8ace6e8797fca3b3aa73d15c50b6b91",
+      "year": "2025",
+      "player": "ラファエル・ドリス",
+      "artist": "Chimbala",
+      "song": "Feliz",
+      "number": "85"
+    },
+    {
+      "id": "115dea0cb761e989fd01f6e85fe8abc100215ec51462b2dfd792a92635b1352d",
+      "year": "2025",
+      "player": "川原 陸",
+      "artist": "Back number",
+      "song": "スーパースターになったら",
+      "number": "92"
+    },
+    {
+      "id": "592fc5719c9486bff2cbb055c5d1c3679165ffdaae89b7c421ee108466683be8",
+      "year": "2025",
+      "player": "原口 文仁",
+      "artist": "清水 翔太",
+      "song": "PUZZLE",
+      "number": "94"
+    },
+    {
+      "id": "4155aeec2e0c60dbb54d81af5db67ace620126c6639319a989fa8accb24a12c0",
+      "year": "2025",
+      "player": "原口 文仁",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "soranji",
+      "number": "94"
+    },
+    {
+      "id": "fab10c2022f5156658ea0d70f45eafc3f1d032076ab8a34fac3f528bc70e803a",
+      "year": "2025",
+      "player": "ラモン・ヘルナンデス",
+      "artist": "Brandon Lake",
+      "song": "That's Who I Praise",
+      "number": "95"
+    },
+    {
+      "id": "ec083337d8674484ebf5d53b3a317308bd49be8bec0d0315b45ce5d39b26d658",
+      "year": "2025",
+      "player": "ラモン・ヘルナンデス",
+      "artist": "ののちゃん(村方乃々香)",
+      "song": "いぬのおまわりさん",
+      "number": "95"
+    },
+    {
+      "id": "df0b3e9c5fb8c23f8f2a9d09ea7f4dea82a2a99a42ba2041d639c8dafe95ed2a",
+      "year": "2025",
+      "player": "ラモン・ヘルナンデス",
+      "artist": "レミオロメン",
+      "song": "粉雪",
+      "number": "95"
+    },
+    {
+      "id": "20a9ba3e4b1c0dbc409f022ddc037743cd2643ee17f5e009815c02145962da30",
+      "year": "2025",
+      "player": "野口 恭佑",
+      "artist": "TWICE",
+      "song": "Strategy",
+      "number": "97"
+    },
+    {
+      "id": "56e6966936d613d40ad67f3dc289c0a1ae594ac3632d817b64157a5d7bebc967",
+      "year": "2025",
+      "player": "野口 恭佑",
+      "artist": "MISAMO",
+      "song": "NEW LOOK",
+      "number": "97"
+    },
+    {
+      "id": "30513251862ca60fb5dfe74e4e7f5f9ef87ac2186fc5303beade373beaf4161f",
+      "year": "2025",
+      "player": "佐藤 蓮",
+      "artist": "Mr.Children",
+      "song": "ロックンロールは生きている",
+      "number": "98"
+    },
+    {
+      "id": "22747c0ca699600f43c354027871de61e2296a197b5204901c7a0b3ad30d69e4",
+      "year": "2025",
+      "player": "ジェレミー・ビーズリー",
+      "artist": "BABYMETAL",
+      "song": "Gimme Chocolate!!",
+      "number": "99"
+    },
+    {
+      "id": "c742c20311806eaf3fa5ebc2c553cf76caf11386effd0337d0b03cba43329362",
+      "year": "2025",
+      "player": "ジェレミー・ビーズリー",
+      "artist": "Joey Valence & Brae",
+      "song": "OK",
+      "number": "99"
+    },
+    {
+      "id": "1cf6dab63a4a05e8684b0106d634afe0aa6427d6468cdc2203c689bdda254312",
+      "year": "2025",
+      "player": "ジェレミー・ビーズリー",
+      "artist": "Alice In Chains",
+      "song": "Rooster",
+      "number": "99"
+    },
+    {
+      "id": "f251543e7622eb2a1195e8a47d5f051dc2c93fed0a5caa2159d9938e3b7a5877",
+      "year": "2025",
+      "player": "ジェレミー・ビーズリー",
+      "artist": "Limp Bizkit",
+      "song": "Take A Look Around",
+      "number": "99"
+    },
+    {
+      "id": "14e38d50d56be724323932d55447ae01bcb8ccf9e3f11039060f899dccf2dd33",
+      "year": "2025",
+      "player": "森木 大智",
+      "artist": "レディー・ガガ",
+      "song": "ポーカー・フェイス",
+      "number": "120"
+    },
+    {
+      "id": "bf052c623bf519c4dd8882d4157d4b55d979ea01c77b865b2f9b1ec299e8166e",
+      "year": "2025",
+      "player": "鈴木 勇斗",
+      "artist": "ベリーグッドマン",
+      "song": "雑草",
+      "number": "121"
+    },
+    {
+      "id": "077953c77d7a989c3a1cc329a55f49a7344cc15eb01390baf239cf287d85290c",
+      "year": "2025",
+      "player": "小川 一平",
+      "artist": "イマジン・ドラゴンズ",
+      "song": "Believer",
+      "number": "122"
+    },
+    {
+      "id": "820eff945b549d9ba809ef867f55fa57df597b444270227a7ebf3eba9df37102",
+      "year": "2025",
+      "player": "松原 快",
+      "artist": "THE FRANK VOX",
+      "song": "闘う君への応援歌",
+      "number": "123"
+    },
+    {
+      "id": "397e377355dd8023a9c452abdf6a2120513d69811d01c670ae5c46662ca8b951",
+      "year": "2025",
+      "player": "伊藤 稜",
+      "artist": "SUPER BEAVER",
+      "song": "361°",
+      "number": "125"
+    },
+    {
+      "id": "2635c7a2be143eef60a0309ff559044ad9c164289c32f83a9e7d56bd34f363cf",
+      "year": "2025",
+      "player": "福島 圭音",
+      "artist": "GRe4N BOYZ",
+      "song": "アカリ",
+      "number": "126"
+    },
+    {
+      "id": "f905a9930522ec1adb5118c4821f5e95ed7ddccb47b65264eaeef9be24a42d8f",
+      "year": "2025",
+      "player": "嶋村 麟士朗",
+      "artist": "ICE BAHN",
+      "song": "LEGACY",
+      "number": "128"
+    },
+    {
+      "id": "c51b0be4b5194f68675edd2c4f9eeef5df27e184d69a1190567d6429b9dea2a7",
+      "year": "2025",
+      "player": "川﨑 俊哲",
+      "artist": "Bruno Mars",
+      "song": "The Lazy Song",
+      "number": "130"
+    },
+    {
+      "id": "838c967dc495f2129b77e64d4d2558d132966c2182b454660a00adcfa514b3fd",
+      "year": "2025",
+      "player": "ホセ・ベタンセス",
+      "artist": "Bad Bunny",
+      "song": "ACHO PR",
+      "number": "131"
+    },
+    {
+      "id": "2fe4d088d37927df6994ab490902ee057ce56c3d0169579c788520739529cd29",
+      "year": "2025",
+      "player": "アンソニー・マルティネス",
+      "artist": "Madiel Lara",
+      "song": "Veintidos",
+      "number": "132"
+    },
+    {
+      "id": "05a4b4e43fb34dde2449c9f3eef9c2116c541fce0ed478877bf62d84beed8f71",
+      "year": "2025",
+      "player": "ジーン・アルナエス",
+      "artist": "Don Omar",
+      "song": "El Duro",
+      "number": "133"
+    },
+    {
+      "id": "a58c57e756d62309908b4c7e0167ef5d47a8ce78e517a96f10e843be87245f4a",
+      "year": "2025",
+      "player": "スタンリー・コンスエグラ",
+      "artist": "Eladio Carrión, Milo J",
+      "song": "La Canción Feliz Del Disco",
+      "number": "134"
+    },
+    {
+      "id": "7d3c61640b632005ed09aa94f5722a46e9554b34ddd6a984335ee815a19dff2b",
+      "year": "2025",
+      "player": "ハビー・ゲラ",
+      "artist": "Kafu Banton",
+      "song": "Vamos Pa La Playa",
+      "number": "0"
+    },
+    {
+      "id": "73a72ebbddb9f57e48ed8e0b130511395a5074fbde4e4eb6f5a634f9cd0a852a",
+      "year": "2026",
+      "player": "元山 飛優",
+      "artist": "doa",
+      "song": "英雄",
+      "number": "0"
+    },
+    {
+      "id": "ab7fae544f34e28f929c90354bb80119e53c67da04b7702499378fcc42facdfc",
+      "year": "2026",
+      "player": "元山 飛優",
+      "artist": "レミオロメン",
+      "song": "もっと遠くへ",
+      "number": "0"
+    },
+    {
+      "id": "5431298ca41999be33dd4769bb07cf40befb6dda9f11709c0c13c025a343ed62",
+      "year": "2026",
+      "player": "木浪 聖也",
+      "artist": "Fitz and the Tantrums",
+      "song": "HandClap",
+      "number": "0"
+    },
+    {
+      "id": "f24aa5bc70f6e5bcfb98c5638e1cccfdead276d0975978f8d745c178dd404be8",
+      "year": "2026",
+      "player": "木浪 聖也",
+      "artist": "若旦那",
+      "song": "愛してる",
+      "number": "0"
+    },
+    {
+      "id": "f5636ea9a32d2717593c4cab066564cd1e0ab6ac8c0e9ffa139506ea1ac8eb5d",
+      "year": "2026",
+      "player": "森下 翔太",
+      "artist": "Ado",
+      "song": "逆光",
+      "number": "1"
+    },
+    {
+      "id": "976a8e3b40a8edc36ecbe928bdad6aa1af25255eef70d406fe93d8ec0510b56c",
+      "year": "2026",
+      "player": "森下 翔太",
+      "artist": "HANA",
+      "song": "Tiger",
+      "number": "1"
+    },
+    {
+      "id": "9b28c02aa1ec264f178784d38b61c4158eda9e4c7fc88134339d6e3c85c76d49",
+      "year": "2026",
+      "player": "森下 翔太",
+      "artist": "Austin Mahone",
+      "song": "Dirty Work",
+      "number": "1"
+    },
+    {
+      "id": "4bdd4281bfbdcf9dbeed2d8646f092900287ed22517607fe170659f676e91c46",
+      "year": "2026",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "Life",
+      "number": "2"
+    },
+    {
+      "id": "1c16b21e30f6045a2110a1ace7190e97389e600a7e9d28f26ef6371f20f2e583",
+      "year": "2026",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "繋いでいけ",
+      "number": "2"
+    },
+    {
+      "id": "3c1c24d1dc9f231f9112a46c2d39966d2aeaa7e6737a4510bcd230ff908611f6",
+      "year": "2026",
+      "player": "梅野 隆太郎",
+      "artist": "Bigfumi",
+      "song": "WE RISE UP",
+      "number": "2"
+    },
+    {
+      "id": "9cc6489ee5934994b3f0300cbc8523ee94d77cb2db5372729b38044fa19783b1",
+      "year": "2026",
+      "player": "大山 悠輔",
+      "artist": "黒木メイサ",
+      "song": "Hero lives in you",
+      "number": "3"
+    },
+    {
+      "id": "fca25c6e5d6a6a6ab248a4e7d6a3a7b70224111a7178b405aa4d28ba9eec58a5",
+      "year": "2026",
+      "player": "大山 悠輔",
+      "artist": "JAMOSA",
+      "song": "何かひとつ feat. JAY'ED & 若旦那",
+      "number": "3"
+    },
+    {
+      "id": "e52ba5ff500d978ce84f5da86fe36ed3ef1b64a72b012487fe1be08e5f2b50e8",
+      "year": "2026",
+      "player": "大山 悠輔",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "In the Morning",
+      "number": "3"
+    },
+    {
+      "id": "26f28501dde28391a31ff80864b5502ad3952391d5e59b5619a74dfc92d0649d",
+      "year": "2026",
+      "player": "大山 悠輔",
+      "artist": "Def Tech",
+      "song": "Bolero",
+      "number": "3"
+    },
+    {
+      "id": "6682e341e18a74cfe3c8a2db353ed26a1aa319b40015a9bb1e10a34076d585b8",
+      "year": "2026",
+      "player": "大山 悠輔",
+      "artist": "MANISH",
+      "song": "煌めく瞬間に捕われて",
+      "number": "3"
+    },
+    {
+      "id": "47a0fbe41fc3085ac88f687d6c0c9dfa8a16ae30146b88a64b55c614e2649a88",
+      "year": "2026",
+      "player": "熊谷 敬宥",
+      "artist": "TAKAHIRO",
+      "song": "GLORIA",
+      "number": "4"
+    },
+    {
+      "id": "836a10a8518c043c0575d25d6ce4661b667824de49a7e21559bb504794150d77",
+      "year": "2026",
+      "player": "熊谷 敬宥",
+      "artist": "HANA",
+      "song": "Burning Flower",
+      "number": "4"
+    },
+    {
+      "id": "7e9ebfb842ce4cbf7bed5cb1e1fe2d630059a305e6ad0a537cedc113c407d703",
+      "year": "2026",
+      "player": "熊谷 敬宥",
+      "artist": "DOBERMAN INFINITY",
+      "song": "Never Change",
+      "number": "4"
+    },
+    {
+      "id": "45747d03845b9b9ab1251cff9b1ba5632da096d9d3160338eb102ce025b6b7da",
+      "year": "2026",
+      "player": "近本 光司",
+      "artist": "C&K",
+      "song": "ドラマ",
+      "number": "5"
+    },
+    {
+      "id": "5c84de02cc55c57ddc1851f34897cd737d91b82d8b9eebb2ae160f2bbe98f57d",
+      "year": "2026",
+      "player": "近本 光司",
+      "artist": "ロクデナシ",
+      "song": "スピカ",
+      "number": "5"
+    },
+    {
+      "id": "b342eff42c9e00d12fb43bddb386e47fe2d7797c5dc6c4d513b16b02fff9c41b",
+      "year": "2026",
+      "player": "近本 光司",
+      "artist": "SUPER BEAVER",
+      "song": "人として",
+      "number": "5"
+    },
+    {
+      "id": "48140f907275cbebe49d8da3f4c7ee7fa37ad838bf078f2b5fee1b6a31c9546b",
+      "year": "2026",
+      "player": "中野 拓夢",
+      "artist": "ベリーグッドマン",
+      "song": "ハイライト",
+      "number": "7"
+    },
+    {
+      "id": "47c730aaebef616c7047659c6325a7286c685f8e8225c1136d966c78058cac51",
+      "year": "2026",
+      "player": "中野 拓夢",
+      "artist": "King & Prince",
+      "song": "希望の丘",
+      "number": "7"
+    },
+    {
+      "id": "9aa33046ea55b1534bc30ccb745e2f97e32e66ad6f962f63316b433c66ce50f3",
+      "year": "2026",
+      "player": "中野 拓夢",
+      "artist": "BABYMONSTER",
+      "song": "WE GO UP",
+      "number": "7"
+    },
+    {
+      "id": "be6d8f963969e3356f724d54831424d34a96076ba0ed8ff5719abe4bec7380af",
+      "year": "2026",
+      "player": "中野 拓夢",
+      "artist": "King & Prince",
+      "song": "Theater",
+      "number": "7"
+    },
+    {
+      "id": "8799061514226eae08abdc16e37a8f4eaa6a8fd05efd518e5d3729014ce0cd14",
+      "year": "2026",
+      "player": "中野 拓夢",
+      "artist": "HUNTR/X",
+      "song": "Golden",
+      "number": "7"
+    },
+    {
+      "id": "34e11cb60c8502686f9bda5f5c76c557fbf4d3885550fec32868efb7202285b7",
+      "year": "2026",
+      "player": "佐藤 輝明",
+      "artist": "KEIJU",
+      "song": "412",
+      "number": "8"
+    },
+    {
+      "id": "b46fb18832ae2fbda404a973bda14a5ed0f94b71014b2ac5a584ccc7eb9971bc",
+      "year": "2026",
+      "player": "佐藤 輝明",
+      "artist": "KICK THE CAN CREW",
+      "song": "マルシェ",
+      "number": "8"
+    },
+    {
+      "id": "5ff7967f575573a83c3a7e865f8d3ff1d8bc1ac47c89891453d50104a288c263",
+      "year": "2026",
+      "player": "佐藤 輝明",
+      "artist": "ANARCHY & ZOT on the WAVE",
+      "song": "あいつの事",
+      "number": "8"
+    },
+    {
+      "id": "46f7338f247617ffcc1851a83b2e8f7434013cadc906a7ea905ab1a0e1153f9a",
+      "year": "2026",
+      "player": "佐藤 輝明",
+      "artist": "Bad Bunny",
+      "song": "NUEVAYoL",
+      "number": "8"
+    },
+    {
+      "id": "aaeb772b5a7eaf93c5f957574f4d25a5770079da05a18fd58ea1c8b53e9ddbde",
+      "year": "2026",
+      "player": "立石 正広",
+      "artist": "ナヨン",
+      "song": "気まぐれロマンティック",
+      "number": "9"
+    },
+    {
+      "id": "7e2dd4e2379cd9cb9e4cd8679248142b28293bdbbf77a5e07d4d09e9c0cebf13",
+      "year": "2026",
+      "player": "立石 正広",
+      "artist": "ROSÉ",
+      "song": "toxic till the end",
+      "number": "9"
+    },
+    {
+      "id": "5bbbc13f8aed9a036109e3bc4d40e3bd2469309b5a3cd193d352d66b8c6f6e48",
+      "year": "2026",
+      "player": "坂本 誠志郎",
+      "artist": "あいみょん",
+      "song": "マリーゴールド",
+      "number": "12"
+    },
+    {
+      "id": "e0c7563edb0ca73c423f74f53a3b66166bf6219bac8c1037463921f94fd84b7d",
+      "year": "2026",
+      "player": "坂本 誠志郎",
+      "artist": "Bruno Mars",
+      "song": "I Just Might",
+      "number": "12"
+    },
+    {
+      "id": "6093482623a6ac14c60b4c141fa6a69d151870f02771c4363b18f7862eda68d0",
+      "year": "2026",
+      "player": "坂本 誠志郎",
+      "artist": "DJ Snake, Lil Jon",
+      "song": "Turn Down for What",
+      "number": "12"
+    },
+    {
+      "id": "8fa0c2777a167cb21575801ef065a84f0a7162b08e90188ec2e9c9c2de4a4eb7",
+      "year": "2026",
+      "player": "坂本 誠志郎",
+      "artist": "Mrs.GREEN APPLE",
+      "song": "僕のこと",
+      "number": "12"
+    },
+    {
+      "id": "4fa509d2dee7763b6acb664c5179ed6f67f3b545529811a8def5a72d01ba0ad4",
+      "year": "2026",
+      "player": "坂本 誠志郎",
+      "artist": "あいみょん",
+      "song": "愛を知るまでは",
+      "number": "12"
+    },
+    {
+      "id": "867e82148177c5ab892ee4da5aca2bfab36223a533f714b037b47dc6d55dea7e",
+      "year": "2026",
+      "player": "岩崎 優",
+      "artist": "作曲：林哲司",
+      "song": "「RAIJIN『雷神』」清水エスパルス公式選手入場曲",
+      "number": "13"
+    },
+    {
+      "id": "a549083b3e02b9f4998eb7242a334f3583923cb55cf77c62ea835e9e3ce507ee",
+      "year": "2026",
+      "player": "岩崎 優",
+      "artist": "トゲナシトゲアリ",
+      "song": "荊の薔薇",
+      "number": "13"
+    },
+    {
+      "id": "f3acc4e6a6dc1088c367bd060f8854a32b84c039413cd65d966684918ea860cf",
+      "year": "2026",
+      "player": "岩貞 祐太",
+      "artist": "平井大",
+      "song": "Dream",
+      "number": "14"
+    },
+    {
+      "id": "97ae10414f5ca278778625edad8d75eb8b5f2dd84812d7dfe8929354b5af96e4",
+      "year": "2026",
+      "player": "岩貞 祐太",
+      "artist": "NiziU",
+      "song": "CLAP CLAP",
+      "number": "14"
+    },
+    {
+      "id": "83f01b5db978ac0144771780c6c00f17d2991f5a193e732e750a94b37101d920",
+      "year": "2026",
+      "player": "西 勇輝",
+      "artist": "光永亮太",
+      "song": "Always",
+      "number": "16"
+    },
+    {
+      "id": "2c19034b45ff0b06eda712ef1cc159ac7c3b0b31686091a575eb41740a6e5fe6",
+      "year": "2026",
+      "player": "西 勇輝",
+      "artist": "EXILE",
+      "song": "Together",
+      "number": "16"
+    },
+    {
+      "id": "762ab199cf7938810c7a551c4259f1d275352100c48527a28b812150f58efdc1",
+      "year": "2026",
+      "player": "伏見 寅威",
+      "artist": "BOYNEXTDOOR",
+      "song": "Hollywood Action",
+      "number": "17"
+    },
+    {
+      "id": "710452e71138d915333b99a6ae918a78849a4219803b501be01f862111a8229c",
+      "year": "2026",
+      "player": "伏見 寅威",
+      "artist": "湘南乃風",
+      "song": "BIG UP",
+      "number": "17"
+    },
+    {
+      "id": "ccb45885a81512d0d67b8d9aa2484cfbfd6aaf5991e8f127244ed396439b1ed3",
+      "year": "2026",
+      "player": "伏見 寅威",
+      "artist": "DA PUMP",
+      "song": "ごきげんだぜっ！",
+      "number": "17"
+    },
+    {
+      "id": "c759647994fbc14e5c45abafaafc723e87c7dd1562392ecb45720a76e46b563a",
+      "year": "2026",
+      "player": "伊原 陵人",
+      "artist": "Mrs.GREEN APPLE",
+      "song": "StaRt",
+      "number": "18"
+    },
+    {
+      "id": "716bae984beb0cc3c380c87b210b461b637cce002370804057fb460a458bb3e5",
+      "year": "2026",
+      "player": "伊原 陵人",
+      "artist": "TWICE",
+      "song": "Fanfare",
+      "number": "18"
+    },
+    {
+      "id": "775ff48552439dd7e142192d24af7cf6fb1e579ffe75be43bde668df2c4002b8",
+      "year": "2026",
+      "player": "下村 海翔",
+      "artist": "サザンオールスターズ",
+      "song": "希望の轍",
+      "number": "19"
+    },
+    {
+      "id": "887437525610994ed469f5ddfbc873fa6d091e22e9c93fec053e7eff7928194b",
+      "year": "2026",
+      "player": "下村 海翔",
+      "artist": "Ａぇ!group",
+      "song": "Again",
+      "number": "19"
+    },
+    {
+      "id": "5ebbe0dc22eebc4dfef7bd23cb2e44043bdea499e98af50c4a47d4594fa6f80d",
+      "year": "2026",
+      "player": "大竹 耕太郎",
+      "artist": "AREA21",
+      "song": "21",
+      "number": "21"
+    },
+    {
+      "id": "f82104a7794960fede1e0a1e9e470118db15cf7a76c800722ce729f6bcbfde74",
+      "year": "2026",
+      "player": "大竹 耕太郎",
+      "artist": "back number",
+      "song": "水平線",
+      "number": "21"
+    },
+    {
+      "id": "28a2e17d13410ff4506d762cc7f84754739e232e6ccaf146c748250fad0e18dc",
+      "year": "2026",
+      "player": "大竹 耕太郎",
+      "artist": "八代亜紀",
+      "song": "雨の慕情",
+      "number": "21"
+    },
+    {
+      "id": "e5c7e70c1d0c7f0ac3f7fcb775686d73898154c8eabbe3d7acf62ba5a54ba3e6",
+      "year": "2026",
+      "player": "大竹 耕太郎",
+      "artist": "ポチョムキン",
+      "song": "おてもやんサンバ feat.水前寺清子, MICKY RICH & ポチョムキン",
+      "number": "21"
+    },
+    {
+      "id": "3667e8462d4d37a4b5b9254ffb474ca9bf655796794539204ee4e40da4a0f4a2",
+      "year": "2026",
+      "player": "大竹 耕太郎",
+      "artist": "Unching Brothers Band",
+      "song": "ぎょうぎょう餃子 ぎょうざの歌",
+      "number": "21"
+    },
+    {
+      "id": "830b2e5d244a55ebda532c931c08d86e6fa4af124caf51171ba16fca2eacdfd4",
+      "year": "2026",
+      "player": "工藤 泰成",
+      "artist": "ABBA",
+      "song": "Lay All Your Love On Me",
+      "number": "49"
+    },
+    {
+      "id": "a3770ef91e324f18ce1175b9e6e867ca852c2779e9468c7b9993876d075c6424",
+      "year": "2026",
+      "player": "キャム・ディベイニー",
+      "artist": "Junior Senior",
+      "song": "Move Your Feet",
+      "number": "24"
+    },
+    {
+      "id": "4bd9ec1dcb98d8a29a2f4c623f349e70505bdb231045f7731a04cbb7eaf5238b",
+      "year": "2026",
+      "player": "キャム・ディベイニー",
+      "artist": "Drake",
+      "song": "Shabang",
+      "number": "24"
+    },
+    {
+      "id": "dc75329374abe3ad4de855e3cbbe961ea6dddd1b252e4e963859c44f48646709",
+      "year": "2026",
+      "player": "谷端 将伍",
+      "artist": "Bigfumi",
+      "song": "Trust",
+      "number": "25"
+    },
+    {
+      "id": "4699211cc727cb5a4cbcbdc37a2828be0ed719d6e8119734cf53cf914be2a9c2",
+      "year": "2026",
+      "player": "椎葉 剛",
+      "artist": "The ROOTLESS",
+      "song": "One day",
+      "number": "26"
+    },
+    {
+      "id": "0b01454d2f186ae1f3b8fa2974cc89e2ef056e0b3e039e44e53a2bee8dda263b",
+      "year": "2026",
+      "player": "伊藤 将司",
+      "artist": "KID",
+      "song": "WALK",
+      "number": "27"
+    },
+    {
+      "id": "7d0b8766378c76c7d33aaf4d5a19dc6033a7ec429e753564044d3db74ba6db8e",
+      "year": "2026",
+      "player": "伊藤 将司",
+      "artist": "ゴールデンボンバー",
+      "song": "まさし",
+      "number": "27"
+    },
+    {
+      "id": "4651d9b2f4c77176c11731ebbc518fe1e15701e20e929a234a0efda6a6131787",
+      "year": "2026",
+      "player": "今朝丸 裕喜",
+      "artist": "平井大",
+      "song": "祈り花",
+      "number": "28"
+    },
+    {
+      "id": "410693497ced05989f185b027d8e33e097c0ded03624017689d5674c66fa1071",
+      "year": "2026",
+      "player": "今朝丸 裕喜",
+      "artist": "mao",
+      "song": "夢をかなえてドラえもん",
+      "number": "28"
+    },
+    {
+      "id": "3648d26729bce3c34f0fd7dc4cb5175462a826f961924ef5b955fbac87ecc632",
+      "year": "2026",
+      "player": "髙橋 遥人",
+      "artist": "松任谷由実",
+      "song": "やさしさに包まれたなら",
+      "number": "29"
+    },
+    {
+      "id": "42e10620a49bb1256ae80e1bfe0f7c14ddfc917fef192ba836e2a0b4548544a5",
+      "year": "2026",
+      "player": "髙橋 遥人",
+      "artist": "FRUITS ZIPPER",
+      "song": "ピポパポ",
+      "number": "29"
+    },
+    {
+      "id": "b457c52d02579675a459dcaaf1a8c285befcd57478784053eaa7706767f00a39",
+      "year": "2026",
+      "player": "髙橋 遥人",
+      "artist": "CUTIE STREET",
+      "song": "かわいいさがしてくれますか？",
+      "number": "29"
+    },
+    {
+      "id": "578ad235cf394df1be60a74280cc1f62bf334157a06ba8af77346a03dd94072e",
+      "year": "2026",
+      "player": "門別 啓人",
+      "artist": "G-DRAGON",
+      "song": "ピタカゲ(CROOKED) -JPN-",
+      "number": "30"
+    },
+    {
+      "id": "7acbebf27d78cb60070a4c82b6160c734361ea8699a9c09410a0dae21a185a22",
+      "year": "2026",
+      "player": "門別 啓人",
+      "artist": "BABYMONSTER",
+      "song": "PSYCHO",
+      "number": "30"
+    },
+    {
+      "id": "8c73a1f4e834ea573ebbf2612ba40030685788db0ee3e5ba59407d7f87f2c01d",
+      "year": "2026",
+      "player": "早川 太貴",
+      "artist": "Back number",
+      "song": "どうしてもどうしても",
+      "number": "51"
+    },
+    {
+      "id": "6e0265d3843ff033b8a7d386a626464cd43008f6eff8b309675647c46a273b81",
+      "year": "2026",
+      "player": "濱田 太貴",
+      "artist": "BIM",
+      "song": "DNA(feat.Kohjiya & PUNPEE)",
+      "number": "32"
+    },
+    {
+      "id": "4b23feefa993d733c4be6c130c54d9edffeedbaa68c994da920d875191d22d9f",
+      "year": "2026",
+      "player": "濱田 太貴",
+      "artist": "Kvi Baba",
+      "song": "Friends, Family & God (feat.G-k.i.d & KEIJU)",
+      "number": "32"
+    },
+    {
+      "id": "c4f9ce4dded511c20458876c709e415bbbbcbf4b9264242cb90179b4d41215e2",
+      "year": "2026",
+      "player": "糸原 健斗",
+      "artist": "FREAK",
+      "song": "誓いの歌",
+      "number": "33"
+    },
+    {
+      "id": "efe7351f8323d91f5ca41bdfc316d145fcabc0c728bfbc737f69231af3cda4ee",
+      "year": "2026",
+      "player": "岡城 快生",
+      "artist": "Blasterjaxx&Timmy Trumpet",
+      "song": "Narco",
+      "number": "34"
+    },
+    {
+      "id": "e0d707c3f5ba7a55a5618e1e02ac12a74daa389f7f4afcad9b78a449bdfe66d8",
+      "year": "2026",
+      "player": "才木 浩人",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "Attitude",
+      "number": "35"
+    },
+    {
+      "id": "123b142591412e444b470cb43f71d515412e18807aef8197da3f2ce9bbf4b0b0",
+      "year": "2026",
+      "player": "才木 浩人",
+      "artist": "BABYMONSTER",
+      "song": "SHEESH",
+      "number": "35"
+    },
+    {
+      "id": "391078d97c9f7a9bdc7acc0487c9a0646f9c0a0c0e641f94dad468f3a03c4208",
+      "year": "2026",
+      "player": "畠 世周",
+      "artist": "川口レイジ",
+      "song": "Flame of Love",
+      "number": "36"
+    },
+    {
+      "id": "effd94033b999c8db8abdd74f5aa3f58a816fb63f6df6ed2c6764ec38d266ba9",
+      "year": "2026",
+      "player": "畠 世周",
+      "artist": "AiM",
+      "song": "夕陽の約束",
+      "number": "36"
+    },
+    {
+      "id": "c608b990e22ac5ed64a25d670a95b91a124d48d5f658e573eeb2ea721266a572",
+      "year": "2026",
+      "player": "畠 世周",
+      "artist": "Verゴム",
+      "song": "思い出は億千万",
+      "number": "36"
+    },
+    {
+      "id": "7dd2e10b3a13caf7c722e9c04a6c01c6c1a58c2ce1be903cbecefc1cbc9b2ee0",
+      "year": "2026",
+      "player": "及川 雅貴",
+      "artist": "遊助",
+      "song": "オセロ(オリジナル)",
+      "number": "37"
+    },
+    {
+      "id": "433b52a2d04d36410daa2804a68e692288c1c34857b2eb24859fd44a1b98f66d",
+      "year": "2026",
+      "player": "及川 雅貴",
+      "artist": "花田ゆういちろう&小野あつこ",
+      "song": "おたすけ！およよマン",
+      "number": "37"
+    },
+    {
+      "id": "378da36b118f1bea1547e6b7efa3acfb8ddacab5cce12cf53e411f4ab7949de6",
+      "year": "2026",
+      "player": "小幡 竜平",
+      "artist": "MOCA",
+      "song": "No rain, No rainbow(小幡バージョン)",
+      "number": "38"
+    },
+    {
+      "id": "f423192ccdef1ddcb104ca432f34c7a467cdf28916eb22c30ef5b40f66f5df96",
+      "year": "2026",
+      "player": "小幡 竜平",
+      "artist": "King Gnu",
+      "song": "SPECIALZ",
+      "number": "38"
+    },
+    {
+      "id": "a5a6502abf1df88bf27faf70bc544750f23638d71efb4acd84469e69459f2029",
+      "year": "2026",
+      "player": "榮枝 裕貴",
+      "artist": "ケツメイシ",
+      "song": "出会いのかけら",
+      "number": "39"
+    },
+    {
+      "id": "d7c7557be302f1e60273b90ae483f660f1078cd03eb230c17ada69bba81b68b4",
+      "year": "2026",
+      "player": "榮枝 裕貴",
+      "artist": "UVERworld",
+      "song": "SHAMROCK",
+      "number": "39"
+    },
+    {
+      "id": "362bca4896731508101c49bf5fe52970442f311d93a40c1344b0e244e2ed4681",
+      "year": "2026",
+      "player": "井坪 陽生",
+      "artist": "FUNKY MONKEY BABYS",
+      "song": "太陽おどり ～新八王子音頭～",
+      "number": "40"
+    },
+    {
+      "id": "72ebc0f7668ed2045be428ac3a703f28276d72d9dbde88ad407d8bc5c7ae0db0",
+      "year": "2026",
+      "player": "井坪 陽生",
+      "artist": "TWICE",
+      "song": "I CAN'T STOP ME",
+      "number": "40"
+    },
+    {
+      "id": "ed80d1d8c36533bc778a75b1c412546c1c7e202d0b007153f0792453877b6e90",
+      "year": "2026",
+      "player": "村上 頌樹",
+      "artist": "TWICE",
+      "song": "GO HARD",
+      "number": "41"
+    },
+    {
+      "id": "199184bca1d3a035cfcbeab9f4e65dae4ebf5756d2afd2a7faecc2fc0ac5d7cf",
+      "year": "2026",
+      "player": "村上 頌樹",
+      "artist": "HANA",
+      "song": "Blue Jeans",
+      "number": "41"
+    },
+    {
+      "id": "61e19781b3d9a799867ac846e48faaa66c04f6ee75a22ee05ef4afb457ec8a8e",
+      "year": "2026",
+      "player": "村上 頌樹",
+      "artist": "TWICE",
+      "song": "ENEMY",
+      "number": "41"
+    },
+    {
+      "id": "9447094ef8a894097b4edc18d8add54ce0f2f593fd10f9b5c05bc5ac5d0d7a46",
+      "year": "2026",
+      "player": "イーストン・ルーカス",
+      "artist": "Arctic Monkeys",
+      "song": "Do I Wanna Know?",
+      "number": "42"
+    },
+    {
+      "id": "f04d0488f3151f51c20764e420032912850e354aeee25c58f3c4dba071f730cb",
+      "year": "2026",
+      "player": "町田 隼乙",
+      "artist": "清水翔太",
+      "song": "PUZZLE",
+      "number": "43"
+    },
+    {
+      "id": "80bbf49eae3ef3a9e55fa3baf211bf95933ef43e9ff7a21a66a4701193d43012",
+      "year": "2026",
+      "player": "早瀬 朔",
+      "artist": "ベリーグッドマン",
+      "song": "ライオン",
+      "number": "44"
+    },
+    {
+      "id": "a4cbc66d61f4560d205577c1bf7cd573b596c411481987e7e5fc6fd21c94e74d",
+      "year": "2026",
+      "player": "戸井 零士",
+      "artist": "ZARD",
+      "song": "星のかがやきよ",
+      "number": "121"
+    },
+    {
+      "id": "186e1b84a5ad1d600d427951550f2d40f5064cad154dd2d37ac9cc9fae09e548",
+      "year": "2026",
+      "player": "戸井 零士",
+      "artist": "sumika",
+      "song": "センス・オブ・ワンダー",
+      "number": "121"
+    },
+    {
+      "id": "f15874d1a22eafcf189c83013f2f5622d18a6ad26703243615fd20bc3c558a64",
+      "year": "2026",
+      "player": "佐野 大陽",
+      "artist": "ケツメイシ",
+      "song": "太陽",
+      "number": "45"
+    },
+    {
+      "id": "c78f2734352235bb8365b7c89f4a1248840f7110923d3edd7e070333c2147926",
+      "year": "2026",
+      "player": "佐野 大陽",
+      "artist": "HOME MADE 家族",
+      "song": "流れ星 ～Shooting Star～",
+      "number": "45"
+    },
+    {
+      "id": "15e77373e20acd3e3ed4717c026bdd3e8a5bb1b21daf4a19580ebe3281b886c8",
+      "year": "2026",
+      "player": "カーソン・ラグズデール",
+      "artist": "Hulvey,KB,Lecrae",
+      "song": "Can’t tell it all(Remix)",
+      "number": "46"
+    },
+    {
+      "id": "0d73b3f497b51f26cdd9ee5fa6e4d3c4c547c4def565bd712e1e432d4fb363d6",
+      "year": "2026",
+      "player": "カーソン・ラグズデール",
+      "artist": "平井堅",
+      "song": "大きな古時計",
+      "number": "46"
+    },
+    {
+      "id": "9a1e0c9807fa03204d5169f48333f8a1137f1a82cad6b684d8785faf95411503",
+      "year": "2026",
+      "player": "桐敷 拓馬",
+      "artist": "浜田省吾",
+      "song": "MONEY",
+      "number": "47"
+    },
+    {
+      "id": "bf11a88f7f71adb2eb8abc80075a34ee04d5785a00fef8f4adab13404721a2e6",
+      "year": "2026",
+      "player": "桐敷 拓馬",
+      "artist": "浜田省吾",
+      "song": "J.BOY",
+      "number": "47"
+    },
+    {
+      "id": "32c866070109e03fb925414c370cadeb09625922dd9e74d49840320770534e16",
+      "year": "2026",
+      "player": "桐敷 拓馬",
+      "artist": "yosugala",
+      "song": "スペードのエース",
+      "number": "47"
+    },
+    {
+      "id": "4161f91e1c3e9b69751e75dc1e63acd60caf32922ddd26e2ed90460802598004",
+      "year": "2026",
+      "player": "茨木 秀俊",
+      "artist": "コブクロ",
+      "song": "あの太陽が、この世界を照らし続けるように。",
+      "number": "48"
+    },
+    {
+      "id": "c29d97d73d45b9c22e2cbe329e83db487222d40f7c6585c541c72458b84f51b0",
+      "year": "2026",
+      "player": "茨木 秀俊",
+      "artist": "Mrs. GREEN APPLE",
+      "song": "慶びの種",
+      "number": "48"
+    },
+    {
+      "id": "2b5dd7577b302bc7007fa412369632d5f211e0ccc77b3792ed94840f9efa35ce",
+      "year": "2026",
+      "player": "富田 蓮",
+      "artist": "Shakira",
+      "song": "Zoo",
+      "number": "50"
+    },
+    {
+      "id": "09e662349ead2491a260a9f1e401200d3865c4bf364051ae2133f0e34cb58570",
+      "year": "2026",
+      "player": "山田 脩也",
+      "artist": "ONE OK ROCK",
+      "song": "キミシダイ列車",
+      "number": "52"
+    },
+    {
+      "id": "db80873b88635974bc2bc4a1bed9bf87897e81775b6411b322d4284132b7bec9",
+      "year": "2026",
+      "player": "山田 脩也",
+      "artist": "SUPER BEAVER",
+      "song": "生きがい",
+      "number": "52"
+    },
+    {
+      "id": "59b70cef4612cc03f027ac756c542df015c6e4f4be6b44bdba7dcfeb845ded94",
+      "year": "2026",
+      "player": "島田 海吏",
+      "artist": "澤野弘之",
+      "song": "Barricades",
+      "number": "53"
+    },
+    {
+      "id": "84afe012aaf714cceae4493d920805d58f09bac74a54d93dc0356881701d86a1",
+      "year": "2026",
+      "player": "木下 里都",
+      "artist": "BURNOUT SYNDROMES",
+      "song": "ヒカリアレ",
+      "number": "54"
+    },
+    {
+      "id": "ef0a321b767a3fd56dda70d96d4668c4c1cf86107fc90a95da2bb22a9565dc87",
+      "year": "2026",
+      "player": "能登 嵩都",
+      "artist": "Kendrick Lamar",
+      "song": "tv off",
+      "number": "55"
+    },
+    {
+      "id": "e2c03ff1b69e62e71fc2a6d06d56bc18f35dfa9cc9b3452285cfa969b304e0b7",
+      "year": "2026",
+      "player": "百﨑 蒼生",
+      "artist": "井上絃",
+      "song": "幸せについて、僕が考えたこと",
+      "number": "56"
+    },
+    {
+      "id": "d4d78d4903197fe8eaadfde6d0cb7dddbfdaaaddc87ac881da24601f64869a45",
+      "year": "2026",
+      "player": "百﨑 蒼生",
+      "artist": "ベリーグッドマン",
+      "song": "おかん～yet～",
+      "number": "56"
+    },
+    {
+      "id": "4f3e9f4a7a93f315434157fc675fb0670c6ea6299b4e2e776621aef62ca107a0",
+      "year": "2026",
+      "player": "長坂 拳弥",
+      "artist": "GLAY",
+      "song": "SOUL LOVE",
+      "number": "57"
+    },
+    {
+      "id": "424e1a57dd289e5f879b56b4c009643c1337d663642313d98c0de9cd00eb407a",
+      "year": "2026",
+      "player": "前川 右京",
+      "artist": "T-Pistonz + KMC",
+      "song": "マジで感謝!",
+      "number": "58"
+    },
+    {
+      "id": "d8d1dbc4dfa34327cfb873ec04a9b0e7ec9438dfa1c58017b48ee12314e1a723",
+      "year": "2026",
+      "player": "前川 右京",
+      "artist": "ZARD",
+      "song": "負けないで",
+      "number": "58"
+    },
+    {
+      "id": "983a6c5e75e17b85b8cd927dcf3a179b4fca0488f2b1a2708c711c2d5c90c6c9",
+      "year": "2026",
+      "player": "前川 右京",
+      "artist": "中島みゆき",
+      "song": "銀の龍の背に乗って",
+      "number": "58"
+    },
+    {
+      "id": "afc42303917fced8a9ec3b0f013432fb942c1d66ef482bd5869b86eeb9bb285c",
+      "year": "2026",
+      "player": "前川 右京",
+      "artist": "長渕剛",
+      "song": "Myself",
+      "number": "58"
+    },
+    {
+      "id": "6de151ea161e9e87c9d6b22048f4f36c7d0fe7623141075ea56b32774bf999d1",
+      "year": "2026",
+      "player": "藤田 健斗",
+      "artist": "EXILE",
+      "song": "VICTORY",
+      "number": "59"
+    },
+    {
+      "id": "1c515b841a73b1a76b6542835672d70f62e62b6c03ab9d173f83fcffb0f4d02b",
+      "year": "2026",
+      "player": "藤田 健斗",
+      "artist": "EXILE",
+      "song": "No Limit",
+      "number": "59"
+    },
+    {
+      "id": "b128ca2bb6f76ba36f4b74a01bcb152dba0757e76af7d4488f9934687d972f6e",
+      "year": "2026",
+      "player": "藤田 健斗",
+      "artist": "EXILE",
+      "song": "real world",
+      "number": "59"
+    },
+    {
+      "id": "67012ed97a511a3382c466fa4600a0dc4932c8b8b7cabe40cef1157306549153",
+      "year": "2026",
+      "player": "藤田 健斗",
+      "artist": "MACK JACK",
+      "song": "STAY GOLD",
+      "number": "59"
+    },
+    {
+      "id": "09747906b88b1c7841eae8df0675f8855a6af99e3fc9d3eda642dcd9e81b5c5f",
+      "year": "2026",
+      "player": "小野寺 暖",
+      "artist": "FIELD OF VIEW",
+      "song": "DAN DAN 心魅かれてく",
+      "number": "60"
+    },
+    {
+      "id": "b1a693f855d03f62174c297238a873bf4dee382234e8b80faca52035761e36f9",
+      "year": "2026",
+      "player": "小野寺 暖",
+      "artist": "Bigfumi",
+      "song": "Giant Killing",
+      "number": "60"
+    },
+    {
+      "id": "395fdd08cb0ab5dcf4733f96a4edb8efae81a7acea8960712ef39f8b7d33bd82",
+      "year": "2026",
+      "player": "豊田 寛",
+      "artist": "TOKIO",
+      "song": "AMBITIOUS JAPAN!",
+      "number": "61"
+    },
+    {
+      "id": "a546956b36381412148d4d7a67f5094226e71f3510d0823f5dad310b67102c79",
+      "year": "2026",
+      "player": "植田 海",
+      "artist": "Hump Back",
+      "song": "LILLY",
+      "number": "62"
+    },
+    {
+      "id": "30c7918e1e64374daa37392ee55dbcdb1809c0bdb040ad1543181ff3fd9409a8",
+      "year": "2026",
+      "player": "石黒 佑弥",
+      "artist": "SUPER BEAVER",
+      "song": "決心",
+      "number": "63"
+    },
+    {
+      "id": "172617274dfb439688bf025a4dccc221e3d1dadcd7a9dbb47a98a375630ff43d",
+      "year": "2026",
+      "player": "岡留 英貴",
+      "artist": "ORANGE RANGE",
+      "song": "ミチシルベ～ a road home ～",
+      "number": "64"
+    },
+    {
+      "id": "6b6fc2954506fe64a0b278653f8918e729c816616fc5f97f50b10392c29b5a5b",
+      "year": "2026",
+      "player": "湯浅 京己",
+      "artist": "Novelbright",
+      "song": "The Warrior",
+      "number": "65"
+    },
+    {
+      "id": "673cebc339bec700a97a8c955a44844e10ede56b6314be5f245d4d93249b7549",
+      "year": "2026",
+      "player": "湯浅 京己",
+      "artist": "あつあつ君",
+      "song": "あつあつ君0037",
+      "number": "65"
+    },
+    {
+      "id": "786d9a23b798f5e9dface5c2b4e03ebee2c3fe9daaabd231899aeb320644086d",
+      "year": "2026",
+      "player": "湯浅 京己",
+      "artist": "FRUITS ZIPPER",
+      "song": "ぶちかませよ！",
+      "number": "65"
+    },
+    {
+      "id": "60874d49ec477eb325364c3e846a2f6ca8d2b4aab6d0828c0d5d0b8554602b65",
+      "year": "2026",
+      "player": "湯浅 京己",
+      "artist": "ベリーグッドマン",
+      "song": "オドリバ☆ジャポニカ",
+      "number": "65"
+    },
+    {
+      "id": "96c47b6614c075b0fcfcb92bbc5ab2ec96baf852afcc0924f089e42d8dee75cd",
+      "year": "2026",
+      "player": "湯浅 京己",
+      "artist": "B'z",
+      "song": "OCEAN",
+      "number": "65"
+    },
+    {
+      "id": "9e4f124fdeff174198ec30869fada5a7656054bad3761364b1729979ca31bb2f",
+      "year": "2026",
+      "player": "津田 淳哉",
+      "artist": "作曲:佐藤直紀",
+      "song": "Departure(「GOOD LUCK!!」より)",
+      "number": "66"
+    },
+    {
+      "id": "1a6b6dc724322ad446527940987e93b71d6f2e743b40ddbeb67c971da3d1dcd8",
+      "year": "2026",
+      "player": "髙寺 望夢",
+      "artist": "DOBERMAN INFINITY",
+      "song": "6 -Six-",
+      "number": "67"
+    },
+    {
+      "id": "a4d02fda7b8c464ee9928a7a23c63e42899266470ed56ab06ea29c334c34cfbb",
+      "year": "2026",
+      "player": "髙寺 望夢",
+      "artist": "HANA",
+      "song": "Cold Night",
+      "number": "67"
+    },
+    {
+      "id": "4f38abcdcd80fd25631cd94f59ae51d21dcd73d266a7e62cdd59016422008cce",
+      "year": "2026",
+      "player": "中川 勇斗",
+      "artist": "布袋寅泰",
+      "song": "D.O.F.",
+      "number": "68"
+    },
+    {
+      "id": "c217fcc347b55959499dce2625229b97cab0161c3b4416335540a3e0f708e73f",
+      "year": "2026",
+      "player": "石井 大智",
+      "artist": "高橋優",
+      "song": "HIGH FIVE",
+      "number": "69"
+    },
+    {
+      "id": "6f869b62b3772bfd8a7a272be085c12aaa02e0bab962005ed04e826fcafc2761",
+      "year": "2026",
+      "player": "嶋村 麟士朗",
+      "artist": "ICE BAHN",
+      "song": "LEGACY",
+      "number": "85"
+    },
+    {
+      "id": "453eddb59b0d1cdcbd5e83c1ac2eceeaaa2b94696fe42a2c7e69c8459cea9b12",
+      "year": "2026",
+      "player": "福島 圭音",
+      "artist": "クリープハイプ",
+      "song": "Interview",
+      "number": "92"
+    },
+    {
+      "id": "aab66d079746c62709bd36387c6bb6edc8eb22bc3db15f880e29fd6dcc4d1bd0",
+      "year": "2026",
+      "player": "デルミス・ガルシア",
+      "artist": "公式発表無し",
+      "song": "公式発表無し",
+      "number": "94"
+    },
+    {
+      "id": "ae1838007da4fb2643ed61b5c7738ca46507fdcd53790cc1ac8d520ea3dae0d1",
+      "year": "2026",
+      "player": "神宮 僚介",
+      "artist": "NiziU",
+      "song": "BELIEVE",
+      "number": "95"
+    },
+    {
+      "id": "bb5ad21cbd936d9124f9b541ad7891b900c73d274d346a9237247c6e451c3fa5",
+      "year": "2026",
+      "player": "アンダーソン・セベリーノ",
+      "artist": "９人の麦わらの一味",
+      "song": "ビンクスの酒",
+      "number": "97"
+    },
+    {
+      "id": "58270cf63953590ae00bb71b9a899ebec91e094ee90d4d401257ece8f9e4ff49",
+      "year": "2026",
+      "player": "ラファエル・ドリス",
+      "artist": "Chimbala x Dowba Montana x Chucky73",
+      "song": "Esta Si",
+      "number": "98"
+    },
+    {
+      "id": "dcfa02af9d2d64f97b3e825befc173d5b298ab9fe5247475805b2a37bfcd490e",
+      "year": "2026",
+      "player": "ダウリ・モレッタ",
+      "artist": "六三四プロジェクト",
+      "song": "NARUTO Main Theme",
+      "number": "99"
+    },
+    {
+      "id": "d41272ef08f507f54be6f8cdf3e2404177c353f4b12d022ac5a85f0e768dc722",
+      "year": "2026",
+      "player": "ダウリ・モレッタ",
+      "artist": "El Alfa&Farruko",
+      "song": "Curazao",
+      "number": "99"
+    },
+    {
+      "id": "6b9d0a3d1f4a97292e98b8923e145471eb533bb5dc238417aecd767947ecdf56",
+      "year": "2026",
+      "player": "西 純矢",
+      "artist": "Cascada",
+      "song": "Everytime We Touch",
+      "number": "120"
+    },
+    {
+      "id": "45a97e6569a34a7696c03ead6639b3e448c687e39d0e1e785554790682ea007b",
+      "year": "2026",
+      "player": "小川 一平",
+      "artist": "イマジン・ドラゴンズ",
+      "song": "Believer",
+      "number": "122"
+    },
+    {
+      "id": "5b0c785985bad4fc3c314770cad3a5a39a35772956f1c9ca56a2c42ca996239c",
+      "year": "2026",
+      "player": "松原 快",
+      "artist": "Timmy Trumpet& Savage",
+      "song": "Freaks",
+      "number": "123"
+    },
+    {
+      "id": "db16243e68208cc345211150a0de6615ff4f4e427c4feb9a173886e733becd84",
+      "year": "2026",
+      "player": "伊藤 稜",
+      "artist": "SUPER BEAVER",
+      "song": "ひたむき",
+      "number": "125"
+    },
+    {
+      "id": "c1727a710e9761ebf65139fd72ccb75345a99f77f6c1ef465ba5548ced9bf217",
+      "year": "2026",
+      "player": "山﨑 照英",
+      "artist": "Jibbs",
+      "song": "CHAIN HANG LOW (Trap Music)by Trap Remix Guys",
+      "number": "129"
+    },
+    {
+      "id": "c571004a8c77d86d9d97cbd4b4afbc41c7bdd7d23dd44853b0805aed41b0cfdb",
+      "year": "2026",
+      "player": "川﨑 俊哲",
+      "artist": "HANA",
+      "song": "ROSE",
+      "number": "130"
+    },
+    {
+      "id": "c5ba88f105d7fc30d5e44c3d541b92e02ab168426a4991a1f1b22c36d5bfdaa5",
+      "year": "2026",
+      "player": "アンソニー・マルティネス",
+      "artist": "Madiel Lara",
+      "song": "Veintidos",
+      "number": "132"
+    },
+    {
+      "id": "469d0ecc312ba79e94def7e21d9f38c47da74b36afc09e83b86ba255999ca37d",
+      "year": "2026",
+      "player": "ジーン・アルナエス",
+      "artist": "Tainy, Arcangel, Myke Towers, JHAYCO, Omar Courtz, Arca",
+      "song": "PASIEMPRE",
+      "number": "133"
+    },
+    {
+      "id": "faecfe01e9f6fba17e24926c7c6a21676f2a845c89be26a7dc3030006d799265",
+      "year": "2026",
+      "player": "スタンリー・コンスエグラ",
+      "artist": "Eladio Carrión, Milo J",
+      "song": "La Canción Feliz Del Disco",
+      "number": "134"
+    }
+  ]
+}
