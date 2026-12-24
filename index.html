@@ -2164,13 +2164,16 @@ html += `
     detail.classList.remove("hidden");
     refreshFavoriteButtons(++detailGeneration);
 
-    const header =
-    document.querySelector(".header");
+    // The navigation and yellow header now stick together.
+    // Account for their COMBINED height, plus a little breathing room.
+    const stickyHead = document.querySelector(".site-sticky-head");
+    const header = document.querySelector(".header");
+    const offset = (stickyHead || header)?.getBoundingClientRect().height || 0;
 
-const y =
+const y = Math.max(0,
     detail.getBoundingClientRect().top
     + window.scrollY
-    - header.offsetHeight;
+    - offset - 16);
 
 window.scrollTo({
     top:y,
