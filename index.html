@@ -1033,6 +1033,11 @@ footer summary::before{
 
     
 
+/* 選手詳細の操作案内と末尾の閉じるボタン */
+.favorite-tip{font-weight:bold;color:#333;margin:10px 0 20px;font-size:15px}
+.detail-close-area{margin:20px 0 28px;text-align:center}
+.detail-close-area button{padding:10px 28px;font-size:15px;cursor:pointer}
+@media(max-width:768px){.favorite-tip{font-size:13px}}
 /* ナビゲーションと黄色いヘッダーを一体で固定 */
 .site-sticky-head{position:sticky;top:0;z-index:1000;margin-bottom:15px}
 /* 共通サイトナビゲーション */
@@ -2010,11 +2015,7 @@ function showPlayerDetail(year,player){
 
         </div>
 
-        <button onclick="
-            document.getElementById('playerDetail').classList.add('hidden')
-        ">
-            閉じる
-        </button>
+        <p class="favorite-tip">お気に入りの登場曲は♡をクリック！</p>
     `;
 
     years.forEach(year => {
@@ -2156,6 +2157,11 @@ html += `
 
     html += noteGuide;
 
+    // Close button appears after all years and the notes guide.
+    html += `<div class="detail-close-area">
+        <button type="button" onclick="document.getElementById('playerDetail').classList.add('hidden')">閉じる</button>
+    </div>`;
+
     const detail =
         document.getElementById("playerDetail");
 
@@ -2173,7 +2179,7 @@ html += `
 const y = Math.max(0,
     detail.getBoundingClientRect().top
     + window.scrollY
-    - offset - 16);
+    - offset);
 
 window.scrollTo({
     top:y,
@@ -2217,12 +2223,13 @@ function scrollToTop(){
 
 function updateHeaderHeight(){
 
-    const header =
-        document.querySelector(".header");
+    const stickyHead = document.querySelector(".site-sticky-head");
+    const header = document.querySelector(".header");
+    const height = (stickyHead || header)?.getBoundingClientRect().height || 0;
 
     document.documentElement.style.setProperty(
         "--header-height",
-        header.offsetHeight + "px"
+        height + "px"
     );
 
 }
