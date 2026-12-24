@@ -1,0 +1,30 @@
+name: Ranking preview test (not published)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v3
+        with:
+          project_id: tigers-music
+          workload_identity_provider: projects/678177219840/locations/global/workloadIdentityPools/tigers-music-github/providers/github-actions
+          service_account: tigers-ranking-reader@tigers-music.iam.gserviceaccount.com
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install google-cloud-firestore
+      - run: python prepare_ranking.py
+      - run: python ranking_update.py --mode preview --demo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ranking-preview-only
+          path: |
+            ranking_catalog.json
+            ranking_preview_counts.json
+          retention-days: 1
