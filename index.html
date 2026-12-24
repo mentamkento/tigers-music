@@ -1032,10 +1032,20 @@ footer summary::before{
 }
 
     
+
+/* 共通サイトナビゲーション */
+.site-navigation a{max-width:100%;overflow-wrap:anywhere}
+.site-navigation{display:flex;flex-wrap:wrap;background:#333;border-bottom:4px solid #ffe201;gap:0}
+.site-navigation a{display:inline-block;padding:8px 16px;color:#fff;text-decoration:none;font-weight:bold;font-size:16px;border-right:1px solid #777}
+.site-navigation a[aria-current="page"]{background:#ffe201;color:#222}
+.site-navigation a:hover{background:#555;color:#ffe201}
+.site-navigation a[aria-current="page"]:hover{background:#ffe201;color:#222}
+@media(max-width:768px){.site-navigation{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}.site-navigation a{font-size:12px;padding:9px 8px}}
 </style>
 </head>
 <body>
 
+<nav class="site-navigation" aria-label="サイト内ナビゲーション"><a href="index.html" aria-current="page">ホーム</a><a href="ranking.html">みんなのお気に入りランキング</a></nav>
 <div class="header">
 
     <h1>
