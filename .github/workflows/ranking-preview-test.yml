@@ -20,4 +20,4 @@ jobs:
           python-version: '3.11'
       - run: pip install google-cloud-firestore
       - run: python prepare_ranking.py
-      - run: python ranking_update.py --mode preview
+      - run: python ranking_update.py --mode production
