@@ -20,11 +20,4 @@ jobs:
           python-version: '3.11'
       - run: pip install google-cloud-firestore
       - run: python prepare_ranking.py
-      - run: python ranking_update.py --mode preview --demo
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ranking-preview-only
-          path: |
-            ranking_catalog.json
-            ranking_preview_counts.json
-          retention-days: 1
+      - run: python ranking_update.py --mode preview
