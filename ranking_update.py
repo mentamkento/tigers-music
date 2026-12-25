@@ -1,5 +1,4 @@
 """Generate yearly rankings from Firestore votes without publishing votes or user IDs.
-
 The publication threshold is the number of distinct anonymous users across ALL
 songs in each year, not the number of voters for an individual song.
 """
@@ -14,7 +13,6 @@ def rank(catalog, votes_by_song, minimum):
     years = defaultdict(list)
     for song in catalog['songs']:
         years[str(song['year'])].append(song)
-
     result = {}
     for year, songs in years.items():
         # A person who voted for several songs in the same year counts ONCE.
@@ -43,7 +41,6 @@ def rank(catalog, votes_by_song, minimum):
         )
         # Public output contains only ranked song IDs, no counts or user IDs.
         result[year] = {'published': True, 'ranking': [song['id'] for song in ordered]}
-
     return {
         'years': result,
         'generated_at': datetime.now(timezone.utc).isoformat(),
@@ -52,7 +49,6 @@ def rank(catalog, votes_by_song, minimum):
 
 def read_votes(catalog):
     from google.cloud import firestore
-
     db = firestore.Client(project='tigers-music')
     votes = {}
     for song in catalog['songs']:
@@ -72,13 +68,11 @@ def main():
                         help='Synthetic sample only; never actual votes')
     args = parser.parse_args()
     catalog = json.loads(Path('ranking_catalog.json').read_text(encoding='utf-8'))
-
     if args.demo:
         votes = {song['id']: {'SYNTHETIC_TEST_USER'} for song in catalog['songs'][:2]}
     else:
         votes = read_votes(catalog)
-
-    minimum = 1 if args.mode == 'preview' else 30
+    minimum = 1 if args.mode == 'preview' else 5
     result = rank(catalog, votes, minimum)
     target = Path('ranking_preview_counts.json' if args.mode == 'preview'
                   else 'ranking_counts.json')

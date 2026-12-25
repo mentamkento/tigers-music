@@ -1048,11 +1048,12 @@ footer summary::before{
 .site-navigation a:hover{background:#555;color:#ffe201}
 .site-navigation a[aria-current="page"]:hover{background:#ffe201;color:#222}
 @media(max-width:768px){.site-navigation{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}.site-navigation a{font-size:12px;padding:9px 8px}}
+@media(max-width:480px){.site-navigation{flex-wrap:nowrap}.site-navigation a{font-size:clamp(10px,2.8vw,12px);padding:8px 5px;white-space:nowrap}}
 </style>
 </head>
 <body>
 
-<div class="site-sticky-head"><nav class="site-navigation" aria-label="サイト内ナビゲーション"><a href="index.html" aria-current="page">登場曲を見る</a><a href="ranking.html">みんなのお気に入りランキング</a></nav>
+<div class="site-sticky-head"><nav class="site-navigation" aria-label="サイト内ナビゲーション"><a href="index.html" aria-current="page">登場曲検索</a><a href="ranking.html">みんなのお気に入り</a><a href="favorites.html">自分のお気に入り</a></nav>
 <div class="header">
 
     <h1>

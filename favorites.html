@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>自分のお気に入り｜阪神タイガース選手登場曲アーカイブ</title>
+    <style>
+        html { overflow-y: scroll; }
+        body {
+            font-family: sans-serif;
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            color: #222;
+        }
+        html::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: url("bg_koshien.jpg") center center / cover no-repeat;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        /* index.html と同じナビゲーション・ヘッダー設定 */
+        .site-sticky-head { position: sticky; top: 0; z-index: 1000; margin-bottom: 15px; }
+        .site-navigation { display: flex; flex-wrap: wrap; background: #333; border-bottom: 4px solid #ffe201; gap: 0; }
+        .site-navigation a { display: inline-block; padding: 8px 16px; color: #fff; text-decoration: none; font-weight: bold; font-size: 16px; border-right: 1px solid #777; max-width: 100%; overflow-wrap: anywhere; }
+        .site-navigation a[aria-current="page"] { background: #ffe201; color: #222; }
+        .site-navigation a:hover { background: #555; color: #ffe201; }
+        .site-navigation a[aria-current="page"]:hover { background: #ffe201; color: #222; }
+        .header { position: relative; top: auto; display: flex; justify-content: space-between; align-items: center; background: #ffe201; z-index: 1000; margin-bottom: 0; }
+        .header h1 { margin: 10px 0 20px; font-size: clamp(20px, 4vw, 48px); padding-left: 10px; }
+        .sp-title { display: none; }
+        .sns-links { display: flex; align-items: flex-start; padding-right: 15px; gap: 5px; }
+        .sns-item { display: flex; flex-direction: column; align-items: center; text-decoration: none; color: #333; font-size: 20px; font-weight: bold; }
+        .sns-item img { width: clamp(55px, 10vw, 100px); height: clamp(55px, 10vw, 100px); border-radius: 0; }
+        .sns-item span { margin-top: 2px; }
+        /* ranking.html と同じ、黄色い上線のある濃灰色フッター */
+        .site-footer {
+            background: #333;
+            border-top: 5px solid #ffe201;
+            min-height: 220px;
+            margin-top: 35px;
+            padding: 20px;
+            flex-grow: 1;
+        }
+        /* お気に入りページ専用 */
+        .intro { background: #333; color: #ffe201; padding: 15px 18px; border-bottom: 5px solid #ffe201; margin-top: 0; }
+        .intro h2 { font-size: clamp(18px, 3vw, 24px); margin: 0 0 6px; }
+        .intro p { margin: 0; color: #fff; font-size: 14px; }
+        #status { padding: 14px; background: #fff; margin: 14px 0; }
+        #list { padding-bottom: 30px; }
+        .year { border-bottom: 3px solid #d4b800; margin: 26px 0 10px; font-size: 21px; }
+        .card { background: rgba(255,255,255,.94); padding: 15px; margin: 10px 0; border-left: 6px solid #ffe201; overflow-wrap: anywhere; }
+        .player { font-weight: 800; font-size: 19px; }
+        .song { margin-top: 7px; font-weight: 700; }
+        .artist { font-size: 14px; color: #444; }
+        .actions { margin-top: 10px; display: flex; align-items: center; flex-wrap: wrap; gap: 15px; }
+        .actions a { color: #0758a0; }
+        .remove { border: 1px solid #a60025; color: #a60025; background: white; border-radius: 4px; padding: 7px 10px; cursor: pointer; }
+        .remove:disabled { opacity: .5; }
+        button:focus-visible, a:focus-visible { outline: 3px solid #0066cc; outline-offset: 3px; }
+        @media (max-width: 768px) {
+            .pc-title { display: none; }
+            .sp-title { display: block; }
+            .sns-links { padding-right: 3px; gap: 3px; }
+            .sns-item { font-size: 10px; }
+            .header { margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; }
+            .site-navigation { margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; }
+            .site-navigation a { font-size: 12px; padding: 9px 8px; }
+        }
+        @media (max-width: 480px) {
+            .card { padding: 12px; }
+            .player { font-size: 16px; }
+            .song { font-size: 14px; }
+            .artist { font-size: 12px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="site-sticky-head">
+        <nav class="site-navigation" aria-label="サイト内ナビゲーション">
+            <a href="index.html">登場曲検索</a>
+            <a href="ranking.html">みんなのお気に入り</a>
+            <a href="favorites.html" aria-current="page">自分のお気に入り</a>
+        </nav>
+        <div class="header">
+            <h1>
+                <span class="pc-title">阪神タイガース選手登場曲アーカイブ</span>
+                <span class="sp-title">阪神タイガース<br>選手登場曲アーカイブ</span>
+            </h1>
+            <div class="sns-links">
+                <a class="sns-item" href="https://www.youtube.com/@mentam_yanen" target="_blank" rel="noopener noreferrer">
+                    <img src="y_icon.png" alt="YouTube"><span>YouTube</span>
+                </a>
+                <a class="sns-item" href="https://x.com/mentambase" target="_blank" rel="noopener noreferrer">
+                    <img src="x_icon.png" alt="X"><span>X</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <section class="intro">
+        <h2>❤️ 自分のお気に入り</h2>
+        <p>このブラウザで♡を押した登場曲を年度別に確認できます。</p>
+    </section>
+    <div id="status" role="status" aria-live="polite">お気に入りを確認しています…</div>
+    <main id="list"></main>
+
+    <footer class="site-footer" aria-label="サイトのフッター"></footer>
+
+    <script type="module">
+        import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js';
+        import { getAuth, onAuthStateChanged, signInAnonymously } from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js';
+        import { getFirestore, doc, getDoc, deleteDoc } from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js';
+
+        const app = initializeApp({
+            apiKey: 'AIzaSyAQa2VIOqlGTNfeXOvAcUP53Z5V7kFVeoY',
+            authDomain: 'tigers-music.firebaseapp.com',
+            projectId: 'tigers-music',
+            storageBucket: 'tigers-music.firebasestorage.app',
+            messagingSenderId: '678177219840',
+            appId: '1:678177219840:web:e4cce1459cd8e1e71b3fe5'
+        });
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        const status = document.getElementById('status');
+        const list = document.getElementById('list');
+
+        function userReady() {
+            return new Promise((resolve, reject) => {
+                const unsubscribe = onAuthStateChanged(auth, async user => {
+                    if (user) {
+                        unsubscribe();
+                        resolve(user);
+                    } else {
+                        try {
+                            await signInAnonymously(auth);
+                        } catch (error) {
+                            unsubscribe();
+                            reject(error);
+                        }
+                    }
+                }, reject);
+            });
+        }
+
+        async function songRef(song, uid) {
+            const key = JSON.stringify([
+                String(song.year).trim(),
+                String(song.player).trim(),
+                String(song.artist).trim(),
+                String(song.song).trim()
+            ]);
+            const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key));
+            const id = Array.from(new Uint8Array(hash), number => number.toString(16).padStart(2, '0')).join('');
+            return doc(db, 'votes', id, 'users', uid);
+        }
+
+        function text(tag, className, value) {
+            const element = document.createElement(tag);
+            if (className) element.className = className;
+            element.textContent = value;
+            return element;
+        }
+
+        function render(items, uid) {
+            list.replaceChildren();
+            const years = [...new Set(items.map(song => String(song.year)))].sort((a, b) => Number(b) - Number(a));
+            for (const year of years) {
+                list.append(text('h2', 'year', year + '年'));
+                for (const song of items.filter(item => String(item.year) === year)) {
+                    const card = text('article', 'card', '');
+                    const number = String(song.number || '');
+                    card.append(text('div', 'player', song.player + '　' + (number.startsWith('#') ? '' : '#') + number));
+                    card.append(text('div', 'song', song.song));
+                    card.append(text('div', 'artist', song.artist));
+                    const actions = text('div', 'actions', '');
+                    const link = text('a', '', 'この選手の登場曲を見る');
+                    link.href = 'index.html?player=' + encodeURIComponent(song.player);
+                    actions.append(link);
+                    const button = text('button', 'remove', '♥ お気に入りを取り消す');
+                    button.type = 'button';
+                    button.addEventListener('click', async () => {
+                        if (!confirm('この曲のお気に入りを取り消しますか？')) return;
+                        button.disabled = true;
+                        try {
+                            await deleteDoc(await songRef(song, uid));
+                            card.remove();
+                            if (!list.querySelector('.card')) {
+                                list.replaceChildren();
+                                status.textContent = 'お気に入りはまだありません。登場曲ページで♡を押してみましょう。';
+                            }
+                        } catch (error) {
+                            button.disabled = false;
+                            alert('取り消しに失敗しました。通信状態をご確認ください。');
+                        }
+                    });
+                    actions.append(button);
+                    card.append(actions);
+                    list.append(card);
+                }
+            }
+        }
+
+        async function start() {
+            try {
+                const [user, response] = await Promise.all([
+                    userReady(),
+                    fetch('ranking_catalog.json', { cache: 'no-store' })
+                ]);
+                if (!response.ok) throw Error('曲一覧を読み込めません');
+                const catalog = await response.json();
+                const unique = [...new Map((catalog.songs || []).map(song => [
+                    JSON.stringify([song.year, song.player, song.artist, song.song]), song
+                ])).values()];
+                if (!unique.length) throw Error('曲一覧が空です');
+                const found = [];
+                let failures = 0;
+                for (let i = 0; i < unique.length; i += 8) {
+                    const batch = unique.slice(i, i + 8);
+                    const checks = await Promise.all(batch.map(async song => {
+                        try {
+                            return (await getDoc(await songRef(song, user.uid))).exists() ? song : null;
+                        } catch (error) {
+                            failures++;
+                            return null;
+                        }
+                    }));
+                    found.push(...checks.filter(Boolean));
+                    status.textContent = `確認中… ${Math.min(i + 8, unique.length)} / ${unique.length} 曲`;
+                }
+                render(found, user.uid);
+                status.textContent = failures
+                    ? `お気に入り ${found.length} 曲。一部の投票状態を確認できませんでした（${failures}件）。`
+                    : `お気に入り ${found.length} 曲`;
+            } catch (error) {
+                console.error(error);
+                status.textContent = '読み込みに失敗しました。通信状態とFirebaseの設定をご確認ください。';
+            }
+        }
+        start();
+    </script>
+</body>
+</html>
