@@ -123,7 +123,7 @@
     <script type="module">
         import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js';
         import { getAuth, onAuthStateChanged, signInAnonymously } from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js';
-        import { getFirestore, doc, getDoc, deleteDoc } from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js';
+        import { getFirestore, doc, getDoc, deleteDoc, collection, getDocs, writeBatch, setDoc } from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js';
 
         const app = initializeApp({
             apiKey: 'AIzaSyAQa2VIOqlGTNfeXOvAcUP53Z5V7kFVeoY',
@@ -175,6 +175,48 @@
             return element;
         }
 
+          const favoritesCollection = uid => collection(db, 'user_favorites', uid, 'songs');
+          const migrationMarker = uid => doc(db, 'user_favorites', uid, 'meta', 'migration');
+          async function songId(song) {
+              const ref = await songRef(song, auth.currentUser.uid);
+              return ref.parent.parent.id;
+          }
+          async function migrateOnce(unique, uid) {
+              const marker = migrationMarker(uid);
+              if ((await getDoc(marker)).exists()) return;
+              const found = [];
+              for (let i = 0; i < unique.length; i += 8) {
+                  const batch = unique.slice(i, i + 8);
+                  // Fail closed: never mark migration complete if any lookup fails.
+                  const checks = await Promise.all(batch.map(async song =>
+                      (await getDoc(await songRef(song, uid))).exists() ? song : null
+                  ));
+                  found.push(...checks.filter(Boolean));
+                  status.textContent = `初回移行中… ${Math.min(i + 8, unique.length)} / ${unique.length} 曲`;
+              }
+              // Keep well below Firestore's batch write limit.
+              for (let i = 0; i < found.length; i += 350) {
+                  const batch = writeBatch(db);
+                  for (const song of found.slice(i, i + 350)) {
+                      const id = await songId(song);
+                      batch.set(doc(favoritesCollection(uid), id), {songId:id});
+                  }
+                  await batch.commit();
+              }
+              await setDoc(marker, {complete:true});
+          }
+          function catalogMap(unique) {
+              return Promise.all(unique.map(async song => [await songId(song), song]))
+                  .then(pairs => new Map(pairs));
+          }
+          async function removeFavorite(song, uid) {
+              const vote = await songRef(song, uid);
+              const id = vote.parent.parent.id;
+              const batch = writeBatch(db);
+              batch.delete(vote);
+              batch.delete(doc(favoritesCollection(uid), id));
+              await batch.commit();
+          }
         function render(items, uid) {
             list.replaceChildren();
             const years = [...new Set(items.map(song => String(song.year)))].sort((a, b) => Number(b) - Number(a));
@@ -196,7 +238,7 @@
                         if (!confirm('この曲のお気に入りを取り消しますか？')) return;
                         button.disabled = true;
                         try {
-                            await deleteDoc(await songRef(song, uid));
+                            await removeFavorite(song, uid);
                             card.remove();
                             if (!list.querySelector('.card')) {
                                 list.replaceChildren();
@@ -226,26 +268,14 @@
                     JSON.stringify([song.year, song.player, song.artist, song.song]), song
                 ])).values()];
                 if (!unique.length) throw Error('曲一覧が空です');
-                const found = [];
-                let failures = 0;
-                for (let i = 0; i < unique.length; i += 8) {
-                    const batch = unique.slice(i, i + 8);
-                    const checks = await Promise.all(batch.map(async song => {
-                        try {
-                            return (await getDoc(await songRef(song, user.uid))).exists() ? song : null;
-                        } catch (error) {
-                            failures++;
-                            return null;
-                        }
-                    }));
-                    found.push(...checks.filter(Boolean));
-                    status.textContent = `確認中… ${Math.min(i + 8, unique.length)} / ${unique.length} 曲`;
-                }
+                                  await migrateOnce(unique, user.uid);
+                  const [map, snapshot] = await Promise.all([
+                      catalogMap(unique), getDocs(favoritesCollection(user.uid))
+                  ]);
+                  const found = snapshot.docs.map(item => map.get(item.id)).filter(Boolean);
                 render(found, user.uid);
-                status.textContent = failures
-                    ? `お気に入り ${found.length} 曲。一部の投票状態を確認できませんでした（${failures}件）。`
-                    : `お気に入り ${found.length} 曲`;
-            } catch (error) {
+                                  status.textContent = `お気に入り ${found.length} 曲`;
+} catch (error) {
                 console.error(error);
                 status.textContent = '読み込みに失敗しました。通信状態とFirebaseの設定をご確認ください。';
             }

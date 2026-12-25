@@ -1200,7 +1200,7 @@ footer summary::before{
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
 import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
-import { getFirestore, doc, getDoc, setDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
+import { getFirestore, doc, getDoc, setDoc, deleteDoc, writeBatch } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAQa2VIOqlGTNfeXOvAcUP53Z5V7kFVeoY",
@@ -1243,8 +1243,17 @@ window.firebaseVotes = {
   },
   async setVoted(key, selected){
     const ref = await voteRef(key);
-    if(selected) await setDoc(ref, {voted:true});
-    else await deleteDoc(ref);
+    const user = await getUser();
+    const favoriteRef = doc(db, "user_favorites", user.uid, "songs", ref.parent.parent.id);
+    const batch = writeBatch(db);
+    if(selected){
+      batch.set(ref, {voted:true});
+      batch.set(favoriteRef, {songId:ref.parent.parent.id});
+    }else{
+      batch.delete(ref);
+      batch.delete(favoriteRef);
+    }
+    await batch.commit();
   }
 };
 window.dispatchEvent(new Event("firebase-votes-ready"));
