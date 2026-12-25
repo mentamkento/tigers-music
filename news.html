@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>運営より｜阪神タイガース選手登場曲アーカイブ</title>
+<style>
+html{overflow-y:scroll}
+body{font-family:sans-serif;max-width:1200px;margin:auto;padding:0 20px;line-height:1.6;min-height:100vh;display:flex;flex-direction:column;box-sizing:border-box;color:#222}
+html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") center/cover no-repeat;opacity:.3;z-index:-1}
+.site-sticky-head{position:sticky;top:0;z-index:1000;margin-bottom:15px}
+.header{position:relative;display:flex;justify-content:space-between;align-items:center;background:#ffe201;z-index:1000;margin-bottom:0}
+.header h1{margin:10px 0 20px;font-size:clamp(20px,4vw,48px);padding-left:10px}
+.sp-title{display:none}
+.sns-links{display:flex;align-items:flex-start;padding-right:15px;gap:5px}
+.sns-item{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#333;font-size:20px;font-weight:bold}
+.sns-item img{width:clamp(55px,10vw,100px);height:clamp(55px,10vw,100px);border-radius:0}
+.sns-item span{margin-top:2px}
+@media(max-width:768px){.pc-title{display:none}.sp-title{display:block}.sns-links{padding-right:3px;gap:3px}.sns-item{font-size:10px}.header{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
+.intro{background:#333;color:#ffe201;padding:15px 18px;border-bottom:5px solid #ffe201;margin:0 0 16px}
+.intro h2{font-size:clamp(18px,3vw,24px);margin:0 0 6px}.intro p{margin:0;color:white;font-size:14px}
+.year-search{background:#333;color:white;padding:12px 18px;border-bottom:5px solid #ffe201}
+.year-search label{font-weight:bold}.year-search select{font-size:16px;padding:6px;margin-left:8px}
+.news-year{border-bottom:3px solid #d4b800;margin:26px 0 10px;font-size:23px}
+.news-card{background:rgba(255,255,255,.94);padding:18px;margin:12px 0;border-left:6px solid #ffe201;overflow-wrap:anywhere}
+.news-date{font-size:13px;color:#555}
+.news-type{display:inline-block;background:#333;color:#ffe201;padding:2px 8px;margin-left:8px;font-size:12px}
+/* news.json の type に応じて種類ラベルの文字色を切り替える */
+.news-type.type-update{color:#ffe201}
+.news-type.type-letter{color:#7ac97d}
+.news-type.type-feature{color:#ff7373}
+.news-card h3{margin:8px 0;font-size:19px}.news-card p{margin:0;white-space:pre-line}
+#news-status{padding:12px;background:#fff;margin:14px 0}
+@media(max-width:480px){.news-card{padding:12px}.news-card h3{font-size:17px}.year-search{padding:12px}}
+/* 共通ナビゲーション：左3項目、運営よりだけ右端 */
+.site-navigation{display:flex;flex-wrap:nowrap;align-items:stretch;background:#333;border-bottom:4px solid #ffe201}
+.site-navigation a{display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;color:#fff;text-decoration:none;font-weight:bold;font-size:16px;border-right:1px solid #777;white-space:nowrap}
+.site-navigation .nav-operator{margin-left:auto;border-right:0;border-left:1px solid #777}
+.site-navigation a[aria-current="page"]{background:#ffe201;color:#222}
+.site-navigation a:hover{background:#555;color:#ffe201}
+.site-navigation a[aria-current="page"]:hover{background:#ffe201;color:#222}
+@media(max-width:768px){.site-navigation{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}.site-navigation a{font-size:clamp(9px,2.5vw,12px);padding:9px clamp(3px,1.1vw,8px);letter-spacing:-.03em}}
+@media(max-width:360px){.site-navigation a{font-size:9px;padding:8px 3px}}
+/* 共通フッター */
+.site-footer{background:#333;border-top:5px solid #ffe201;min-height:48px;margin-top:35px;padding:12px 20px;flex-grow:1;box-sizing:border-box}
+@media(max-width:768px){.site-footer{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
+</style>
+</head>
+<body>
+<div class="site-sticky-head">
+  <nav class="site-navigation" aria-label="サイト内ナビゲーション">
+    <a href="index.html">登場曲検索</a>
+    <a href="ranking.html">みんなのお気に入り</a>
+    <a href="favorites.html">自分のお気に入り</a>
+    <a class="nav-operator" href="news.html" aria-current="page">運営より</a>
+  </nav>
+  <div class="header">
+    <h1><span class="pc-title">阪神タイガース選手登場曲アーカイブ</span><span class="sp-title">阪神タイガース<br>選手登場曲アーカイブ</span></h1>
+    <div class="sns-links">
+      <a class="sns-item" href="https://www.youtube.com/@mentam_yanen" target="_blank" rel="noopener noreferrer"><img src="y_icon.png" alt="YouTube"><span>YouTube</span></a>
+      <a class="sns-item" href="https://x.com/mentambase" target="_blank" rel="noopener noreferrer"><img src="x_icon.png" alt="X"><span>X</span></a>
+    </div>
+  </div>
+</div>
+<section class="intro"><h2>🐯 運営より</h2><p>更新情報や運営者からのお知らせを掲載しています。</p></section>
+<section class="year-search"><label for="news-year">お知らせの年度を選択</label><select id="news-year" aria-label="お知らせの年度"></select></section>
+<div id="news-status" role="status" aria-live="polite">お知らせを読み込んでいます…</div>
+<main id="news-list"></main>
+<footer class="site-footer" aria-label="サイトのフッター"></footer>
+<script>
+const yearSelect = document.getElementById('news-year');
+const list = document.getElementById('news-list');
+const status = document.getElementById('news-status');
+let allNews = [];
+function make(tag, className, value) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (value !== undefined) el.textContent = value;
+    return el;
+}
+function render() {
+    list.replaceChildren();
+    const year = yearSelect.value;
+    const items = allNews.filter(item => String(item.date).slice(0, 4) === year)
+        .sort((a,b) => String(b.date).localeCompare(String(a.date)));
+    list.append(make('h2','news-year',year+'年のお知らせ'));
+    if (!items.length) { list.append(make('p','news-card','この年度のお知らせはありません。')); return; }
+    for (const item of items) {
+        const card = make('article','news-card');
+        const meta = make('div','news-date',item.date);
+        const type = make('span','news-type',item.type || 'お知らせ');
+        const typeClasses = {
+            '更新情報': 'type-update',
+            '運営だより': 'type-letter',
+            '新機能': 'type-feature'
+        };
+        if (typeClasses[item.type]) type.classList.add(typeClasses[item.type]);
+        meta.append(type);
+        card.append(meta);
+        card.append(make('h3','',item.title || 'お知らせ'));
+        card.append(make('p','',item.body || ''));
+        list.append(card);
+    }
+}
+fetch('news.json', {cache:'no-store'})
+    .then(response => { if(!response.ok) throw new Error('news.json'); return response.json(); })
+    .then(data => {
+        allNews = Array.isArray(data.items) ? data.items : [];
+        const years = [...new Set(allNews.map(item => String(item.date).slice(0,4)))].sort((a,b)=>b.localeCompare(a));
+        if(!years.length) throw new Error('お知らせがありません');
+        for(const year of years) { const opt=make('option','',year+'年');opt.value=year;yearSelect.append(opt); }
+        yearSelect.addEventListener('change',render);
+        status.hidden=true;
+        render();
+    })
+    .catch(error => { console.error(error);status.textContent='お知らせを読み込めませんでした。news.jsonを同じ場所に配置してください。'; });
+</script>
+</body>
+</html>

@@ -1049,11 +1049,33 @@ footer summary::before{
 .site-navigation a[aria-current="page"]:hover{background:#ffe201;color:#222}
 @media(max-width:768px){.site-navigation{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}.site-navigation a{font-size:12px;padding:9px 8px}}
 @media(max-width:480px){.site-navigation{flex-wrap:nowrap}.site-navigation a{font-size:clamp(10px,2.8vw,12px);padding:8px 5px;white-space:nowrap}}
+
+/* 共通ナビゲーション：左3項目、運営よりだけ右端 */
+.site-navigation { display:flex; flex-wrap:nowrap; align-items:stretch; background:#333; border-bottom:4px solid #ffe201; }
+.site-navigation a { display:inline-flex; align-items:center; justify-content:center; padding:8px 16px; color:#fff; text-decoration:none; font-weight:bold; font-size:16px; border-right:1px solid #777; white-space:nowrap; }
+.site-navigation .nav-operator { margin-left:auto; border-right:0; border-left:1px solid #777; }
+.site-navigation a[aria-current="page"] { background:#ffe201; color:#222; }
+.site-navigation a:hover { background:#555; color:#ffe201; }
+.site-navigation a[aria-current="page"]:hover { background:#ffe201; color:#222; }
+@media(max-width:768px){
+    .site-navigation { margin-left:-20px; margin-right:-20px; padding-left:20px; padding-right:20px; }
+    .site-navigation a { font-size:clamp(9px,2.5vw,12px); padding:9px clamp(3px,1.1vw,8px); letter-spacing:-.03em; }
+}
+@media(max-width:360px){.site-navigation a{font-size:9px;padding:8px 3px}}
+/* 共通フッター */
+.site-footer { background:#333; border-top:5px solid #ffe201; min-height:48px; margin-top:35px; padding:12px 20px; flex-grow:1; box-sizing:border-box; }
+
+@media(max-width:768px){.site-footer{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
 </style>
 </head>
 <body>
 
-<div class="site-sticky-head"><nav class="site-navigation" aria-label="サイト内ナビゲーション"><a href="index.html" aria-current="page">登場曲検索</a><a href="ranking.html">みんなのお気に入り</a><a href="favorites.html">自分のお気に入り</a></nav>
+<div class="site-sticky-head"><nav class="site-navigation" aria-label="サイト内ナビゲーション">
+            <a href="index.html" aria-current="page">登場曲検索</a>
+            <a href="ranking.html">みんなのお気に入り</a>
+            <a href="favorites.html">自分のお気に入り</a>
+            <a class="nav-operator" href="news.html">運営より</a>
+        </nav>
 <div class="header">
 
     <h1>
@@ -1172,25 +1194,7 @@ footer summary::before{
 
 <div id="playerDetail" class="hidden"></div>
 
-<footer>
-
-<details>
-<summary>
-更新履歴
-</summary>
-<p>
-2026.10.23　テスト公開期間　開始<br>
-2026.12.11　名前検索の実装<br>
-2026.12.13　ポジションで絞る機能の実装<br>
-2026.12.14　Ｘへの共有機能の実装<br>
-その他、細かな更新を実施することがあります。
-</p>
-</details>
-
-
-
-
-</footer>
+<footer class="site-footer" aria-label="サイトのフッター"></footer>
 
 
 <script type="module">
