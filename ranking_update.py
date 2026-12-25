@@ -39,8 +39,8 @@ def rank(catalog, votes_by_song, minimum):
                 str(song['id']),
             ),
         )
-        # Public output contains only ranked song IDs, no counts or user IDs.
-        result[year] = {'published': True, 'ranking': [song['id'] for song in ordered]}
+        # Public output contains only top 10 ranked song IDs, no counts or user IDs.
+        result[year] = {'published': True, 'ranking': [song['id'] for song in ordered[:10]]}
     return {
         'years': result,
         'generated_at': datetime.now(timezone.utc).isoformat(),
