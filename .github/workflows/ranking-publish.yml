@@ -13,6 +13,7 @@ on:
       - '*.jpg'
       - '*.png'
       - '*.xml'
+      - '*.json'
       - 'ranking_update.py'
       - 'prepare_ranking.py'
       - 'ranking_catalog.json'
@@ -53,6 +54,8 @@ jobs:
             cp "$file" _site/
           done
           cp ranking_catalog.json ranking_counts.json _site/
+          # Only publish the public news data, never other JSON files.
+          if [ -f news.json ]; then cp news.json _site/; fi
           touch _site/.nojekyll
           test -f _site/index.html
           test -f _site/ranking.html
