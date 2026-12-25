@@ -114,7 +114,7 @@ fetch('news.json', {cache:'no-store'})
         status.hidden=true;
         render();
     })
-    .catch(error => { console.error(error);status.textContent='お知らせを読み込めませんでした。news.jsonを同じ場所に配置してください。'; });
+    .catch(error => { console.error(error);status.textContent='お知らせの更新中です。時間を空けてご確認ください。'; });
 </script>
 </body>
 </html>
