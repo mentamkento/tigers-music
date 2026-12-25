@@ -1872,33 +1872,40 @@ async function refreshFavoriteButtons(generation){
     if(!window.firebaseVotes){
         await new Promise(resolve => window.addEventListener("firebase-votes-ready", resolve, {once:true}));
     }
-    const keys = [...new Set([...document.querySelectorAll(".favorite-button")].map(b => b.dataset.favoriteKey))];
-    for(const key of keys){
+    if(generation !== detailGeneration) return;
+    const keys = [...new Set([...document.querySelectorAll(".favorite-button")]
+        .map(button => button.dataset.favoriteKey))];
+
+    // 5曲ずつ並列に確認し、確認できた曲からボタンを有効にする。
+    // Firestoreの読み取り回数は従来と同じ（曲ごとに1回）。
+    const batchSize = 5;
+    for(let i = 0; i < keys.length; i += batchSize){
         if(generation !== detailGeneration) return;
-        pendingFavoriteKeys.add(key);
-        updateFavoriteButtons(key);
-        try{
-            const selected = await window.firebaseVotes.isVoted(key);
+        const batch = keys.slice(i, i + batchSize);
+        await Promise.all(batch.map(async key => {
             if(generation !== detailGeneration) return;
-            if(selected) favoriteKeys.add(key);
-            else favoriteKeys.delete(key);
-        }catch(error){
-            console.error("投票状態の取得に失敗しました", error);
-            // 取得できなければ投票を受け付けず、誤表示を防ぐ
-            failedFavoriteKeys.add(key);
-            if(generation === detailGeneration){
+            pendingFavoriteKeys.add(key);
+            updateFavoriteButtons(key);
+            try{
+                const selected = await window.firebaseVotes.isVoted(key);
+                if(generation !== detailGeneration) return;
+                if(selected) favoriteKeys.add(key);
+                else favoriteKeys.delete(key);
+            }catch(error){
+                if(generation !== detailGeneration) return;
+                console.error("投票状態の取得に失敗しました", error);
+                failedFavoriteKeys.add(key);
                 document.querySelectorAll(".favorite-button").forEach(button => {
                     if(button.dataset.favoriteKey === key){
                         button.title = "通信エラー：再読み込みしてお試しください";
                         button.disabled = true;
                     }
                 });
+            }finally{
+                pendingFavoriteKeys.delete(key);
+                if(generation === detailGeneration) updateFavoriteButtons(key);
             }
-            continue;
-        }finally{
-            pendingFavoriteKeys.delete(key);
-        }
-        updateFavoriteButtons(key);
+        }));
     }
 }
 document.getElementById("playerDetail").addEventListener("click", async event => {
