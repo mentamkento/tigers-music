@@ -21,8 +21,8 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
 .intro{background:#333;color:#ffe201;padding:15px 18px;border-bottom:5px solid #ffe201;margin:0 0 16px}
 .intro h2{font-size:clamp(18px,3vw,24px);margin:0 0 6px}.intro p{margin:0;color:white;font-size:14px}
 .year-search{background:#333;color:white;padding:12px 18px;border-bottom:5px solid #ffe201}
-.year-search label{font-weight:bold}.year-search select{font-size:16px;padding:6px;margin-left:8px}
-.news-year{border-bottom:3px solid #d4b800;margin:26px 0 10px;font-size:23px}
+.year-search label{font-weight:bold}.year-search select{font-size:16px;padding:6px;margin-left:8px}.year-search button{font-size:16px;padding:6px 10px;margin-left:8px;cursor:pointer}
+.news-year{border-bottom:3px solid #d4b800;margin:26px 0 10px;font-size:23px;scroll-margin-top:185px}
 .news-card{background:rgba(255,255,255,.94);padding:18px;margin:12px 0;border-left:6px solid #ffe201;overflow-wrap:anywhere}
 .news-date{font-size:13px;color:#555}
 .news-type{display:inline-block;background:#333;color:#ffe201;padding:2px 8px;margin-left:8px;font-size:12px}
@@ -64,7 +64,7 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
   </div>
 </div>
 <section class="intro"><h2>🐯 運営より</h2><p>更新情報や運営者からのお知らせを掲載しています。</p></section>
-<section class="year-search"><label for="news-year">お知らせの年度を選択</label><select id="news-year" aria-label="お知らせの年度"></select></section>
+<section class="year-search"><label for="news-year">お知らせの年度を選択</label><select id="news-year" aria-label="お知らせの年度"></select><button type="button" id="jump-news-year">移動</button></section>
 <div id="news-status" role="status" aria-live="polite">お知らせを読み込んでいます…</div>
 <main id="news-list"></main>
 <footer class="site-footer" aria-label="サイトのフッター"></footer>
@@ -81,28 +81,34 @@ function make(tag, className, value) {
 }
 function render() {
     list.replaceChildren();
-    const year = yearSelect.value;
-    const items = allNews.filter(item => String(item.date).slice(0, 4) === year)
-        .sort((a,b) => String(b.date).localeCompare(String(a.date)));
-    list.append(make('h2','news-year',year+'年のお知らせ'));
-    if (!items.length) { list.append(make('p','news-card','この年度のお知らせはありません。')); return; }
-    for (const item of items) {
-        const card = make('article','news-card');
-        const meta = make('div','news-date',item.date);
-        const type = make('span','news-type',item.type || 'お知らせ');
-        const typeClasses = {
-            '更新情報': 'type-update',
-            '運営だより': 'type-letter',
-            '新機能': 'type-feature'
-        };
-        if (typeClasses[item.type]) type.classList.add(typeClasses[item.type]);
-        meta.append(type);
-        card.append(meta);
-        card.append(make('h3','',item.title || 'お知らせ'));
-        card.append(make('p','',item.body || ''));
-        list.append(card);
+    const years = [...new Set(allNews.map(item => String(item.date).slice(0, 4)))].sort((a,b) => Number(b) - Number(a));
+    for (const year of years) {
+        const heading = make('h2', 'news-year', year + '年のお知らせ');
+        heading.id = 'news-year-' + year;
+        list.append(heading);
+        const items = allNews.filter(item => String(item.date).slice(0, 4) === year)
+            .sort((a,b) => String(b.date).localeCompare(String(a.date)));
+        for (const item of items) {
+            const card = make('article', 'news-card');
+            const meta = make('div', 'news-date', item.date);
+            const type = make('span', 'news-type', item.type || 'お知らせ');
+            const typeClasses = {
+                '更新情報': 'type-update',
+                '運営だより': 'type-letter',
+                '新機能': 'type-feature'
+            };
+            if (typeClasses[item.type]) type.classList.add(typeClasses[item.type]);
+            meta.append(type);
+            card.append(meta);
+            card.append(make('h3', '', item.title || 'お知らせ'));
+            card.append(make('p', '', item.body || ''));
+            list.append(card);
+        }
     }
 }
+document.getElementById('jump-news-year').addEventListener('click', () => {
+    document.getElementById('news-year-' + yearSelect.value)?.scrollIntoView({behavior:'smooth', block:'start'});
+});
 fetch('news.json', {cache:'no-store'})
     .then(response => { if(!response.ok) throw new Error('news.json'); return response.json(); })
     .then(data => {
@@ -110,7 +116,6 @@ fetch('news.json', {cache:'no-store'})
         const years = [...new Set(allNews.map(item => String(item.date).slice(0,4)))].sort((a,b)=>b.localeCompare(a));
         if(!years.length) throw new Error('お知らせがありません');
         for(const year of years) { const opt=make('option','',year+'年');opt.value=year;yearSelect.append(opt); }
-        yearSelect.addEventListener('change',render);
         status.hidden=true;
         render();
     })
