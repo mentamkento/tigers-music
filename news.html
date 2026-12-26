@@ -17,13 +17,13 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
 .sns-item{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#333;font-size:20px;font-weight:bold}
 .sns-item img{width:clamp(55px,10vw,100px);height:clamp(55px,10vw,100px);border-radius:0}
 .sns-item span{margin-top:2px}
-.page-caption { font-weight: bold; margin: 0 0 7px 5px; color: #333; font-size: 18px; }
+
 .caption-mobile-break { display: none; }
-@media (max-width: 768px) { .caption-mobile-break { display: block; } .page-caption { font-size: 12px; } .intro p { font-size: 12px; } }
+@media (max-width: 768px) { .caption-mobile-break { display: block; }  .intro p { font-size: 12px; } }
 @media(max-width:768px){.pc-title{display:none}.sp-title{display:block}.sns-links{padding-right:3px;gap:3px}.sns-item{font-size:10px}.header{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
-.intro{background:#333;color:#ffe201;padding:15px 18px 12px;border-bottom:0;margin:0}
-.intro h2{font-size:clamp(18px,3vw,24px);margin:0 0 6px}.intro p{margin:0;color:white;font-size:14px}
-.year-search{background:#333;color:white;padding:0 18px 15px;border-bottom:5px solid #ffe201;margin-bottom:16px}
+
+.intro p{margin:0;color:white;font-size:14px}
+
 .year-search label{font-weight:bold}.year-search select{font-size:16px;padding:6px;margin-left:8px}.year-search button{font-size:16px;padding:6px 10px;margin-left:8px;cursor:pointer}
 .news-year{border-bottom:3px solid #d4b800;margin:26px 0 10px;font-size:23px;scroll-margin-top:185px}
 .news-card{background:rgba(255,255,255,.94);padding:18px;margin:12px 0;border-left:6px solid #ffe201;overflow-wrap:anywhere}
@@ -35,7 +35,7 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
 .news-type.type-feature{color:#ff7373}
 .news-card h3{margin:8px 0;font-size:19px}.news-card p{margin:0;white-space:pre-line}
 #news-status{padding:12px;background:#fff;margin:14px 0}
-@media(max-width:480px){.news-card{padding:12px}.news-card h3{font-size:17px}.year-search{padding:12px}}
+@media(max-width:480px){.news-card{padding:12px}.news-card h3{font-size:17px}}
 /* 共通ナビゲーション：左3項目、運営よりだけ右端 */
 .site-navigation{display:flex;flex-wrap:nowrap;align-items:stretch;background:#333;border-bottom:4px solid #ffe201}
 .site-navigation a{display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;color:#fff;text-decoration:none;font-weight:bold;font-size:16px;border-right:1px solid #777;white-space:nowrap}
@@ -68,8 +68,8 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
   </div>
 </div>
 
-<p class="page-caption">更新情報や運営者からのお知らせを掲載しています。</p>
-<div class="top-panel"><section class="intro top-panel__section"><h2>🐯 運営より</h2></section>
+<div class="top-message">更新情報や運営者からのお知らせを掲載しています。</div>
+<div class="top-panel"><section class="intro top-panel__section"><h2 class="top-panel__title">🐯 運営より</h2></section>
 <section class="year-search top-panel__section"><label for="news-year">お知らせの年度を選択</label><select id="news-year" aria-label="お知らせの年度"></select><button type="button" id="jump-news-year">移動</button></section></div>
 <div id="news-status" role="status" aria-live="polite">お知らせを読み込んでいます…</div>
 <main id="news-list"></main>

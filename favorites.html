@@ -55,18 +55,18 @@
             flex-grow: 1;
         }
         /* お気に入りページ専用 */
-        .page-caption { font-weight: bold; margin: 0 0 7px 5px; color: #333; font-size: 18px; }
+        
         .caption-mobile-break { display: none; }
-        @media (max-width: 768px) { .caption-mobile-break { display: block; } .page-caption { font-size: 12px; } .intro p { font-size: 12px; } }
-        .favorites-controls { background:#333;color:#fff;border-bottom:5px solid #ffe201;padding:10px 20px 5px;margin:5px 0; }
-        .favorites-controls .intro { border-bottom: 0; }
-        .favorites-controls .year-jump { border-bottom:0; padding-top:0; }
-        .intro { background: #333; color: #ffe201; padding: 15px 18px; border-bottom: 5px solid #ffe201; margin-top: 0; }
-        .intro h2 { font-size: 20px; margin: 0 0 6px; }
+        @media (max-width: 768px) { .caption-mobile-break { display: block; }  .intro p { font-size: 12px; } }
+        
+        
+        
+        
+        
         .intro p { margin: 0; color: #fff; font-size: 14px; }
         #status { padding: 14px; background: #fff; margin: 14px 0; }
         #list { padding-bottom: 30px; }
-        .year-jump { display:flex; align-items:center; flex-wrap:wrap; gap:10px; padding:12px 16px; background:#333; color:white; border-bottom:4px solid #ffe201; }
+        .year-jump{ display:flex; align-items:center; flex-wrap:wrap; gap:10px;     }
         .year-jump select, .year-jump button { padding:7px; font-size:16px; }
         .year { scroll-margin-top:185px; }
         .back-to-top { position:fixed; right:20px; bottom:20px; z-index:1100; background:#ffe201; border:2px solid #333; border-radius:6px; padding:10px; font-weight:bold; cursor:pointer; }
@@ -123,10 +123,10 @@
         </div>
     </div>
 
-    <p class="page-caption">あなたが登場曲ページでお気に入りに選んだ曲を<br class="caption-mobile-break">年度ごとに閲覧できます。</p>
+    <div class="top-message">あなたが登場曲ページでお気に入りに選んだ曲を<br class="caption-mobile-break">年度ごとに閲覧できます。</div>
     <div class="favorites-controls top-panel">
     <section class="intro top-panel__section">
-        <h2>❤️ 自分のお気に入り</h2>
+        <h2 class="top-panel__title">❤️ 自分のお気に入り</h2>
     </section>
     <div class="year-jump top-panel__section" id="year-jump" hidden><label for="favorite-year">年度を選択：</label><select id="favorite-year"></select><button id="jump-year" type="button">移動</button></div>
     </div>

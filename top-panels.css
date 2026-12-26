@@ -1,38 +1,12 @@
-/* ページ上部の黒枠共通設定。3ページ共通でここだけを編集します。 */
-:root { --panel-bg:#333; --panel-accent:#ffe201; --panel-pad-x:20px; --panel-pad-top:12px; --panel-pad-bottom:14px; --panel-gap:5px; }
-.top-panel { box-sizing:border-box; background:var(--panel-bg); color:#fff; border-bottom:5px solid var(--panel-accent); padding:var(--panel-pad-top) var(--panel-pad-x) var(--panel-pad-bottom); margin:var(--panel-gap) 0; }
-.top-panel__title { color:var(--panel-accent); font-size:20px; font-weight:bold; line-height:1.6; margin:0 0 8px; }
+/* 4ページ共通: index.html を基準としたキャプション・黒枠 */
+.top-message { display:block; margin:0 0 0 5px; padding:0; color:#333; font-size:18px; font-weight:bold; line-height:1.6; }
+.top-panel { box-sizing:border-box; background:#333; color:#fff; border-bottom:5px solid #ffe201; padding:10px 20px 5px; margin:5px 0; }
+.top-panel__title { display:block; color:#ffe201; font-size:20px; font-weight:bold; line-height:1.6; margin:0 0 5px; }
+.top-panel__section { margin:0; padding:0; border:0; background:transparent; color:inherit; }
 .top-panel__section + .top-panel__section { margin-top:12px; }
-.top-panel__section { padding:0; border:0; background:transparent; margin:0; }
-.top-panel__section .year-selector { margin:0; }
-.top-panel__section .year-jump { padding:0; border:0; background:transparent; gap:10px; }
-.top-panel__section .year-search { padding:0; border:0; background:transparent; margin:0; }
-.top-panel__section .intro { padding:0; border:0; background:transparent; margin:0; }
-.top-panel__section .intro h2 { font-size:20px; margin:0 0 8px; line-height:1.6; }
-.top-panel__section .intro p { margin:0; }
-.top-panel__section .guide-title, .top-panel__section .name-search-title { font-size:20px; margin:0 0 8px; line-height:1.6; }
-.top-panel__section .year-selector select { padding:8px; }
-@media(max-width:768px){ .top-panel { --panel-pad-x:12px; --panel-pad-top:10px; --panel-pad-bottom:12px; } .top-panel__title,.top-panel__section .intro h2,.top-panel__section .guide-title,.top-panel__section .name-search-title {font-size:17px;} }
-@media(max-width:480px){ .top-panel__section .year-search {padding:0;} }
-/* 旧ページ固有ルールより優先し、内側の余白と罫線を共通化 */
-.top-panel .top-panel__section {padding:0; margin:0; border:0; background:transparent;}
-.top-panel .top-panel__section + .top-panel__section {margin-top:12px;}
-.top-panel .top-panel__section .intro {padding:0; margin:0; border:0;}
-
-/* ランキング見出しも共通見出し設定を優先 */
-.top-panel .top-panel__title {font-size:20px;margin:0 0 8px;color:var(--panel-accent);}
-@media(max-width:768px){.top-panel .top-panel__title{font-size:17px;}}
-/* ヘッダー下キャプションと最初の黒枠の間隔を全ページ統一 */
-.top-message, .page-caption {
-  display:block;
-  margin:0 0 5px 5px;
-  padding:0;
-  font-size:18px;
-  font-weight:bold;
-  line-height:1.6;
-  color:#333;
-}
-.top-message + .top-panel, .page-caption + .top-panel {margin-top:0;}
+.top-panel__section h2 { color:#ffe201; font-size:20px; font-weight:bold; line-height:1.6; margin:0 0 5px; }
 @media(max-width:768px){
-  .top-message, .page-caption {font-size:12px;}
+  .top-message {font-size:12px;}
+  .top-panel {padding:10px 12px 5px;}
+  .top-panel__title, .top-panel__section h2 {font-size:16px;}
 }
