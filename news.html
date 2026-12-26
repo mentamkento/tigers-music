@@ -17,6 +17,9 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
 .sns-item{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#333;font-size:20px;font-weight:bold}
 .sns-item img{width:clamp(55px,10vw,100px);height:clamp(55px,10vw,100px);border-radius:0}
 .sns-item span{margin-top:2px}
+.page-caption { font-weight: bold; margin: 0 0 7px 5px; color: #333; font-size: 18px; }
+.caption-mobile-break { display: none; }
+@media (max-width: 768px) { .caption-mobile-break { display: block; } .page-caption { font-size: 12px; } .intro p { font-size: 12px; } }
 @media(max-width:768px){.pc-title{display:none}.sp-title{display:block}.sns-links{padding-right:3px;gap:3px}.sns-item{font-size:10px}.header{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
 .intro{background:#333;color:#ffe201;padding:15px 18px;border-bottom:5px solid #ffe201;margin:0 0 16px}
 .intro h2{font-size:clamp(18px,3vw,24px);margin:0 0 6px}.intro p{margin:0;color:white;font-size:14px}
@@ -63,7 +66,9 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
     </div>
   </div>
 </div>
-<section class="intro"><h2>🐯 運営より</h2><p>更新情報や運営者からのお知らせを掲載しています。</p></section>
+
+<p class="page-caption">更新情報や運営者からのお知らせを掲載しています。</p>
+<section class="intro"><h2>🐯 運営より</h2></section>
 <section class="year-search"><label for="news-year">お知らせの年度を選択</label><select id="news-year" aria-label="お知らせの年度"></select><button type="button" id="jump-news-year">移動</button></section>
 <div id="news-status" role="status" aria-live="polite">お知らせを読み込んでいます…</div>
 <main id="news-list"></main>
