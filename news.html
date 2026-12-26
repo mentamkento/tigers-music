@@ -49,6 +49,7 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
 .site-footer{background:#333;border-top:5px solid #ffe201;min-height:48px;margin-top:35px;padding:12px 20px;flex-grow:1;box-sizing:border-box}
 @media(max-width:768px){.site-footer{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
 </style>
+<link rel="stylesheet" href="top-panels.css">
 </head>
 <body>
 <div class="site-sticky-head">
@@ -68,8 +69,8 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
 </div>
 
 <p class="page-caption">更新情報や運営者からのお知らせを掲載しています。</p>
-<section class="intro"><h2>🐯 運営より</h2></section>
-<section class="year-search"><label for="news-year">お知らせの年度を選択</label><select id="news-year" aria-label="お知らせの年度"></select><button type="button" id="jump-news-year">移動</button></section>
+<div class="top-panel"><section class="intro top-panel__section"><h2>🐯 運営より</h2></section>
+<section class="year-search top-panel__section"><label for="news-year">お知らせの年度を選択</label><select id="news-year" aria-label="お知らせの年度"></select><button type="button" id="jump-news-year">移動</button></section></div>
 <div id="news-status" role="status" aria-live="polite">お知らせを読み込んでいます…</div>
 <main id="news-list"></main>
 <footer class="site-footer" aria-label="サイトのフッター"></footer>

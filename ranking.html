@@ -1012,7 +1012,7 @@ footer summary::before{
 /* ランキングページ専用 */
 .rank-mobile-break{display:none}
 @media(max-width:768px){.rank-mobile-break{display:inline}}
-.rank-guide{background:#333;color:#fff;border-bottom:5px solid #ffe201;padding:10px 20px 15px;margin:5px 0}
+.rank-guide{background:#333;color:#fff;border-bottom:5px solid #ffe201;padding:10px 20px 5px;margin:5px 0}
 .rank-guide h2{color:#ffe201;font-size:20px;margin:0 0 10px}
 .rank-guide label{font-weight:bold}.rank-guide select{padding:8px;font-size:18px}
 .rank-hint{font-size:13px;color:#ddd;margin:12px 0 0}
@@ -1051,7 +1051,7 @@ footer summary::before{
 .site-footer { background:#333; border-top:5px solid #ffe201; min-height:48px; margin-top:35px; padding:12px 20px; flex-grow:1; box-sizing:border-box; }
 
 @media(max-width:768px){.site-footer{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
-</style></head><body><div class="site-sticky-head"><nav class="site-navigation" aria-label="サイト内ナビゲーション">
+</style><link rel="stylesheet" href="top-panels.css"></head><body><div class="site-sticky-head"><nav class="site-navigation" aria-label="サイト内ナビゲーション">
             <a href="index.html">登場曲検索</a>
             <a href="ranking.html" aria-current="page">みんなのお気に入り</a>
             <a href="favorites.html">自分のお気に入り</a>
@@ -1086,6 +1086,6 @@ footer summary::before{
 
 </div></div><!-- end site-sticky-head --><div class="top-message">
     みんなが登場曲ページでお気に入りに選んだ曲の<span class="rank-mobile-break"><br></span>ランキング上位が見れます。
-</div><section class="rank-guide"><h2>🏆 みんなのお気に入りランキング</h2><label for="year">年度を選択：</label> <select id="year" aria-label="ランキングの年度"></select><p class="rank-hint">年度ごとに集計しています。ランキングは週1回更新予定です。</p></section><h2 class="rank-title">みんなのお気に入りランキング</h2><section class="rank-results" id="results" aria-live="polite"><div class="rank-notice">ランキング公開に向けて投票受付中です。</div></section><p class="rank-updated" id="updated"></p><footer class="site-footer" aria-label="サイトのフッター"></footer><script>
+</div><section class="rank-guide top-panel"><h2 class="top-panel__title">🏆 みんなのお気に入りランキング</h2><label for="year">年度を選択：</label> <select id="year" aria-label="ランキングの年度"></select><p class="rank-hint">年度ごとに集計しています。ランキングは週1回更新予定です。</p></section><h2 class="rank-title">みんなのお気に入りランキング</h2><section class="rank-results" id="results" aria-live="polite"><div class="rank-notice">ランキング公開に向けて投票受付中です。</div></section><p class="rank-updated" id="updated"></p><footer class="site-footer" aria-label="サイトのフッター"></footer><script>
 (()=>{const y=document.getElementById('year'),res=document.getElementById('results'),updated=document.getElementById('updated');const safe=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));let catalog=[],counts=null;function render(){const group=counts?.years?.[y.value];if(!group?.published){res.innerHTML='<div class="rank-notice">この年度はランキング公開準備中です。<br>検索した登場曲で♡をクリックすると<br>お気に入りとして投票できます。</div>';return}const byId=new Map(catalog.map(s=>[s.id,s]));const items=(group.ranking||[]).map((id,i)=>{const s=byId.get(id);return s?'<div class="rank-entry"><span class="rank-place">'+(i+1)+'位</span><div><div class="rank-player"><a href="index.html?player='+encodeURIComponent(s.player)+'">'+safe(s.player)+'</a> <span class="rank-number">背番号 '+safe(s.number)+'</span></div><div class="rank-song">'+safe(s.song)+'</div><div class="rank-artist">'+safe(s.artist)+'</div></div></div>':''}).join('');res.innerHTML=items||'<div class="rank-notice">表示可能な曲がありません。</div>'}y.addEventListener('change',render);Promise.all([fetch('ranking_catalog.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),fetch('ranking_counts.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([c,n])=>{catalog=c.songs||[];counts=n;const years=[...new Set(catalog.map(s=>String(s.year)))].sort((a,b)=>Number(b)-Number(a));y.innerHTML=years.map(v=>'<option value="'+safe(v)+'">'+safe(v)+'年</option>').join('');render();if(n?.generated_at){const d=new Date(n.generated_at);if(!isNaN(d.getTime()))updated.textContent='最終集計：'+d.toLocaleDateString('ja-JP',{timeZone:'Asia/Tokyo'})}}).catch(()=>{res.innerHTML='<div class="rank-notice">プレビュー用です。公開時はランキングデータと一緒に配置してください。</div>'})})();
 </script></body></html>
