@@ -254,7 +254,16 @@
                 const heading = text('h2', 'year', year + '年');
                 heading.id = 'favorite-year-' + year;
                 list.append(heading);
-                for (const song of items.filter(item => String(item.year) === year)) {
+                // 年度内だけ背番号の昇順。番号が同じ曲は元の曲順を維持する。
+                const yearSongs = items.filter(item => String(item.year) === year);
+                yearSongs.sort((a, b) => {
+                    const numberOf = song => {
+                        const value = String(song.number ?? '').replace(/^#/, '').trim();
+                        return /^\d+$/.test(value) ? Number(value) : Number.POSITIVE_INFINITY;
+                    };
+                    return numberOf(a) - numberOf(b);
+                });
+                for (const song of yearSongs) {
                     const card = text('article', 'card', '');
                     const number = String(song.number || '');
                     card.append(text('div', 'player', song.player + '　' + (number.startsWith('#') ? '' : '#') + number));
