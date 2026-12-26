@@ -72,13 +72,13 @@
         .back-to-top { position:fixed; right:20px; bottom:20px; z-index:1100; background:#ffe201; border:2px solid #333; border-radius:6px; padding:10px; font-weight:bold; cursor:pointer; }
         [hidden] { display:none !important; }
         .year { border-bottom: 3px solid #d4b800; margin: 26px 0 10px; font-size: 21px; }
-        .card { background: rgba(255,255,255,.94); padding: 15px; margin: 10px 0; border-left: 6px solid #ffe201; overflow-wrap: anywhere; }
+        .card { position:relative; padding-right:58px; background: rgba(255,255,255,.94); padding: 15px; margin: 10px 0; border-left: 6px solid #ffe201; overflow-wrap: anywhere; }
         .player { font-weight: 800; font-size: 19px; }
         .song { margin-top: 7px; font-weight: 700; }
         .artist { font-size: 14px; color: #444; }
-        .actions { margin-top: 10px; display: flex; align-items: center; flex-wrap: wrap; gap: 15px; }
-        .actions a { color: #0758a0; }
-        .remove { border: 1px solid #a60025; color: #a60025; background: white; border-radius: 4px; padding: 7px 10px; cursor: pointer; }
+        .player a { color:#0056a6; text-decoration:underline; text-underline-offset:2px; }
+        .remove { position:absolute; top:10px; right:10px; width:36px; height:36px; display:flex; align-items:center; justify-content:center; border:1px solid #aaa; color:#555; background:#fff; border-radius:5px; font-size:23px; line-height:1; cursor:pointer; }
+        .remove:hover { background:#fff0f2; color:#a60025; border-color:#a60025; }
         .remove:disabled { opacity: .5; }
         button:focus-visible, a:focus-visible { outline: 3px solid #0066cc; outline-offset: 3px; }
         @media (max-width: 768px) {
@@ -91,7 +91,7 @@
             .site-navigation a { font-size: clamp(9px, 2.5vw, 12px); padding: 9px clamp(3px, 1.1vw, 8px); letter-spacing: -.03em; }
         }
         @media (max-width: 480px) {
-            .card { padding: 12px; }
+            .card { padding: 12px 54px 12px 12px; }
             .player { font-size: 16px; }
             .song { font-size: 14px; }
             .artist { font-size: 12px; }
@@ -266,32 +266,33 @@
                 for (const song of yearSongs) {
                     const card = text('article', 'card', '');
                     const number = String(song.number || '');
-                    card.append(text('div', 'player', song.player + '　' + (number.startsWith('#') ? '' : '#') + number));
+                    const playerLine = text('div', 'player', '');
+                    const playerLink = text('a', '', song.player);
+                    playerLink.href = 'index.html?player=' + encodeURIComponent(song.player);
+                    playerLine.append(playerLink, document.createTextNode('　' + (number.startsWith('#') ? '' : '#') + number));
+                    card.append(playerLine);
                     card.append(text('div', 'song', song.song));
                     card.append(text('div', 'artist', song.artist));
-                    const actions = text('div', 'actions', '');
-                    const link = text('a', '', 'この選手の登場曲を見る');
-                    link.href = 'index.html?player=' + encodeURIComponent(song.player);
-                    actions.append(link);
-                    const button = text('button', 'remove', '♥ お気に入りを取り消す');
+                    const button = text('button', 'remove', '×');
                     button.type = 'button';
+                    button.setAttribute('aria-label', song.player + '「' + song.song + '」のお気に入りを取り消す');
+                    button.title = 'お気に入りを取り消す';
                     button.addEventListener('click', async () => {
                         if (!confirm('この曲のお気に入りを取り消しますか？')) return;
                         button.disabled = true;
                         try {
                             await removeFavorite(song, uid);
-                            card.remove();
-                            if (!list.querySelector('.card')) {
-                                list.replaceChildren();
-                                status.textContent = 'お気に入りはまだありません。登場曲ページで♡を押してみましょう。';
-                            }
+                            const remaining = items.filter(item => item !== song);
+                            render(remaining, uid);
+                            status.textContent = remaining.length
+                                ? `お気に入り ${remaining.length} 曲`
+                                : 'お気に入りはまだありません。登場曲ページで♡を押してみましょう。';
                         } catch (error) {
                             button.disabled = false;
                             alert('取り消しに失敗しました。通信状態をご確認ください。');
                         }
                     });
-                    actions.append(button);
-                    card.append(actions);
+                    card.append(button);
                     list.append(card);
                 }
             }
