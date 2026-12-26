@@ -22,3 +22,17 @@
 /* ランキング見出しも共通見出し設定を優先 */
 .top-panel .top-panel__title {font-size:20px;margin:0 0 8px;color:var(--panel-accent);}
 @media(max-width:768px){.top-panel .top-panel__title{font-size:17px;}}
+/* ヘッダー下キャプションと最初の黒枠の間隔を全ページ統一 */
+.top-message, .page-caption {
+  display:block;
+  margin:0 0 5px 5px;
+  padding:0;
+  font-size:18px;
+  font-weight:bold;
+  line-height:1.6;
+  color:#333;
+}
+.top-message + .top-panel, .page-caption + .top-panel {margin-top:0;}
+@media(max-width:768px){
+  .top-message, .page-caption {font-size:12px;}
+}
