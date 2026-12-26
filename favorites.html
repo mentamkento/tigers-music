@@ -66,8 +66,8 @@
         .intro p { margin: 0; color: #fff; font-size: 14px; }
         #status { padding: 14px; background: #fff; margin: 14px 0; }
         #list { padding-bottom: 30px; }
-        .year-jump{ display:flex; align-items:center; flex-wrap:wrap; gap:10px;     }
-        .year-jump select, .year-jump button { padding:7px; font-size:16px; }
+        
+        
         .year { scroll-margin-top:185px; }
         .back-to-top { position:fixed; right:20px; bottom:20px; z-index:1100; background:#ffe201; border:2px solid #333; border-radius:6px; padding:10px; font-weight:bold; cursor:pointer; }
         [hidden] { display:none !important; }
@@ -128,7 +128,7 @@
     <section class="intro top-panel__section">
         <h2 class="top-panel__title">❤️ 自分のお気に入り</h2>
     </section>
-    <div class="year-jump top-panel__section" id="year-jump" hidden><label for="favorite-year">年度を選択：</label><select id="favorite-year"></select><button id="jump-year" type="button">移動</button></div>
+    <div class="year-jump top-panel__section panel-year-controls" id="year-jump" hidden><label for="favorite-year">年度を選択：</label><select id="favorite-year"></select><button id="jump-year" type="button">移動</button></div>
     </div>
     <div id="status" role="status" aria-live="polite">お気に入りを確認しています…</div>
     <main id="list"></main>

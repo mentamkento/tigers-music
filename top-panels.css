@@ -1,12 +1,20 @@
-/* 4ページ共通: index.html を基準としたキャプション・黒枠 */
-.top-message { display:block; margin:0 0 0 5px; padding:0; color:#333; font-size:18px; font-weight:bold; line-height:1.6; }
-.top-panel { box-sizing:border-box; background:#333; color:#fff; border-bottom:5px solid #ffe201; padding:10px 20px 5px; margin:5px 0; }
-.top-panel__title { display:block; color:#ffe201; font-size:20px; font-weight:bold; line-height:1.6; margin:0 0 5px; }
-.top-panel__section { margin:0; padding:0; border:0; background:transparent; color:inherit; }
-.top-panel__section + .top-panel__section { margin-top:12px; }
-.top-panel__section h2 { color:#ffe201; font-size:20px; font-weight:bold; line-height:1.6; margin:0 0 5px; }
+/* Shared caption and top panel styling, index.html standard */
+.top-message{font-size:18px;font-weight:bold;color:#333;margin:0 0 5px 5px;line-height:1.6}
+.top-panel{background:#333;color:#fff;border-bottom:5px solid #ffe201;padding:10px 20px 5px;margin:5px 0;box-sizing:border-box}
+.top-message + .top-panel{margin-top:0}
+.top-panel__title{color:#ffe201;font-size:20px;font-weight:bold;margin:0 0 8px;line-height:1.5}
+.top-panel__section{margin:0}
+/* Unified year controls, ranking layout standard */
+.panel-year-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 5px;min-height:34px}
+.panel-year-controls label{font-size:14px;font-weight:700;line-height:1.5;color:#fff}
+.panel-year-controls select{box-sizing:border-box;font-size:16px;padding:5px 8px;height:34px;margin:0;background:#fff;color:#222}
+.panel-year-controls button{box-sizing:border-box;font-size:14px;padding:5px 9px;height:34px;margin:0;cursor:pointer}
 @media(max-width:768px){
-  .top-message {font-size:12px;}
-  .top-panel {padding:10px 12px 5px;}
-  .top-panel__title, .top-panel__section h2 {font-size:16px;}
+.top-message{font-size:12px}
+.top-panel{padding:10px 12px 5px}
+.top-panel__title{font-size:16px}
+.panel-year-controls{gap:6px}
+.panel-year-controls label{font-size:13px}
+.panel-year-controls select{font-size:14px}
+.panel-year-controls button{font-size:13px}
 }

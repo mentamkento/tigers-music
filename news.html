@@ -24,7 +24,7 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
 
 .intro p{margin:0;color:white;font-size:14px}
 
-.year-search label{font-weight:bold}.year-search select{font-size:16px;padding:6px;margin-left:8px}.year-search button{font-size:16px;padding:6px 10px;margin-left:8px;cursor:pointer}
+
 .news-year{border-bottom:3px solid #d4b800;margin:26px 0 10px;font-size:23px;scroll-margin-top:185px}
 .news-card{background:rgba(255,255,255,.94);padding:18px;margin:12px 0;border-left:6px solid #ffe201;overflow-wrap:anywhere}
 .news-date{font-size:13px;color:#555}
@@ -70,7 +70,7 @@ html::before{content:"";position:fixed;inset:0;background:url("bg_koshien.jpg") 
 
 <div class="top-message">更新情報や運営者からのお知らせを掲載しています。</div>
 <div class="top-panel"><section class="intro top-panel__section"><h2 class="top-panel__title">🐯 運営より</h2></section>
-<section class="year-search top-panel__section"><label for="news-year">お知らせの年度を選択</label><select id="news-year" aria-label="お知らせの年度"></select><button type="button" id="jump-news-year">移動</button></section></div>
+<section class="year-search top-panel__section panel-year-controls"><label for="news-year">年度を選択：</label><select id="news-year" aria-label="お知らせの年度"></select><button type="button" id="jump-news-year">移動</button></section></div>
 <div id="news-status" role="status" aria-live="polite">お知らせを読み込んでいます…</div>
 <main id="news-list"></main>
 <footer class="site-footer" aria-label="サイトのフッター"></footer>
